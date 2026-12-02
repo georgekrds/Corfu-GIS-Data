@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:ns2="http://www.google.com/kml/ext/2.2" xmlns:ns3="http://www.w3.org/2005/Atom" xmlns:ns4="urn:oasis:names:tc:ciq:xsdschema:xAL:2.0">
+    <Document>
+        <LookAt>
+            <longitude>19.877609313697093</longitude>
+            <latitude>39.593850712816895</latitude>
+            <altitude>93330.65370794853</altitude>
+            <heading>0.0</heading>
+            <tilt>0.0</tilt>
+            <range>75416.06354470085</range>
+            <altitudeMode>clampToGround</altitudeMode>
+        </LookAt>
+        <Folder>
+            <name>corfu:dtm_hillshade_v2</name>
+            <LookAt>
+                <longitude>-160.70904528038272</longitude>
+                <latitude>63.0227358138125</latitude>
+                <altitude>2553719.8172786953</altitude>
+                <heading>0.0</heading>
+                <tilt>0.0</tilt>
+                <range>2063539.559231115</range>
+                <altitudeMode>clampToGround</altitudeMode>
+            </LookAt>
+            <GroundOverlay>
+                <name>corfu:dtm_hillshade_v2</name>
+                <drawOrder>0</drawOrder>
+                <Icon>
+                    <href>https://services.opendatacorfu.gr/geoserver/wms?service=wms&amp;request=GetMap&amp;version=1.1.1&amp;format=image%2Fpng&amp;layers=corfu%3Adtm_hillshade_v2&amp;styles=dtm_hillshade_v2&amp;time=&amp;height=782&amp;width=800&amp;transparent=true&amp;bbox=19.606348245331%2C39.327129121189%2C20.150964800705%2C39.859936703514&amp;srs=EPSG%3A4326</href>
+                    <refreshInterval>0.0</refreshInterval>
+                    <viewRefreshMode>never</viewRefreshMode>
+                    <viewRefreshTime>0.0</viewRefreshTime>
+                    <viewBoundScale>0.75</viewBoundScale>
+                </Icon>
+                <altitude>0.0</altitude>
+                <LatLonBox>
+                    <north>39.859936703514</north>
+                    <south>39.327129121189</south>
+                    <east>20.150964800705</east>
+                    <west>19.606348245331</west>
+                    <rotation>0.0</rotation>
+                </LatLonBox>
+            </GroundOverlay>
+        </Folder>
+    </Document>
+</kml>

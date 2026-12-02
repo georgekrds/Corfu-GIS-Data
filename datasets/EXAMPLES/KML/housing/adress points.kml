@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="adress_points" id="adress_points">
+	<SimpleField name="id" type="float"></SimpleField>
+	<SimpleField name="LotNum" type="string"></SimpleField>
+	<SimpleField name="ST_NUM" type="int"></SimpleField>
+	<SimpleField name="ST_NAME" type="string"></SimpleField>
+	<SimpleField name="CITY" type="string"></SimpleField>
+	<SimpleField name="STATE" type="string"></SimpleField>
+	<SimpleField name="ZIP" type="int"></SimpleField>
+</Schema>
+<Folder><name>adress_points</name>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#adress_points">
+		<SimpleData name="LotNum">1</SimpleData>
+		<SimpleData name="ST_NUM">6</SimpleData>
+		<SimpleData name="ST_NAME">1st Avenue</SimpleData>
+		<SimpleData name="CITY">Conroe</SimpleData>
+		<SimpleData name="STATE">Texas</SimpleData>
+		<SimpleData name="ZIP">77384</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-95.4736959026972,30.2274961999511</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#adress_points">
+		<SimpleData name="LotNum">2</SimpleData>
+		<SimpleData name="ST_NUM">7</SimpleData>
+		<SimpleData name="ST_NAME">1st Avenue</SimpleData>
+		<SimpleData name="CITY">Conroe</SimpleData>
+		<SimpleData name="STATE">Texas</SimpleData>
+		<SimpleData name="ZIP">77384</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-95.4738021407582,30.2273569611685</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#adress_points">
+		<SimpleData name="LotNum">3</SimpleData>
+		<SimpleData name="ST_NUM">8</SimpleData>
+		<SimpleData name="ST_NAME">1st Avenue</SimpleData>
+		<SimpleData name="CITY">Conroe</SimpleData>
+		<SimpleData name="STATE">Texas</SimpleData>
+		<SimpleData name="ZIP">77384</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-95.4738937136937,30.227227210716</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#adress_points">
+		<SimpleData name="LotNum">4</SimpleData>
+		<SimpleData name="ST_NUM">9</SimpleData>
+		<SimpleData name="ST_NAME">1st Avenue</SimpleData>
+		<SimpleData name="CITY">Conroe</SimpleData>
+		<SimpleData name="STATE">Texas</SimpleData>
+		<SimpleData name="ZIP">77385</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-95.4739708294803,30.2270911673147</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

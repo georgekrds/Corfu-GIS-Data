@@ -1,0 +1,20 @@
+Location of Imagery (Lat/Long) = 39.62361655801424, 19.92959591951605 (aprox. center)
+
+Date of Capture = 21/03/2022
+
+Method of Capture = Drone
+
+Approximate Resolution (cm/px) = aprox. 5000/px
+
+Volume (mm³) = 351.49
+
+~Other Info:
+
+Surface area (mm²) = 5616.25
+
+Min Corner (mm) = (-28.08, -43.26, -6.97)
+
+Min Corner (mm) = (28.08, 43.26, 6.97)
+
+Dimensions (mm) = (56.16, 85.53, 13.94)
+

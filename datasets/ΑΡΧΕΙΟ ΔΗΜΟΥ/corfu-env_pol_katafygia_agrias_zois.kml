@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:ns2="http://www.google.com/kml/ext/2.2" xmlns:ns3="http://www.w3.org/2005/Atom" xmlns:ns4="urn:oasis:names:tc:ciq:xsdschema:xAL:2.0">
+    <Document>
+        <LookAt>
+            <longitude>19.870466741413466</longitude>
+            <latitude>39.61432753707067</latitude>
+            <altitude>37326.485445902515</altitude>
+            <heading>0.0</heading>
+            <tilt>0.0</tilt>
+            <range>30161.758076797803</range>
+            <altitudeMode>clampToGround</altitudeMode>
+        </LookAt>
+        <Folder>
+            <name>corfu:env_pol_katafygia_agrias_zois</name>
+            <LookAt>
+                <longitude>-13.934823256956676</longitude>
+                <latitude>45.304498709740315</latitude>
+                <altitude>9196281.204024406</altitude>
+                <heading>0.0</heading>
+                <tilt>0.0</tilt>
+                <range>7431077.573161545</range>
+                <altitudeMode>clampToGround</altitudeMode>
+            </LookAt>
+            <Placemark id="env_pol_katafygia_agrias_zois.1">
+                <name>env_pol_katafygia_agrias_zois.1</name>
+                <description>&lt;h4&gt;env_pol_katafygia_agrias_zois&lt;/h4&gt;
+
+&lt;ul class="textattributes"&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;cid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;1&lt;/span&gt;&lt;/li&gt;
+  
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;fid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;1&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;site_code&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;341766&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;parent_iso&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;GRC&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;iso3&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;GRC&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;site_name&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Pantokrator Vigla (Agiou Matthaiou)&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;year&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;1976&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;desig_abbr&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;GR95&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;designate&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Wildlife Refugee&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;odesignate&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Katafygio Agrias Zois&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;iucncat&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;IV&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;cdda_disse&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;01&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;law&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;L. 2637/1998 for the setting up of a Certification organization and other provisions&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;area_ha&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;173.82455&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+                <LookAt>
+                    <longitude>19.86956736982367</longitude>
+                    <latitude>39.48977608505242</latitude>
+                    <altitude>3498.2498109117337</altitude>
+                    <heading>0.0</heading>
+                    <tilt>0.0</tilt>
+                    <range>2826.7693362624373</range>
+                    <altitudeMode>clampToGround</altitudeMode>
+                </LookAt>
+                <Style>
+                    <IconStyle>
+                        <color>00ffffff</color>
+                        <scale>0.4</scale>
+                        <heading>0.0</heading>
+                        <Icon>
+                            <href>http://icons.opengeo.org/markers/icon-poly.1.png</href>
+                        </Icon>
+                    </IconStyle>
+                    <LabelStyle>
+                        <color>00ffffff</color>
+                        <scale>0.0</scale>
+                    </LabelStyle>
+                    <LineStyle>
+                        <color>ff232323</color>
+                        <width>1.0</width>
+                    </LineStyle>
+                    <PolyStyle>
+                        <color>ff5871a4</color>
+                        <outline>1</outline>
+                    </PolyStyle>
+                </Style>
+                <MultiGeometry>
+                    <Point>
+                        <coordinates>19.86960872960924,39.48919277276678</coordinates>
+                    </Point>
+                    <Polygon>
+                        <outerBoundaryIs>
+                            <LinearRing>
+                                <tessellate>1</tessellate>
+                                <coordinates>19.867941678731544,39.49487641575876 19.868734400875184,39.4948776139291 19.868936939575242,39.495109972993674 19.869149069370135,39.49443306397148 19.869332728862723,39.49374613530097 19.870012880548433,39.49329301691551 19.87081181553956,39.49261896892233 19.871345869725687,39.492160645214625 19.87249519899865,39.49171519210741 19.873673861841972,39.49126176399193 19.87482146222026,39.49104137690206 19.875824497685436,39.49059069101292 19.876357234066592,39.490132296435334 19.876919699877046,39.48968396127274 19.87775101539028,39.488776856000285 19.878638432919793,39.48809688754765 19.879320155436343,39.48741861655021 19.878889602324307,39.48650272647388 19.879424707911927,39.4858282554191 19.880226767041,39.484920092240024 19.880700909721227,39.48446860283205 19.881239458662257,39.48356008719771 19.881657273638684,39.48288144247628 19.88181512755525,39.48174327276287 19.88114476340206,39.48128719879149 19.88011788303795,39.48127777851781 19.879296314068217,39.481275637074674 19.877794771315003,39.481726667644224 19.876560353861464,39.481944003453975 19.87494341481577,39.48216574615902 19.87409005908461,39.482387589283796 19.873265159106122,39.48261944362695 19.871909962496634,39.48306659282608 19.870969604313114,39.483285318662844 19.870377814556587,39.48374158821063 19.869262304716248,39.483737924014804 19.86814489725546,39.48395933242494 19.867611422543852,39.48440865694962 19.867077591285053,39.4848669722186 19.866545372616024,39.48531633627414 19.865831212646565,39.48622753185382 19.86508856869224,39.48712870200243 19.864434445911115,39.48780787006347 19.863485191286568,39.488719680268474 19.863038169710595,39.489397213620535 19.862497961505287,39.49053072969124 19.861816050495538,39.49120889219774 19.86102000841283,39.4914416852944 19.86007932616377,39.49166030833294 19.8589293951067,39.49211462028009 19.858337985739432,39.492561833712585 19.857833379670204,39.49301214063837 19.857358499488623,39.49347251212256 19.857322606193016,39.49415568755265 19.857962651566602,39.49461081589638 19.85872123733902,39.49507017188356 19.85912593661262,39.49575105437173 19.859910701880654,39.49643648610259 19.860138533384823,39.497120062734034 19.861070499578883,39.4978107368701 19.862268650968925,39.498267730547155 19.863237584599197,39.49827524842167 19.863712462379457,39.49781485277303 19.86427698722078,39.49714150476062 19.865050377738797,39.496232431814825 19.865613497608546,39.495775171234726 19.8663494255229,39.49555821846137 19.866825992629813,39.49487271878427 19.867941678731544,39.49487641575876</coordinates>
+                            </LinearRing>
+                        </outerBoundaryIs>
+                    </Polygon>
+                </MultiGeometry>
+            </Placemark>
+            <Placemark id="env_pol_katafygia_agrias_zois.2">
+                <name>env_pol_katafygia_agrias_zois.2</name>
+                <description>&lt;h4&gt;env_pol_katafygia_agrias_zois&lt;/h4&gt;
+
+&lt;ul class="textattributes"&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;cid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;2&lt;/span&gt;&lt;/li&gt;
+  
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;fid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;2&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;site_code&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;341778&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;parent_iso&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;GRC&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;iso3&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;GRC&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;site_name&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Psilos Pantokrator (Spartylas-Petaleias-Nisakiou)&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;year&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;1979&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;desig_abbr&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;GR95&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;designate&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Wildlife Refugee&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;odesignate&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Katafygio Agrias Zois&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;iucncat&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;IV&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;cdda_disse&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;01&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;law&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;L. 2637/1998 for the setting up of a Certification organization and other provisions&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;area_ha&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;605.97106&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+                <LookAt>
+                    <longitude>19.863629988138868</longitude>
+                    <latitude>39.736284888568946</latitude>
+                    <altitude>5214.649976472285</altitude>
+                    <heading>0.0</heading>
+                    <tilt>0.0</tilt>
+                    <range>4213.710698090973</range>
+                    <altitudeMode>clampToGround</altitudeMode>
+                </LookAt>
+                <Style>
+                    <IconStyle>
+                        <color>00ffffff</color>
+                        <scale>0.4</scale>
+                        <heading>0.0</heading>
+                        <Icon>
+                            <href>http://icons.opengeo.org/markers/icon-poly.1.png</href>
+                        </Icon>
+                    </IconStyle>
+                    <LabelStyle>
+                        <color>00ffffff</color>
+                        <scale>0.0</scale>
+                    </LabelStyle>
+                    <LineStyle>
+                        <color>ff232323</color>
+                        <width>1.0</width>
+                    </LineStyle>
+                    <PolyStyle>
+                        <color>ff5871a4</color>
+                        <outline>1</outline>
+                    </PolyStyle>
+                </Style>
+                <MultiGeometry>
+                    <Point>
+                        <coordinates>19.86563900937947,39.73509978491196</coordinates>
+                    </Point>
+                    <Polygon>
+                        <outerBoundaryIs>
+                            <LinearRing>
+                                <tessellate>1</tessellate>
+                                <coordinates>19.88090455214989,39.741794290021524 19.880203318566817,39.74087778331584 19.880774173957303,39.739970469573144 19.88158133380524,39.73928769302695 19.882211449555875,39.73838247832159 19.882365647433048,39.73769450374943 19.882285888096725,39.7367820775078 19.882117737974703,39.73586650880788 19.88177384750157,39.73472855609945 19.881577087392497,39.73358682403192 19.881554874915935,39.73290158812212 19.881533323315686,39.73199122783485 19.88142447717849,39.731077766338714 19.881401173133874,39.730392491501455 19.8813487714875,39.7297061835161 19.88135583796532,39.729021986950244 19.88136272088296,39.728337785620475 19.881191033853987,39.72765624262479 19.880782588332465,39.72697529282401 19.87975332534058,39.72628127878591 19.87839805087768,39.72559367396521 19.87736423137577,39.72536778264085 19.87639024017124,39.7251350057729 19.874734172518007,39.72489595697973 19.873223825567077,39.724896224715586 19.870204765241596,39.72488775592954 19.86798452347716,39.72488067001684 19.866145802306708,39.725103291788194 19.864073937611312,39.72509241760097 19.862238289116885,39.72508993950328 19.860491738890126,39.725081608601975 19.85829859586045,39.72530045082807 19.855778122563738,39.72575070477422 19.854502690660265,39.72597526739926 19.85290194105375,39.72619718077969 19.852011627621476,39.726417483470094 19.851353285987045,39.727105380516804 19.850781086934727,39.728012496213445 19.85035762451943,39.72892493426427 19.84954826560672,39.72983255744804 19.84868105704994,39.73073810153237 19.84784569245504,39.73141963524754 19.84585650031832,39.73187068877304 19.844934765038463,39.73232396065861 19.84395524631613,39.732550006974044 19.84403637057941,39.7332373567889 19.845031411195837,39.73438074802475 19.845553453949837,39.735516181239284 19.84613130167708,39.7368877641686 19.8467089886813,39.73825933865459 19.84705544497213,39.73917233537351 19.847425464517443,39.74054547035453 19.847653170757283,39.741454208464916 19.847647031778394,39.74213842925341 19.848172715600434,39.74282369289671 19.847843828738743,39.74305506708459 19.84867857304522,39.74259865909398 19.84936566258167,39.74192081731535 19.850108497938344,39.74169525675543 19.850908585926803,39.741696888082735 19.852178986788175,39.7419314864872 19.853156590621893,39.741930448973044 19.85434338939668,39.74171174150287 19.85579662913369,39.74148453741092 19.85743213120646,39.74080453508354 19.858355364987307,39.7403512186263 19.859420255291244,39.74035324705712 19.86021796896308,39.74058887933897 19.860803248755133,39.74127621527335 19.861802860712437,39.741960333396705 19.8631831937409,39.74310832564815 19.863978049261327,39.743568977263784 19.86471343644522,39.74402750063695 19.86568221850003,39.74493563107861 19.866327067763546,39.745625066239505 19.86697065599536,39.74631445388747 19.867588585205787,39.74676877047234 19.868295107957177,39.747226242527795 19.8690598504769,39.74768578483753 19.872531095633445,39.74701695623372 19.873390741709123,39.747020553867216 19.8741333854085,39.74679483151703 19.875348084902708,39.74679304304678 19.876206639360124,39.74679657990421 19.877602781327194,39.74635092940023 19.87873260232264,39.745895791889 19.87992171016582,39.745442751743994 19.880991841874017,39.74498546951294 19.882032502051203,39.74453613575917 19.883311240863822,39.7440862429776 19.882962524669708,39.743398414897264 19.881843889109607,39.74271024801155 19.88090455214989,39.741794290021524</coordinates>
+                            </LinearRing>
+                        </outerBoundaryIs>
+                    </Polygon>
+                </MultiGeometry>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

@@ -1,0 +1,769 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>ag-roads.xlsx</name>
+    <Style id="line-0288D1-1200-normal">
+      <LineStyle>
+        <color>ffd18802</color>
+        <width>1.2</width>
+      </LineStyle>
+    </Style>
+    <Style id="line-0288D1-1200-highlight">
+      <LineStyle>
+        <color>ffd18802</color>
+        <width>1.8</width>
+      </LineStyle>
+    </Style>
+    <StyleMap id="line-0288D1-1200">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#line-0288D1-1200-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#line-0288D1-1200-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Placemark>
+      <name>Μεσοχωριτών</name>
+      <description><![CDATA[ROAD_TYPE: Primary<br>NAME ENGLISH: Mesochoriton<br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Primary</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Mesochoriton</value>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.880742,39.576179,0
+          19.880493,39.576181,0
+          19.880337,39.576175,0
+          19.880274,39.576173,0
+          19.880103,39.576166,0
+          19.879927,39.576139,0
+          19.879706,39.57611,0
+          19.879457,39.576112,0
+          19.879232,39.576132,0
+          19.879031,39.576157,0
+          19.878963,39.576146,0
+          19.878915,39.576118,0
+          19.878884,39.57608,0
+          19.878851,39.576001,0
+          19.87882,39.57588,0
+          19.878751,39.575711,0
+          19.878641,39.575548,0
+          19.878568,39.575461,0
+          19.87839,39.575249,0
+          19.878186,39.574881,0
+          19.878055,39.574668,0
+          19.877959,39.574541,0
+          19.877784,39.57437,0
+          19.877721,39.574344,0
+          19.877634,39.574329,0
+          19.877537,39.574333,0
+          19.877416,39.574356,0
+          19.87725,39.574388,0
+          19.877119,39.574417,0
+          19.877056,39.574435,0
+          19.876993,39.574463,0
+          19.876866,39.57455,0
+          19.876812,39.574575,0
+          19.876753,39.574584,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Μεσοχωριτών</name>
+      <description><![CDATA[ROAD_TYPE: Primary<br>NAME ENGLISH: Mesochoriton<br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Primary</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Mesochoriton</value>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.876753,39.574584,0
+          19.876696,39.574551,0
+          19.876673,39.574509,0
+          19.876685,39.574019,0
+          19.876704,39.573918,0
+          19.876728,39.573832,0
+          19.876864,39.573532,0
+          19.876892,39.573454,0
+          19.876901,39.573346,0
+          19.876848,39.573017,0
+          19.87681,39.572885,0
+          19.876774,39.572818,0
+          19.87675,39.572773,0
+          19.876693,39.572722,0
+          19.876683,39.572712,0
+          19.876598,39.572684,0
+          19.876537,39.572691,0
+          19.876488,39.572738,0
+          19.876452,39.572812,0
+          19.876356,39.573292,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Μεσοχωριτών</name>
+      <description><![CDATA[ROAD_TYPE: Primary<br>NAME ENGLISH: Mesochoriton<br>ELEV: bridge]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Primary</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Mesochoriton</value>
+        </Data>
+        <Data name="ELEV">
+          <value>bridge</value>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.876356,39.573292,0
+          19.876344,39.573339,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Μεσοχωριτών</name>
+      <description><![CDATA[ROAD_TYPE: Primary<br>NAME ENGLISH: Mesochoriton<br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Primary</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Mesochoriton</value>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.876344,39.573339,0
+          19.876338,39.573363,0
+          19.876273,39.573479,0
+          19.876167,39.573594,0
+          19.876089,39.573657,0
+          19.87602,39.573684,0
+          19.875958,39.573686,0
+          19.875916,39.573664,0
+          19.875897,39.57363,0
+          19.875836,39.573454,0
+          19.87578,39.573375,0
+          19.875762,39.573349,0
+          19.875633,39.573228,0
+          19.875602,39.573169,0
+          19.8756,39.573157,0
+          19.875591,39.573111,0
+          19.875613,39.572842,0
+          19.875592,39.57273,0
+          19.875574,39.572613,0
+          19.875606,39.57252,0
+          19.875651,39.572399,0
+          19.875655,39.572318,0
+          19.875614,39.57224,0
+          19.875481,39.572077,0
+          19.875422,39.572,0
+          19.875356,39.571878,0
+          19.875335,39.57184,0
+          19.87526,39.571728,0
+          19.875009,39.57144,0
+          19.874963,39.571387,0
+          19.874923,39.571336,0
+          19.874779,39.571186,0
+          19.874699,39.571066,0
+          19.874629,39.570961,0
+          19.874572,39.57089,0
+          19.874527,39.570833,0
+          19.874485,39.570808,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Μεσοχωριτών</name>
+      <description><![CDATA[ROAD_TYPE: Primary<br>NAME ENGLISH: Mesochoriton<br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Primary</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Mesochoriton</value>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874485,39.570808,0
+          19.874406,39.5708,0
+          19.874298,39.570794,0
+          19.87424,39.570802,0
+          19.874137,39.570818,0
+          19.874074,39.57082,0
+          19.873992,39.57081,0
+          19.873941,39.570789,0
+          19.873709,39.570668,0
+          19.873438,39.57047,0
+          19.873255,39.570275,0
+          19.873152,39.570175,0
+          19.872961,39.569901,0
+          19.872882,39.569774,0
+          19.872809,39.569656,0
+          19.872735,39.56956,0
+          19.872666,39.569494,0
+          19.872535,39.569394,0
+          19.872347,39.569263,0
+          19.871945,39.568991,0
+          19.871833,39.568932,0
+          19.871682,39.568871,0
+          19.871597,39.568858,0
+          19.871455,39.568852,0
+          19.871339,39.568825,0
+          19.871108,39.568742,0
+          19.87099,39.56872,0
+          19.870862,39.568705,0
+          19.870472,39.568654,0
+          19.870374,39.568635,0
+          19.870293,39.568595,0
+          19.870247,39.56853,0
+          19.869922,39.568004,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Άγιος Προκόπιος - Καστελλάνοι</name>
+      <description><![CDATA[ROAD_TYPE: Primary<br>NAME ENGLISH: Agios Prokopiοs - Kastellanoi<br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Primary</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Agios Prokopiοs - Kastellanoi</value>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.869922,39.568004,0
+          19.869882,39.567947,0
+          19.869716,39.567716,0
+          19.86965,39.56763,0
+          19.869616,39.567584,0
+          19.869562,39.567535,0
+          19.869364,39.567422,0
+          19.869322,39.567396,0
+          19.86915,39.56729,0
+          19.868669,39.56693,0
+          19.868459,39.566784,0
+          19.868258,39.566633,0
+          19.86803,39.566532,0
+          19.867557,39.566409,0
+          19.867439,39.566379,0
+          19.867383,39.566355,0
+          19.867366,39.56634,0
+          19.867355,39.566329,0
+          19.867308,39.566273,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Αγίας Τριάδας</name>
+      <description><![CDATA[ROAD_TYPE: Secondary<br>NAME ENGLISH: Agias Triadas<br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Secondary</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Agias Triadas</value>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874485,39.570808,0
+          19.874542,39.57073,0
+          19.874608,39.570618,0
+          19.874656,39.570579,0
+          19.87471,39.57055,0
+          19.874766,39.57053,0
+          19.874826,39.570509,0
+          19.875014,39.570449,0
+          19.875081,39.570427,0
+          19.875374,39.570379,0
+          19.875642,39.570366,0
+          19.875978,39.570341,0
+          19.876031,39.570338,0
+          19.87632,39.570323,0
+          19.876488,39.570314,0
+          19.87666,39.570298,0
+          19.877039,39.570274,0
+          19.877134,39.570286,0
+          19.877228,39.570312,0
+          19.877312,39.570349,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Κάτω Γειτονιά</name>
+      <description><![CDATA[ROAD_TYPE: Secondary<br>NAME ENGLISH: Kato Gitonia<br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Secondary</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Kato Gitonia</value>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.869922,39.568004,0
+          19.869963,39.567994,0
+          19.870075,39.567968,0
+          19.870324,39.567967,0
+          19.870595,39.568002,0
+          19.870809,39.568091,0
+          19.870993,39.568172,0
+          19.871131,39.568198,0
+          19.871303,39.568214,0
+          19.871808,39.568152,0
+          19.872426,39.56805,0
+          19.873122,39.567974,0
+          19.873382,39.567864,0
+          19.873535,39.567841,0
+          19.873657,39.56785,0
+          19.873744,39.567886,0
+          19.873766,39.567903,0
+          19.873798,39.567928,0
+          19.873825,39.567974,0
+          19.87384,39.568032,0
+          19.87384,39.568128,0
+          19.87384,39.56819,0
+          19.873894,39.568344,0
+          19.873938,39.568408,0
+          19.873974,39.568463,0
+          19.873998,39.568499,0
+          19.87416,39.568677,0
+          19.874215,39.568729,0
+          19.874239,39.568752,0
+          19.874314,39.568782,0
+          19.87439,39.568786,0
+          19.874433,39.568783,0
+          19.874621,39.568772,0
+          19.874908,39.569016,0
+          19.875369,39.569416,0
+          19.875559,39.569587,0
+          19.87561,39.569627,0
+          19.875628,39.569642,0
+          19.875711,39.569714,0
+          19.875736,39.569736,0
+          19.875784,39.569787,0
+          19.87579,39.569793,0
+          19.875842,39.569847,0
+          19.875882,39.569905,0
+          19.875896,39.569938,0
+          19.87591,39.569971,0
+          19.87595,39.570088,0
+          19.87601,39.570237,0
+          19.876031,39.570338,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Άγιος Προκόπιος - Κυνοπιάστες</name>
+      <description><![CDATA[ROAD_TYPE: Secondary<br>NAME ENGLISH: Agios Prokopios - Kynopiastes<br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Secondary</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Agios Prokopios - Kynopiastes</value>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.877312,39.570349,0
+          19.87734,39.570377,0
+          19.877408,39.570407,0
+          19.877548,39.570446,0
+          19.877688,39.57047,0
+          19.877783,39.570484,0
+          19.877876,39.570483,0
+          19.877934,39.570478,0
+          19.878078,39.570448,0
+          19.87815,39.570418,0
+          19.878241,39.570363,0
+          19.878472,39.570259,0
+          19.87856,39.57024,0
+          19.878652,39.570233,0
+          19.878977,39.570292,0
+          19.879063,39.570296,0
+          19.879157,39.570284,0
+          19.879228,39.570268,0
+          19.879728,39.570071,0
+          19.879822,39.569996,0
+          19.880063,39.56979,0
+          19.88013,39.569764,0
+          19.880222,39.569746,0
+          19.880553,39.569616,0
+          19.880941,39.569445,0
+          19.88112,39.569369,0
+          19.881237,39.56935,0
+          19.881407,39.569347,0
+          19.8816,39.569384,0
+          19.881653,39.569392,0
+          19.881707,39.569387,0
+          19.881794,39.569328,0
+          19.88185,39.56926,0
+          19.881859,39.569193,0
+          19.881805,39.569122,0
+          19.881748,39.569076,0
+          19.881665,39.568943,0
+          19.881654,39.568888,0
+          19.881646,39.568847,0
+          19.88169,39.568626,0
+          19.881775,39.568449,0
+          19.881774,39.56834,0
+          19.881753,39.568246,0
+          19.881708,39.568184,0
+          19.88166,39.568135,0
+          19.881504,39.568053,0
+          19.88122,39.567967,0
+          19.880945,39.567913,0
+          19.880872,39.567895,0
+          19.880663,39.567821,0
+          19.880555,39.567771,0
+          19.880468,39.567695,0
+          19.88034,39.567556,0
+          19.88017,39.567372,0
+          19.880117,39.567333,0
+          19.880055,39.567321,0
+          19.87984,39.567333,0
+          19.879635,39.567348,0
+          19.879529,39.56734,0
+          19.87944,39.567312,0
+          19.879387,39.567271,0
+          19.879341,39.5672,0
+          19.879342,39.567087,0
+          19.879352,39.567009,0
+          19.879372,39.566953,0
+          19.879398,39.566924,0
+          19.879433,39.566909,0
+          19.879491,39.566903,0
+          19.879547,39.566896,0
+          19.879604,39.566879,0
+          19.87974,39.566835,0
+          19.879946,39.566764,0
+          19.880113,39.566734,0
+          19.880314,39.566736,0
+          19.88047,39.566742,0
+          19.880539,39.566732,0
+          19.880599,39.566705,0
+          19.880639,39.566641,0
+          19.880657,39.566537,0
+          19.880656,39.566337,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[ROAD_TYPE: Local road<br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Local road</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.875422,39.572,0
+          19.875363,39.571967,0
+          19.875259,39.571874,0
+          19.875206,39.571863,0
+          19.87513,39.571861,0
+          19.875074,39.571866,0
+          19.874846,39.571936,0
+          19.87475,39.571945,0
+          19.8747,39.571956,0
+          19.874697,39.57197,0
+          19.874706,39.572002,0
+          19.874706,39.572015,0
+          19.874708,39.572166,0
+          19.87469,39.572196,0
+          19.874656,39.572223,0
+          19.874503,39.572292,0
+          19.874437,39.572321,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[ROAD_TYPE: Local road<br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Local road</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.875882,39.569905,0
+          19.875999,39.569874,0
+          19.876208,39.569818,0
+          19.876253,39.569819,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[ROAD_TYPE: Local road<br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Local road</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.876253,39.569819,0
+          19.87631,39.569861,0
+          19.876423,39.569982,0
+          19.87654,39.570131,0
+          19.87666,39.570298,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Πραμαντών</name>
+      <description><![CDATA[ROAD_TYPE: Local road<br>NAME ENGLISH: Pramadon<br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Local road</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Pramadon</value>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874621,39.568772,0
+          19.874942,39.568569,0
+          19.874992,39.568556,0
+          19.875058,39.568564,0
+          19.875148,39.568607,0
+          19.875205,39.568631,0
+          19.875286,39.568641,0
+          19.875595,39.568682,0
+          19.875722,39.568686,0
+          19.875935,39.568676,0
+          19.876039,39.568659,0
+          19.876101,39.568624,0
+          19.876492,39.56833,0
+          19.87653,39.568312,0
+          19.876593,39.568294,0
+          19.876847,39.568277,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[ROAD_TYPE: Local road<br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Local road</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.873255,39.570275,0
+          19.873068,39.570375,0
+          19.872896,39.570497,0
+          19.872726,39.570658,0
+          19.872722,39.570664,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[ROAD_TYPE: Parking Lane<br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Parking Lane</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874706,39.572002,0
+          19.874736,39.572028,0
+          19.87475,39.572135,0
+          19.874753,39.572174,0
+          19.874762,39.572184,0
+          19.874778,39.572185,0
+          19.874903,39.572159,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[ROAD_TYPE: Gravel road<br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Gravel road</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.873202,39.57148,0
+          19.873087,39.571686,0
+          19.872972,39.571964,0
+          19.872933,39.572049,0
+          19.872896,39.572129,0
+          19.8729,39.572203,0
+          19.872912,39.572437,0
+          19.872989,39.572719,0
+          19.873164,39.572955,0
+          19.873333,39.573162,0
+          19.873585,39.57344,0
+          19.873908,39.573853,0
+          19.87401,39.57398,0
+          19.874061,39.574043,0
+          19.874083,39.574308,0
+          19.874176,39.574397,0
+          19.874444,39.574342,0
+          19.874657,39.574266,0
+          19.874941,39.574148,0
+          19.875056,39.574013,0
+          19.875094,39.573912,0
+          19.875286,39.573794,0
+          19.875444,39.573604,0
+          19.875554,39.573516,0
+          19.875729,39.573427,0
+          19.87578,39.573375,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[ROAD_TYPE: Gravel road<br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="ROAD_TYPE">
+          <value>Gravel road</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.872722,39.570664,0
+          19.872702,39.570698,0
+          19.87269,39.570739,0
+          19.872694,39.570785,0
+          19.872721,39.570834,0
+          19.87281,39.570963,0
+          19.872914,39.571088,0
+          19.873065,39.57129,0
+          19.873159,39.571404,0
+          19.873202,39.57148,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

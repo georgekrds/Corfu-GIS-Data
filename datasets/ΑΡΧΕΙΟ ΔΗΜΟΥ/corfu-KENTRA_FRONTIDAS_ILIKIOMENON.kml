@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:ns2="http://www.google.com/kml/ext/2.2" xmlns:ns3="http://www.w3.org/2005/Atom" xmlns:ns4="urn:oasis:names:tc:ciq:xsdschema:xAL:2.0">
+    <Document>
+        <LookAt>
+            <longitude>19.806198380327245</longitude>
+            <latitude>39.69058821234776</latitude>
+            <altitude>32724.819782684448</altitude>
+            <heading>0.0</heading>
+            <tilt>0.0</tilt>
+            <range>26443.370855867346</range>
+            <altitudeMode>clampToGround</altitudeMode>
+        </LookAt>
+        <Folder>
+            <name>corfu:KENTRA_FRONTIDAS_ILIKIOMENON</name>
+            <LookAt>
+                <longitude>178.02952775351133</longitude>
+                <latitude>-2.600779468763605</latitude>
+                <altitude>1.4624907604238154E7</altitude>
+                <heading>0.0</heading>
+                <tilt>0.0</tilt>
+                <range>1.1817692445056453E7</range>
+                <altitudeMode>clampToGround</altitudeMode>
+            </LookAt>
+            <Placemark id="KENTRA_FRONTIDAS_ILIKIOMENON.1">
+                <name>Κέντρο Ανοικτής Προστασίας Ηλικιωμένων</name>
+                <description>&lt;h4&gt;KENTRA_FRONTIDAS_ILIKIOMENON&lt;/h4&gt;
+
+&lt;ul class="textattributes"&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;gid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;1&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;RecID&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;1&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Name&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Κέντρο Ανοικτής Προστασίας Ηλικιωμένων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;DimEnotID&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;9774&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Address&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Ακαδημίας 3&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Phone&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26610.36250&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Places&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;400&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Ownership&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Ιδιόκτητο&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Longitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;19.9226&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Latitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;39.6203&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;EGSA87_X&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;149825.0&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;EGSA87_Y&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;4393270.0&lt;/span&gt;&lt;/li&gt;
+  
+&lt;/ul&gt;
+</description>
+                <LookAt>
+                    <longitude>19.92258079167459</longitude>
+                    <latitude>39.6202596260035</latitude>
+                    <altitude>0.0</altitude>
+                    <heading>0.0</heading>
+                    <tilt>0.0</tilt>
+                    <range>0.0</range>
+                    <altitudeMode>clampToGround</altitudeMode>
+                </LookAt>
+                <Style>
+                    <IconStyle>
+                        <color>ffffffff</color>
+                        <scale>2.3125</scale>
+                        <heading>0.0</heading>
+                        <Icon/>
+                    </IconStyle>
+                    <LabelStyle>
+                        <color>ff000000</color>
+                        <scale>0.9</scale>
+                    </LabelStyle>
+                </Style>
+                <Point>
+                    <coordinates>19.9225807916746,39.62025962600349</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="KENTRA_FRONTIDAS_ILIKIOMENON.2">
+                <name>Κέντρο Ημερήσιας Φροντίδας Ηλικιωμένων</name>
+                <description>&lt;h4&gt;KENTRA_FRONTIDAS_ILIKIOMENON&lt;/h4&gt;
+
+&lt;ul class="textattributes"&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;gid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;2&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;RecID&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;2&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Name&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Κέντρο Ημερήσιας Φροντίδας Ηλικιωμένων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;DimEnotID&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;9652&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Address&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Μαγουλάδες&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Phone&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26630.51144&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Places&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;25&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Ownership&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Ενοίκιο&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Longitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;19.6901&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Latitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;39.7608&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;EGSA87_X&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;130610.0&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;EGSA87_Y&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;4409810.0&lt;/span&gt;&lt;/li&gt;
+  
+&lt;/ul&gt;
+</description>
+                <LookAt>
+                    <longitude>19.690079891566995</longitude>
+                    <latitude>39.760758525858</latitude>
+                    <altitude>0.0</altitude>
+                    <heading>0.0</heading>
+                    <tilt>0.0</tilt>
+                    <range>0.0</range>
+                    <altitudeMode>clampToGround</altitudeMode>
+                </LookAt>
+                <Style>
+                    <IconStyle>
+                        <color>ffffffff</color>
+                        <scale>2.3125</scale>
+                        <heading>0.0</heading>
+                        <Icon/>
+                    </IconStyle>
+                    <LabelStyle>
+                        <color>ff000000</color>
+                        <scale>0.9</scale>
+                    </LabelStyle>
+                </Style>
+                <Point>
+                    <coordinates>19.690079891566985,39.760758525858</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

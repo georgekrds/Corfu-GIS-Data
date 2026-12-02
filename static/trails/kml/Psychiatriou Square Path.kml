@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Psychiatriou Square Path.xlsx</name>
+    <Style id="line-000000-1200-nodesc-normal">
+      <LineStyle>
+        <color>ff000000</color>
+        <width>1.2</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="line-000000-1200-nodesc-highlight">
+      <LineStyle>
+        <color>ff000000</color>
+        <width>1.8</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="line-000000-1200-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#line-000000-1200-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#line-000000-1200-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Placemark>
+      <name>walkway</name>
+      <styleUrl>#line-000000-1200-nodesc</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.916612,39.621503,0
+          19.91657,39.621467,0
+          19.91651,39.621447,0
+          19.916395,39.621342,0
+          19.916395,39.621301,0
+          19.916347,39.621269,0
+          19.916302,39.621262,0
+          19.916263,39.62127,0
+          19.916232,39.6213,0
+          19.916219,39.621316,0
+          19.916191,39.621353,0
+          19.916164,39.621398,0
+          19.91616,39.621408,0
+          19.91657,39.621494,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

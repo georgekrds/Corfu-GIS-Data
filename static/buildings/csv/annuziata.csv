@@ -1,0 +1,4 @@
+WKT,description,@id,building,shop,alt_name,alt_name:en,height,man_made,name,name:el,name:en,tourism,tower:type,area,barrier,building:material,building:part,historic,roof:colour
+"POLYGON ((19.921517 39.623832, 19.92152 39.623826, 19.92154 39.62379, 19.921596 39.623809, 19.921573 39.623851, 19.921517 39.623832))",,way/1182252782,yes,,Κωδωνοστάσιο Ευαγγελίστριας,Bell tower of Evangelistria,20,tower,Αννουντσιάτα,Αννουντσιάτα,Annunziata,attraction,bell_tower,,,,,,
+"POLYGON ((19.921517 39.623832, 19.921469 39.623816, 19.921434 39.623804, 19.921437 39.623799, 19.92149 39.623816, 19.92152 39.623826, 19.921517 39.623832))",,way/1217816247,yes,,,,,,,,,,,yes,wall,stone,roof,building,white
+"POLYGON ((19.92154 39.62379, 19.921546 39.623781, 19.921553 39.623767, 19.921559 39.623769, 19.921551 39.623784, 19.921546 39.623792, 19.92154 39.62379))",,way/1217816248,yes,,,,,,,,,,,yes,wall,stone,roof,building,white

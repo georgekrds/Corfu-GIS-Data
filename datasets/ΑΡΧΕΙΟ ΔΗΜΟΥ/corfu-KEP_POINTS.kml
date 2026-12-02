@@ -1,0 +1,590 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:ns2="http://www.google.com/kml/ext/2.2" xmlns:ns3="http://www.w3.org/2005/Atom" xmlns:ns4="urn:oasis:names:tc:ciq:xsdschema:xAL:2.0">
+    <Document>
+        <LookAt>
+            <longitude>19.885660035994277</longitude>
+            <latitude>39.60839858243858</latitude>
+            <altitude>66055.3684863599</altitude>
+            <heading>0.0</heading>
+            <tilt>0.0</tilt>
+            <range>53376.202451389094</range>
+            <altitudeMode>clampToGround</altitudeMode>
+        </LookAt>
+        <Folder>
+            <name>corfu:KEP_POINTS</name>
+            <LookAt>
+                <longitude>-110.51750002527316</longitude>
+                <latitude>-10.594613248397081</latitude>
+                <altitude>5767843.250754763</altitude>
+                <heading>0.0</heading>
+                <tilt>0.0</tilt>
+                <range>4660719.879622458</range>
+                <altitudeMode>clampToGround</altitudeMode>
+            </LookAt>
+            <Placemark id="KEP_POINTS.1">
+                <name>ΚΕΠ Αγ. Γεωργίου</name>
+                <description>&lt;h4&gt;KEP_POINTS&lt;/h4&gt;
+
+&lt;ul class="textattributes"&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;gid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;1&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Id_Kep&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ 0287&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;KEP_name&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ Αγ. Γεωργίου&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Dim_Enotita&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Αγ. Γεωργίου&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Co_Location&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Γραφεία Δ.Ε. Αγίου Γεωργίου&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Address&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Αγρός&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Tel1&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26630.72697&lt;/span&gt;&lt;/li&gt;
+  
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Fax&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26630.72698&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Email&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;d.aggeorgiou-kerkiras@kep.gov.gr&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Longitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;19.7266&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Latitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;39.718&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;X_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;133510.0&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Y_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;4404910.0&lt;/span&gt;&lt;/li&gt;
+  
+&lt;/ul&gt;
+</description>
+                <LookAt>
+                    <longitude>19.72656618322584</longitude>
+                    <latitude>39.717981012075114</latitude>
+                    <altitude>0.0</altitude>
+                    <heading>0.0</heading>
+                    <tilt>0.0</tilt>
+                    <range>0.0</range>
+                    <altitudeMode>clampToGround</altitudeMode>
+                </LookAt>
+                <Style>
+                    <IconStyle>
+                        <color>ffffffff</color>
+                        <scale>2.3125</scale>
+                        <heading>0.0</heading>
+                        <Icon/>
+                    </IconStyle>
+                    <LabelStyle>
+                        <color>ff000000</color>
+                        <scale>0.9</scale>
+                    </LabelStyle>
+                </Style>
+                <Point>
+                    <coordinates>19.726566183225838,39.717981012075114</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="KEP_POINTS.2">
+                <name>ΚΕΠ Αχιλλείων</name>
+                <description>&lt;h4&gt;KEP_POINTS&lt;/h4&gt;
+
+&lt;ul class="textattributes"&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;gid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;2&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Id_Kep&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ 0549&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;KEP_name&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ Αχιλλείων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Dim_Enotita&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Αχιλλείων&lt;/span&gt;&lt;/li&gt;
+  
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Address&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Χρυσίδα&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Tel1&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26613.65101-3&lt;/span&gt;&lt;/li&gt;
+  
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Fax&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26613.65199&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Email&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;d.ahilleion@kep.gov.gr&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Longitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;19.8934&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Latitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;39.5899&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;X_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;147164.0&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Y_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;4390010.0&lt;/span&gt;&lt;/li&gt;
+  
+&lt;/ul&gt;
+</description>
+                <LookAt>
+                    <longitude>19.893389283456372</longitude>
+                    <latitude>39.58988031245535</latitude>
+                    <altitude>0.0</altitude>
+                    <heading>0.0</heading>
+                    <tilt>0.0</tilt>
+                    <range>0.0</range>
+                    <altitudeMode>clampToGround</altitudeMode>
+                </LookAt>
+                <Style>
+                    <IconStyle>
+                        <color>ffffffff</color>
+                        <scale>2.3125</scale>
+                        <heading>0.0</heading>
+                        <Icon/>
+                    </IconStyle>
+                    <LabelStyle>
+                        <color>ff000000</color>
+                        <scale>0.9</scale>
+                    </LabelStyle>
+                </Style>
+                <Point>
+                    <coordinates>19.89338928345637,39.58988031245535</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="KEP_POINTS.3">
+                <name>ΚΕΠ Εσπερίων</name>
+                <description>&lt;h4&gt;KEP_POINTS&lt;/h4&gt;
+
+&lt;ul class="textattributes"&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;gid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;3&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Id_Kep&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ 0149&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;KEP_name&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ Εσπερίων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Dim_Enotita&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Εσπερίων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Co_Location&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Γραφεία Δ.Ε. Εσπερίων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Address&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Σιδάρι&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Tel1&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26633.60017-9&lt;/span&gt;&lt;/li&gt;
+  
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Fax&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26633.60020&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Email&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;d.esperion@kep.gov.gr&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Longitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;19.7063&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Latitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;39.7922&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;X_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;132168.0&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Y_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;4413230.0&lt;/span&gt;&lt;/li&gt;
+  
+&lt;/ul&gt;
+</description>
+                <LookAt>
+                    <longitude>19.706298983035282</longitude>
+                    <latitude>39.79218801182225</latitude>
+                    <altitude>0.0</altitude>
+                    <heading>0.0</heading>
+                    <tilt>0.0</tilt>
+                    <range>0.0</range>
+                    <altitudeMode>clampToGround</altitudeMode>
+                </LookAt>
+                <Style>
+                    <IconStyle>
+                        <color>ffffffff</color>
+                        <scale>2.3125</scale>
+                        <heading>0.0</heading>
+                        <Icon/>
+                    </IconStyle>
+                    <LabelStyle>
+                        <color>ff000000</color>
+                        <scale>0.9</scale>
+                    </LabelStyle>
+                </Style>
+                <Point>
+                    <coordinates>19.706298983035282,39.79218801182223</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="KEP_POINTS.4">
+                <name>ΚΕΠ Θιναλίου</name>
+                <description>&lt;h4&gt;KEP_POINTS&lt;/h4&gt;
+
+&lt;ul class="textattributes"&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;gid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;4&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Id_Kep&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ 0289&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;KEP_name&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ Θιναλίου&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Dim_Enotita&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Θιναλίου&lt;/span&gt;&lt;/li&gt;
+  
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Address&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Αχαράβη&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Tel1&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26633.60102-3&lt;/span&gt;&lt;/li&gt;
+  
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Fax&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26630.64866&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Email&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;d.thinaliou@kep.gov.gr&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Longitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;19.8153&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Latitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;39.7906&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;X_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;141500.0&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Y_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;4412610.0&lt;/span&gt;&lt;/li&gt;
+  
+&lt;/ul&gt;
+</description>
+                <LookAt>
+                    <longitude>19.81534348616661</longitude>
+                    <latitude>39.79061554803396</latitude>
+                    <altitude>0.0</altitude>
+                    <heading>0.0</heading>
+                    <tilt>0.0</tilt>
+                    <range>0.0</range>
+                    <altitudeMode>clampToGround</altitudeMode>
+                </LookAt>
+                <Style>
+                    <IconStyle>
+                        <color>ffffffff</color>
+                        <scale>2.3125</scale>
+                        <heading>0.0</heading>
+                        <Icon/>
+                    </IconStyle>
+                    <LabelStyle>
+                        <color>ff000000</color>
+                        <scale>0.9</scale>
+                    </LabelStyle>
+                </Style>
+                <Point>
+                    <coordinates>19.815343486166615,39.790615548033955</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="KEP_POINTS.5">
+                <name>ΚΕΠ Κασσωπαίων</name>
+                <description>&lt;h4&gt;KEP_POINTS&lt;/h4&gt;
+
+&lt;ul class="textattributes"&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;gid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;5&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Id_Kep&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ 0241&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;KEP_name&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ Κασσωπαίων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Dim_Enotita&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Κασσωπαίων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Co_Location&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Γραφεία Δ.Ε. Κασσωπαίων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Address&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Γιμάρι&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Tel1&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26633.60519&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Tel2&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26633.60505&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Fax&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26630.91386&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Email&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;d.kassopaion@kep.gov.gr&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Longitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;19.9356&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Latitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;39.7463&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;X_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;151577.0&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Y_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;4407220.0&lt;/span&gt;&lt;/li&gt;
+  
+&lt;/ul&gt;
+</description>
+                <LookAt>
+                    <longitude>19.935590682987197</longitude>
+                    <latitude>39.74634241189564</latitude>
+                    <altitude>0.0</altitude>
+                    <heading>0.0</heading>
+                    <tilt>0.0</tilt>
+                    <range>0.0</range>
+                    <altitudeMode>clampToGround</altitudeMode>
+                </LookAt>
+                <Style>
+                    <IconStyle>
+                        <color>ffffffff</color>
+                        <scale>2.3125</scale>
+                        <heading>0.0</heading>
+                        <Icon/>
+                    </IconStyle>
+                    <LabelStyle>
+                        <color>ff000000</color>
+                        <scale>0.9</scale>
+                    </LabelStyle>
+                </Style>
+                <Point>
+                    <coordinates>19.93559068298719,39.74634241189563</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="KEP_POINTS.6">
+                <name>ΚΕΠ Κερκυραίων</name>
+                <description>&lt;h4&gt;KEP_POINTS&lt;/h4&gt;
+
+&lt;ul class="textattributes"&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;gid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;6&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Id_Kep&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ 0329&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;KEP_name&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ Κερκυραίων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Dim_Enotita&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Κερκυραίων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Co_Location&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Περιφέρεια Ιονίων ΝήσωνΝ&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Address&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Σαμάρα 13&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Tel1&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26613.62103&lt;/span&gt;&lt;/li&gt;
+  
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Fax&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26610.42711&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Email&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;n.kerkiras@kep.gov.gr&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Longitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;19.9202&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Latitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;39.6214&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;X_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;149625.0&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Y_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;4393410.0&lt;/span&gt;&lt;/li&gt;
+  
+&lt;/ul&gt;
+</description>
+                <LookAt>
+                    <longitude>19.92018398334787</longitude>
+                    <latitude>39.62141141233374</latitude>
+                    <altitude>0.0</altitude>
+                    <heading>0.0</heading>
+                    <tilt>0.0</tilt>
+                    <range>0.0</range>
+                    <altitudeMode>clampToGround</altitudeMode>
+                </LookAt>
+                <Style>
+                    <IconStyle>
+                        <color>ffffffff</color>
+                        <scale>2.3125</scale>
+                        <heading>0.0</heading>
+                        <Icon/>
+                    </IconStyle>
+                    <LabelStyle>
+                        <color>ff000000</color>
+                        <scale>0.9</scale>
+                    </LabelStyle>
+                </Style>
+                <Point>
+                    <coordinates>19.920183983347876,39.621411412333735</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="KEP_POINTS.7">
+                <name>ΚΕΠ Κορισσίων</name>
+                <description>&lt;h4&gt;KEP_POINTS&lt;/h4&gt;
+
+&lt;ul class="textattributes"&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;gid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;7&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Id_Kep&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ 0426&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;KEP_name&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ Κορισσίων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Dim_Enotita&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Κορισσίων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Co_Location&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Γραφεία Δ.Ε. Κορισσίων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Address&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Αργυράδες&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Tel1&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26623.60402&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Tel2&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26623.60403&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Fax&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26623.60416&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Email&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;d.korission@kep.gov.gr&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Longitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;19.9729&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Latitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;39.4377&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;X_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;153238.0&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Y_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;4372810.0&lt;/span&gt;&lt;/li&gt;
+  
+&lt;/ul&gt;
+</description>
+                <LookAt>
+                    <longitude>19.972908383817227</longitude>
+                    <latitude>39.43768181293466</latitude>
+                    <altitude>0.0</altitude>
+                    <heading>0.0</heading>
+                    <tilt>0.0</tilt>
+                    <range>0.0</range>
+                    <altitudeMode>clampToGround</altitudeMode>
+                </LookAt>
+                <Style>
+                    <IconStyle>
+                        <color>ffffffff</color>
+                        <scale>2.3125</scale>
+                        <heading>0.0</heading>
+                        <Icon/>
+                    </IconStyle>
+                    <LabelStyle>
+                        <color>ff000000</color>
+                        <scale>0.9</scale>
+                    </LabelStyle>
+                </Style>
+                <Point>
+                    <coordinates>19.972908383817227,39.43768181293466</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="KEP_POINTS.8">
+                <name>ΚΕΠ Λευκιμμαίων</name>
+                <description>&lt;h4&gt;KEP_POINTS&lt;/h4&gt;
+
+&lt;ul class="textattributes"&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;gid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;8&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Id_Kep&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ 0427&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;KEP_name&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ Λευκιμμαίων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Dim_Enotita&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Λευκιμμαίων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Co_Location&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Γραφεία Δ.Ε. Λευκιμμαίων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Address&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;21η Μαρτίου&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Tel1&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26623.60230&lt;/span&gt;&lt;/li&gt;
+  
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Fax&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26620.29019&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Email&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;d.lefkimmaion@kep.gov.gr&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Longitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;20.066&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Latitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;39.4242&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;X_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;161191.0&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Y_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;4370950.0&lt;/span&gt;&lt;/li&gt;
+  
+&lt;/ul&gt;
+</description>
+                <LookAt>
+                    <longitude>20.066039383780094</longitude>
+                    <latitude>39.42417141292212</latitude>
+                    <altitude>0.0</altitude>
+                    <heading>0.0</heading>
+                    <tilt>0.0</tilt>
+                    <range>0.0</range>
+                    <altitudeMode>clampToGround</altitudeMode>
+                </LookAt>
+                <Style>
+                    <IconStyle>
+                        <color>ffffffff</color>
+                        <scale>2.3125</scale>
+                        <heading>0.0</heading>
+                        <Icon/>
+                    </IconStyle>
+                    <LabelStyle>
+                        <color>ff000000</color>
+                        <scale>0.9</scale>
+                    </LabelStyle>
+                </Style>
+                <Point>
+                    <coordinates>20.066039383780094,39.42417141292213</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="KEP_POINTS.9">
+                <name>ΚΕΠ Μελιτειέων</name>
+                <description>&lt;h4&gt;KEP_POINTS&lt;/h4&gt;
+
+&lt;ul class="textattributes"&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;gid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;9&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Id_Kep&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ 0242&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;KEP_name&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ Μελιτειέων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Dim_Enotita&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Μελιτειέων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Co_Location&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Γραφεία Δ.Ε. Μελιτειέων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Address&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Βραγκανιώτικα&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Tel1&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26610.80298&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Tel2&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26613.60340&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Fax&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26610.80298&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Email&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;d.meliteieon@kep.gov.gr&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Longitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;19.9169&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Latitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;39.477&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;X_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;148616.0&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Y_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;4377390.0&lt;/span&gt;&lt;/li&gt;
+  
+&lt;/ul&gt;
+</description>
+                <LookAt>
+                    <longitude>19.916926183751542</longitude>
+                    <latitude>39.47698431283105</latitude>
+                    <altitude>0.0</altitude>
+                    <heading>0.0</heading>
+                    <tilt>0.0</tilt>
+                    <range>0.0</range>
+                    <altitudeMode>clampToGround</altitudeMode>
+                </LookAt>
+                <Style>
+                    <IconStyle>
+                        <color>ffffffff</color>
+                        <scale>2.3125</scale>
+                        <heading>0.0</heading>
+                        <Icon/>
+                    </IconStyle>
+                    <LabelStyle>
+                        <color>ff000000</color>
+                        <scale>0.9</scale>
+                    </LabelStyle>
+                </Style>
+                <Point>
+                    <coordinates>19.916926183751542,39.47698431283103</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="KEP_POINTS.11">
+                <name>ΚΕΠ Παρελίων</name>
+                <description>&lt;h4&gt;KEP_POINTS&lt;/h4&gt;
+
+&lt;ul class="textattributes"&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;gid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;11&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Id_Kep&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ 0681&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;KEP_name&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ Παρελίων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Dim_Enotita&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Παρελίων&lt;/span&gt;&lt;/li&gt;
+  
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Address&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Κοκκίνι&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Tel1&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26610.95303-5&lt;/span&gt;&lt;/li&gt;
+  
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Fax&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26610.95305&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Email&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;d.parelion@kep.gov.gr&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Longitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;19.8152&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Latitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;39.6127&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;X_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;140566.0&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Y_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;4392850.0&lt;/span&gt;&lt;/li&gt;
+  
+&lt;/ul&gt;
+</description>
+                <LookAt>
+                    <longitude>19.815218683452244</longitude>
+                    <latitude>39.61266211241075</latitude>
+                    <altitude>0.0</altitude>
+                    <heading>0.0</heading>
+                    <tilt>0.0</tilt>
+                    <range>0.0</range>
+                    <altitudeMode>clampToGround</altitudeMode>
+                </LookAt>
+                <Style>
+                    <IconStyle>
+                        <color>ffffffff</color>
+                        <scale>2.3125</scale>
+                        <heading>0.0</heading>
+                        <Icon/>
+                    </IconStyle>
+                    <LabelStyle>
+                        <color>ff000000</color>
+                        <scale>0.9</scale>
+                    </LabelStyle>
+                </Style>
+                <Point>
+                    <coordinates>19.815218683452244,39.61266211241075</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="KEP_POINTS.12">
+                <name>ΚΕΠ Φαιάκων</name>
+                <description>&lt;h4&gt;KEP_POINTS&lt;/h4&gt;
+
+&lt;ul class="textattributes"&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;gid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;12&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Id_Kep&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ 0130&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;KEP_name&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ Φαιάκων&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Dim_Enotita&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Φαιάκων&lt;/span&gt;&lt;/li&gt;
+  
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Address&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Ύψος&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Tel1&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26610.80183&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Tel2&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26613.62558&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Fax&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26610.80185&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Email&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;d.faiakon@kep.gov.gr&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Longitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;19.8384&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Latitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;39.6984&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;X_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;142997.0&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Y_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;4402290.0&lt;/span&gt;&lt;/li&gt;
+  
+&lt;/ul&gt;
+</description>
+                <LookAt>
+                    <longitude>19.838377683196853</longitude>
+                    <latitude>39.698443012105535</latitude>
+                    <altitude>0.0</altitude>
+                    <heading>0.0</heading>
+                    <tilt>0.0</tilt>
+                    <range>0.0</range>
+                    <altitudeMode>clampToGround</altitudeMode>
+                </LookAt>
+                <Style>
+                    <IconStyle>
+                        <color>ffffffff</color>
+                        <scale>2.3125</scale>
+                        <heading>0.0</heading>
+                        <Icon/>
+                    </IconStyle>
+                    <LabelStyle>
+                        <color>ff000000</color>
+                        <scale>0.9</scale>
+                    </LabelStyle>
+                </Style>
+                <Point>
+                    <coordinates>19.83837768319685,39.698443012105535</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="KEP_POINTS.10">
+                <name>ΚΕΠ Παλαιοκαστριτών</name>
+                <description>&lt;h4&gt;KEP_POINTS&lt;/h4&gt;
+
+&lt;ul class="textattributes"&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;gid&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;10&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Id_Kep&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ 0288&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;KEP_name&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;ΚΕΠ Παλαιοκαστριτών&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Dim_Enotita&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Παλαιοκαστριτών&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Co_Location&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Γραφεία Δ.Ε. Παλαιοκαστριτών&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Address&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;Εθν. Παλαιοκαστρίτσας θέση Σταυρός&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Tel1&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26630.42120&lt;/span&gt;&lt;/li&gt;
+  
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Fax&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;26630.42160&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Email&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;d.palaiokastriton@kep.gov.gr&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Longitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;19.7359&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Latitude&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;39.6813&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;X_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;134114.0&lt;/span&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;span class="atr-name"&gt;Y_Egsa87&lt;/span&gt;:&lt;/strong&gt; &lt;span class="atr-value"&gt;4400800.0&lt;/span&gt;&lt;/li&gt;
+  
+&lt;/ul&gt;
+</description>
+                <LookAt>
+                    <longitude>19.735869483320556</longitude>
+                    <latitude>39.68128331219986</latitude>
+                    <altitude>0.0</altitude>
+                    <heading>0.0</heading>
+                    <tilt>0.0</tilt>
+                    <range>0.0</range>
+                    <altitudeMode>clampToGround</altitudeMode>
+                </LookAt>
+                <Style>
+                    <IconStyle>
+                        <color>ffffffff</color>
+                        <scale>2.3125</scale>
+                        <heading>0.0</heading>
+                        <Icon/>
+                    </IconStyle>
+                    <LabelStyle>
+                        <color>ff000000</color>
+                        <scale>0.9</scale>
+                    </LabelStyle>
+                </Style>
+                <Point>
+                    <coordinates>19.735869483320553,39.68128331219986</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Untitled layer</name>
+    <Style id="line-000000-1200-nodesc-normal">
+      <LineStyle>
+        <color>ff000000</color>
+        <width>1.2</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="line-000000-1200-nodesc-highlight">
+      <LineStyle>
+        <color>ff000000</color>
+        <width>1.8</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="line-000000-1200-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#line-000000-1200-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#line-000000-1200-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Placemark>
+      <name>Path</name>
+      <styleUrl>#line-000000-1200-nodesc</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.9152095,39.6161133,0
+          19.9152605,39.6160803,0
+          19.9152873,39.6160389,0
+          19.9152927,39.6159976,0
+          19.9152954,39.6159584,0
+          19.9153168,39.6159129,0
+          19.915349,39.6158674,0
+          19.9153839,39.6158241,0
+          19.9154697,39.6157683,0
+          19.9155904,39.6157145,0
+          19.9156682,39.6156774,0
+          19.9157218,39.6156464,0
+          19.9157728,39.6156071,0
+          19.9158264,39.6155534,0
+          19.9159203,39.6154769,0
+          19.9161778,39.6153034,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Path</name>
+      <styleUrl>#line-000000-1200-nodesc</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.9155543,39.6141356,0
+          19.9156455,39.6140943,0
+          19.9157554,39.6140323,0
+          19.9158922,39.6139621,0
+          19.9160076,39.6138753,0
+          19.9161229,39.6137554,0
+          19.9162168,39.6136232,0
+          19.9162993,39.6134096,0
+          19.9163892,39.6131751,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

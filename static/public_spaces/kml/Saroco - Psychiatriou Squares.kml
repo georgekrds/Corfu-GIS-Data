@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Saroco - Psychiatrio Squares.xlsx</name>
+    <Style id="poly-000000-1200-76-normal">
+      <LineStyle>
+        <color>ff000000</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4c000000</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-000000-1200-76-highlight">
+      <LineStyle>
+        <color>ff000000</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4c000000</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-000000-1200-76">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-000000-1200-76-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-000000-1200-76-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Placemark>
+      <name>park</name>
+      <description><![CDATA[NAME GREEK: Πλατεία Σαρόκο<br>NAME ENGLISH: Saroco Square<br>ALTERNATIVE NAME GREEK: Πλατεία Γεωργίου Θεοτόκη<br>ALTERNATIVE NAME ENGLISH: Georgiou Theotoki Square]]></description>
+      <styleUrl>#poly-000000-1200-76</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value>Πλατεία Σαρόκο</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Saroco Square</value>
+        </Data>
+        <Data name="ALTERNATIVE NAME GREEK">
+          <value>Πλατεία Γεωργίου Θεοτόκη</value>
+        </Data>
+        <Data name="ALTERNATIVE NAME ENGLISH">
+          <value>Georgiou Theotoki Square</value>
+        </Data>
+      </ExtendedData>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>
+              19.918104,39.621947,0
+              19.917805,39.622044,0
+              19.917796,39.622047,0
+              19.917742,39.622064,0
+              19.917681,39.622071,0
+              19.917628,39.622072,0
+              19.917617,39.622072,0
+              19.917588,39.62207,0
+              19.917564,39.622066,0
+              19.917537,39.622057,0
+              19.917513,39.622047,0
+              19.917492,39.622037,0
+              19.917474,39.622026,0
+              19.917458,39.622009,0
+              19.917442,39.621984,0
+              19.917433,39.621967,0
+              19.917428,39.621944,0
+              19.917426,39.62193,0
+              19.917429,39.621906,0
+              19.917438,39.621882,0
+              19.917454,39.62186,0
+              19.917469,39.621847,0
+              19.91749,39.621832,0
+              19.917538,39.621804,0
+              19.91763,39.621757,0
+              19.917651,39.621745,0
+              19.917982,39.621592,0
+              19.918147,39.621497,0
+              19.918177,39.62149,0
+              19.918207,39.621499,0
+              19.918349,39.621599,0
+              19.91846,39.621681,0
+              19.918468,39.621695,0
+              19.918473,39.621712,0
+              19.918474,39.621715,0
+              19.918478,39.621734,0
+              19.918477,39.62175,0
+              19.918473,39.621764,0
+              19.918465,39.621782,0
+              19.918454,39.621798,0
+              19.918433,39.621817,0
+              19.918413,39.621831,0
+              19.918385,39.621849,0
+              19.918359,39.621861,0
+              19.918201,39.621914,0
+              19.918178,39.621922,0
+              19.918104,39.621947,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>park</name>
+      <description><![CDATA[NAME GREEK: Πλατεία Ψυχιατρείου<br>NAME ENGLISH: Psychiatriou Square<br>ALTERNATIVE NAME GREEK: <br>ALTERNATIVE NAME ENGLISH: ]]></description>
+      <styleUrl>#poly-000000-1200-76</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value>Πλατεία Ψυχιατρείου</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Psychiatriou Square</value>
+        </Data>
+        <Data name="ALTERNATIVE NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="ALTERNATIVE NAME ENGLISH">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>
+              19.916127,39.62142,0
+              19.916139,39.621404,0
+              19.916168,39.621366,0
+              19.916209,39.621311,0
+              19.916236,39.621276,0
+              19.916278,39.621256,0
+              19.916321,39.62125,0
+              19.91636,39.621261,0
+              19.91642,39.621303,0
+              19.916416,39.621344,0
+              19.916512,39.621431,0
+              19.916563,39.621441,0
+              19.916596,39.621475,0
+              19.91657,39.621494,0
+              19.916554,39.621506,0
+              19.916127,39.62142,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+        <innerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>
+              19.916456,39.621462,0
+              19.916206,39.621412,0
+              19.91624,39.621349,0
+              19.916356,39.621339,0
+              19.916472,39.621441,0
+              19.916477,39.62145,0
+              19.916477,39.62146,0
+              19.916467,39.621463,0
+              19.916456,39.621462,0
+            </coordinates>
+          </LinearRing>
+        </innerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

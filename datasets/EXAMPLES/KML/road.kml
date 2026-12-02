@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="1" id="1">
+	<SimpleField name="id" type="float"></SimpleField>
+	<SimpleField name="StreetName" type="string"></SimpleField>
+	<SimpleField name="L_FROM" type="int"></SimpleField>
+	<SimpleField name="L_TO" type="int"></SimpleField>
+	<SimpleField name="R_FROM" type="int"></SimpleField>
+	<SimpleField name="R_TO" type="int"></SimpleField>
+	<SimpleField name="CITY" type="string"></SimpleField>
+	<SimpleField name="STATE" type="string"></SimpleField>
+	<SimpleField name="POSTALCODE" type="string"></SimpleField>
+	<SimpleField name="SURFACE" type="string"></SimpleField>
+	<SimpleField name="SPEEDLIMIT" type="int"></SimpleField>
+</Schema>
+<Folder><name>1</name>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">1</SimpleData>
+		<SimpleData name="StreetName">Jefferson Avenue</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.203126325148,47.9353800079388 -122.203118666036,47.9346026006445</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">2</SimpleData>
+		<SimpleData name="StreetName">Adams Avenue</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.203118666036,47.9346026006445 -122.201244098269,47.9346006763545</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">3</SimpleData>
+		<SimpleData name="StreetName">Lombard Avenue</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.201244098269,47.9346006763545 -122.201228780044,47.9353652552689</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">4</SimpleData>
+		<SimpleData name="StreetName">Columbia Avenue</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.201228780044,47.9353652552689 -122.203126325148,47.9353800079388</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">5</SimpleData>
+		<SimpleData name="StreetName">Jefferson Avenue</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.203126325148,47.9353800079388 -122.20308420003,47.9362439939163</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">6</SimpleData>
+		<SimpleData name="StreetName">Lombard Avenue</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.201228780044,47.9353652552689 -122.20122303571,47.9362279586732</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">7</SimpleData>
+		<SimpleData name="StreetName">Lombard Avenue</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.201244098269,47.9346006763545 -122.201297712056,47.9338187672653</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">8</SimpleData>
+		<SimpleData name="StreetName">Jefferson Avenue</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.203118666036,47.9346026006445 -122.203147387707,47.9338206915844</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">9</SimpleData>
+		<SimpleData name="StreetName">Monroe Avenue</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.203147387707,47.9338206915844 -122.201297712056,47.9338187672653</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">10</SimpleData>
+		<SimpleData name="StreetName">Columbia Avenue</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.203126325148,47.9353800079388 -122.204968557367,47.9353988412141</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">11</SimpleData>
+		<SimpleData name="StreetName">Washington Avenue</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.204968557367,47.9353988412141 -122.204971391731,47.9346069798613</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">12</SimpleData>
+		<SimpleData name="StreetName">Adams Avenue</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.204971391731,47.9346069798613 -122.203118666036,47.9346026006445</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">13</SimpleData>
+		<SimpleData name="StreetName">Madison Street</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.20308420003,47.9362439939163 -122.20122303571,47.9362279586732</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">14</SimpleData>
+		<SimpleData name="StreetName">Madison Street</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.20308420003,47.9362439939163 -122.204951551182,47.9362533542495</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">15</SimpleData>
+		<SimpleData name="StreetName">Washington Avenue</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.204951551182,47.9362533542495 -122.204968557367,47.9353988412141</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">16</SimpleData>
+		<SimpleData name="StreetName">Washington Avenue</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.204971391731,47.9346069798613 -122.204988397917,47.9338265003307</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#1">
+		<SimpleData name="id">17</SimpleData>
+		<SimpleData name="StreetName">Monroe Avenue</SimpleData>
+		<SimpleData name="L_FROM">99</SimpleData>
+		<SimpleData name="L_TO">1</SimpleData>
+		<SimpleData name="R_FROM">2</SimpleData>
+		<SimpleData name="R_TO">98</SimpleData>
+		<SimpleData name="CITY">Everett</SimpleData>
+		<SimpleData name="STATE">Washington</SimpleData>
+		<SimpleData name="POSTALCODE">98203</SimpleData>
+		<SimpleData name="SURFACE">Paved</SimpleData>
+		<SimpleData name="SPEEDLIMIT">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.204988397917,47.9338265003307 -122.203147387707,47.9338206915844</coordinates></LineString></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>

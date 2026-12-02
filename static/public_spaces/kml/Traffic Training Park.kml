@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Traffic Training Park.xlsx</name>
+    <Style id="poly-000000-1200-76-normal">
+      <LineStyle>
+        <color>ff000000</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4c000000</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-000000-1200-76-highlight">
+      <LineStyle>
+        <color>ff000000</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4c000000</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-000000-1200-76">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-000000-1200-76-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-000000-1200-76-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Placemark>
+      <name>park</name>
+      <description><![CDATA[NAME GREEK: Πάρκο Κυκλοφοριακής Αγωγής<br>NAME ENGLISH: Traffic Training Park]]></description>
+      <styleUrl>#poly-000000-1200-76</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value>Πάρκο Κυκλοφοριακής Αγωγής</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Traffic Training Park</value>
+        </Data>
+      </ExtendedData>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>
+              19.887508,39.631913,0
+              19.887493,39.631876,0
+              19.887501,39.631576,0
+              19.887712,39.630728,0
+              19.888136,39.63077,0
+              19.888422,39.630798,0
+              19.888496,39.630808,0
+              19.888555,39.630828,0
+              19.888548,39.630839,0
+              19.888539,39.630853,0
+              19.888526,39.630872,0
+              19.888448,39.630877,0
+              19.888376,39.630919,0
+              19.8878,39.631696,0
+              19.887649,39.631879,0
+              19.887604,39.631928,0
+              19.887566,39.631932,0
+              19.887526,39.631931,0
+              19.887508,39.631913,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

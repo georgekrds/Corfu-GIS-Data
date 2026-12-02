@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>gides.xlsx</name>
+    <Style id="line-000000-1200-normal">
+      <LineStyle>
+        <color>ff000000</color>
+        <width>1.2</width>
+      </LineStyle>
+    </Style>
+    <Style id="line-000000-1200-highlight">
+      <LineStyle>
+        <color>ff000000</color>
+        <width>1.8</width>
+      </LineStyle>
+    </Style>
+    <StyleMap id="line-000000-1200">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#line-000000-1200-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#line-000000-1200-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Placemark>
+      <name>Trail</name>
+      <description><![CDATA[NAME GREEK: Γίδες<br>NAME ENGLISH: Gides<br>ELEV: ]]></description>
+      <styleUrl>#line-000000-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value>Γίδες</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Gides</value>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.881735,39.570485,0
+          19.881719,39.570539,0
+          19.881699,39.570667,0
+          19.881644,39.570706,0
+          19.881562,39.570736,0
+          19.881319,39.570725,0
+          19.881263,39.570713,0
+          19.881131,39.570704,0
+          19.881046,39.570705,0
+          19.880815,39.570727,0
+          19.880653,39.570746,0
+          19.880547,39.570792,0
+          19.880385,39.570953,0
+          19.880248,39.571068,0
+          19.879996,39.571345,0
+          19.87986,39.57145,0
+          19.879527,39.571624,0
+          19.879448,39.571681,0
+          19.879397,39.571719,0
+          19.879344,39.571741,0
+          19.879285,39.571754,0
+          19.878936,39.571804,0
+          19.87866,39.571851,0
+          19.87859,39.57186,0
+          19.878525,39.571848,0
+          19.878439,39.571805,0
+          19.878367,39.571716,0
+          19.878218,39.571565,0
+          19.878098,39.57144,0
+          19.878062,39.571402,0
+          19.877949,39.571243,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Trail</name>
+      <description><![CDATA[NAME GREEK: Γίδες<br>NAME ENGLISH: Gides<br>ELEV: ]]></description>
+      <styleUrl>#line-000000-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value>Γίδες</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Gides</value>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.882912,39.570091,0
+          19.882702,39.570185,0
+          19.882616,39.57022,0
+          19.882568,39.570203,0
+          19.882505,39.570187,0
+          19.882436,39.570208,0
+          19.882351,39.570253,0
+          19.882172,39.570358,0
+          19.882002,39.570437,0
+          19.881926,39.570459,0
+          19.881809,39.570441,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Trail</name>
+      <description><![CDATA[NAME GREEK: Γίδες<br>NAME ENGLISH: Gides<br>ELEV: bridge]]></description>
+      <styleUrl>#line-000000-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value>Γίδες</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Gides</value>
+        </Data>
+        <Data name="ELEV">
+          <value>bridge</value>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.881809,39.570441,0
+          19.881767,39.570462,0
+          19.881735,39.570485,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Trail</name>
+      <description><![CDATA[NAME GREEK: Γίδες<br>NAME ENGLISH: Gides<br>ELEV: ]]></description>
+      <styleUrl>#line-000000-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value>Γίδες</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Gides</value>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.877949,39.571243,0
+          19.87794,39.57117,0
+          19.877932,39.571095,0
+          19.877944,39.57098,0
+          19.877947,39.570854,0
+          19.877923,39.570811,0
+          19.877902,39.570782,0
+          19.877866,39.570761,0
+          19.87779,39.570723,0
+          19.877732,39.570685,0
+          19.877706,39.570645,0
+          19.877703,39.570603,0
+          19.877723,39.570567,0
+          19.877793,39.570523,0
+          19.877876,39.570483,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-000000-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.884064,39.56926,0
+          19.883964,39.569401,0
+          19.883844,39.56953,0
+          19.883589,39.569611,0
+          19.883516,39.569691,0
+          19.883473,39.569921,0
+          19.883476,39.570024,0
+          19.883136,39.570058,0
+          19.882912,39.570091,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>
