@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name><![CDATA[theater & district.xlsx]]></name>
+    <Style id="poly-000000-1200-76-normal">
+      <LineStyle>
+        <color>ff000000</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4c000000</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-000000-1200-76-highlight">
+      <LineStyle>
+        <color>ff000000</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4c000000</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-000000-1200-76">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-000000-1200-76-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-000000-1200-76-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Placemark>
+      <name>business</name>
+      <description><![CDATA[NAME GREEK: Περιφέρεια Ιονίων Νήσων<br>NAME ENGLISH: Ionian Islands District Administration]]></description>
+      <styleUrl>#poly-000000-1200-76</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value>Περιφέρεια Ιονίων Νήσων</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Ionian Islands District Administration</value>
+        </Data>
+      </ExtendedData>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>
+              19.9201193,39.6214382,0
+              19.9201493,39.6214142,0
+              19.9201043,39.6213812,0
+              19.9203313,39.6212012,0
+              19.9203753,39.6212352,0
+              19.9204643,39.6213002,0
+              19.9204903,39.6213202,0
+              19.9206113,39.6214112,0
+              19.9206463,39.6214362,0
+              19.9204233,39.6216142,0
+              19.9203883,39.6215882,0
+              19.9203553,39.6216142,0
+              19.9201553,39.6214642,0
+              19.9201423,39.6214552,0
+              19.9201293,39.6214452,0
+              19.9201193,39.6214382,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+        <innerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>
+              19.9203893,39.6213342,0
+              19.9204833,39.6214032,0
+              19.9203983,39.6214722,0
+              19.9203043,39.6214032,0
+              19.9203893,39.6213342,0
+            </coordinates>
+          </LinearRing>
+        </innerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>business</name>
+      <description><![CDATA[NAME GREEK: Δημοτικό Θέατρο Κέρκυρας<br>NAME ENGLISH: Municipal Theatre of Corfu]]></description>
+      <styleUrl>#poly-000000-1200-76</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value>Δημοτικό Θέατρο Κέρκυρας</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Municipal Theatre of Corfu</value>
+        </Data>
+      </ExtendedData>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>
+              19.9192632,39.6220841,0
+              19.9195092,39.6218921,0
+              19.9198482,39.6216271,0
+              19.9199952,39.6217361,0
+              19.9201512,39.6218521,0
+              19.9198242,39.6221211,0
+              19.9195832,39.6223201,0
+              19.9195672,39.6223081,0
+              19.9192632,39.6220841,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

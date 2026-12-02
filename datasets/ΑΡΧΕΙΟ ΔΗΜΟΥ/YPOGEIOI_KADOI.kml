@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:ns2="http://www.google.com/kml/ext/2.2" xmlns:ns3="http://www.w3.org/2005/Atom" xmlns:ns4="urn:oasis:names:tc:ciq:xsdschema:xAL:2.0">
+    <Document>
+        <Schema name="YPOGEIOI_KADOI_1" id="YPOGEIOI_KADOI_1">
+            <SimpleField type="int" name="gid"/>
+            <SimpleField type="int" name="SerialNo"/>
+            <SimpleField type="int" name="Bins"/>
+            <SimpleField type="string" name="Location"/>
+            <SimpleField type="double" name="EGSA87_X"/>
+            <SimpleField type="double" name="EGSA87_Y"/>
+        </Schema>
+        <Folder>
+            <name>YPOGEIOI_KADOI</name>
+            <Placemark id="YPOGEIOI_KADOI.1">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">1</SimpleData>
+                        <SimpleData name="SerialNo">1</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Άνω Πλατεία - Καποδιστρίου</SimpleData>
+                        <SimpleData name="EGSA87_X">149934.5</SimpleData>
+                        <SimpleData name="EGSA87_Y">4393459.9</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.92375581885109,39.621980155137045</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.2">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">2</SimpleData>
+                        <SimpleData name="SerialNo">44</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Αρχή Καποδιστρίου</SimpleData>
+                        <SimpleData name="EGSA87_X">149926.8</SimpleData>
+                        <SimpleData name="EGSA87_Y">4393582.8</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.92360043301837,39.62308110347336</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.3">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">3</SimpleData>
+                        <SimpleData name="SerialNo">3</SimpleData>
+                        <SimpleData name="Bins">1</SimpleData>
+                        <SimpleData name="Location">Κάτω Πλατεία - Έξοδος Parking</SimpleData>
+                        <SimpleData name="EGSA87_X">150025.4</SimpleData>
+                        <SimpleData name="EGSA87_Y">4393636.8</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.92471791710655,39.62360731386546</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.4">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">4</SimpleData>
+                        <SimpleData name="SerialNo">10</SimpleData>
+                        <SimpleData name="Bins">1</SimpleData>
+                        <SimpleData name="Location">Ι. Θεοτόκη (Πανεπιστήμιο)</SimpleData>
+                        <SimpleData name="EGSA87_X">149177.7</SimpleData>
+                        <SimpleData name="EGSA87_Y">4393676.9</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.914845253478777,39.623620937860935</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.5">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">5</SimpleData>
+                        <SimpleData name="SerialNo">14</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Μαντούκι (Περίπτερο ΕΛΠΑ)</SimpleData>
+                        <SimpleData name="EGSA87_X">148357.7</SimpleData>
+                        <SimpleData name="EGSA87_Y">4394039.4</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.905123686004682,39.6265429778256</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.6">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">6</SimpleData>
+                        <SimpleData name="SerialNo">18</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Μαντούκι (Προσφυγικές Κατοικίες)</SimpleData>
+                        <SimpleData name="EGSA87_X">148715.6</SimpleData>
+                        <SimpleData name="EGSA87_Y">4393654.3</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.909487392658665,39.623228767946614</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.7">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">7</SimpleData>
+                        <SimpleData name="SerialNo">19</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Μαντούκι (8ο Δημοτικό Σχολείο)</SimpleData>
+                        <SimpleData name="EGSA87_X">148776.6</SimpleData>
+                        <SimpleData name="EGSA87_Y">4393814.6</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.91011126169234,39.624693709129815</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.8">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">8</SimpleData>
+                        <SimpleData name="SerialNo">24</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Ριζοσπαστών Βουλευτών (1ο &amp; 5ο Γυμνάσιο)</SimpleData>
+                        <SimpleData name="EGSA87_X">149615.7</SimpleData>
+                        <SimpleData name="EGSA87_Y">4393316.1</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.92012673449968,39.620557550033354</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.9">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">9</SimpleData>
+                        <SimpleData name="SerialNo">27</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Μητροπολίτου Αθανασίου (Κάστρος)</SimpleData>
+                        <SimpleData name="EGSA87_X">149593.3</SimpleData>
+                        <SimpleData name="EGSA87_Y">4392707.3</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.920188116361402,39.61507624028261</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.10">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">10</SimpleData>
+                        <SimpleData name="SerialNo">29</SimpleData>
+                        <SimpleData name="Bins">1</SimpleData>
+                        <SimpleData name="Location">Αλεξάνδρου Δεσύλλα (Κόμβος Γαρίτσας)</SimpleData>
+                        <SimpleData name="EGSA87_X">149613.4</SimpleData>
+                        <SimpleData name="EGSA87_Y">4392346.7</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.920612433952257,39.611843770834966</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.11">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">11</SimpleData>
+                        <SimpleData name="SerialNo">28</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Αρχαίου Αθηναγόρα Βαραβά (Γαρίτσα)</SimpleData>
+                        <SimpleData name="EGSA87_X">149734.9</SimpleData>
+                        <SimpleData name="EGSA87_Y">4392291.9</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.92205287257827,39.61140133641461</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.13">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">13</SimpleData>
+                        <SimpleData name="SerialNo">31</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Φιγαρέτου &amp; Ναυσικάς (Κανόνι)</SimpleData>
+                        <SimpleData name="EGSA87_X">149230.7</SimpleData>
+                        <SimpleData name="EGSA87_Y">4390144.5</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.917329296464356,39.591895611127626</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.14">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">14</SimpleData>
+                        <SimpleData name="SerialNo">32</SimpleData>
+                        <SimpleData name="Bins">1</SimpleData>
+                        <SimpleData name="Location">Λ. Επτανήσου (Κουλίνες)/Περίπτερο</SimpleData>
+                        <SimpleData name="EGSA87_X">148381.6</SimpleData>
+                        <SimpleData name="EGSA87_Y">4392544.6</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.90619346937701,39.6131185837146</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.15">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">15</SimpleData>
+                        <SimpleData name="SerialNo">34</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Εργατικές Κατοικίες (Περίπτερο)</SimpleData>
+                        <SimpleData name="EGSA87_X">148237.2</SimpleData>
+                        <SimpleData name="EGSA87_Y">4392864.1</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.904347013488955,39.6159305716413</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.16">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">16</SimpleData>
+                        <SimpleData name="SerialNo">35</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Μητρ. Μεθοδίου, Πλατεία Φρονίμου</SimpleData>
+                        <SimpleData name="EGSA87_X">149303.8</SimpleData>
+                        <SimpleData name="EGSA87_Y">4393278.3</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.916521423671025,39.62009021252155</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.17">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">17</SimpleData>
+                        <SimpleData name="SerialNo">37</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Βόρεια Είσοδος Λαίκής Αγοράς</SimpleData>
+                        <SimpleData name="EGSA87_X">149395.1</SimpleData>
+                        <SimpleData name="EGSA87_Y">4393676.0</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.91737240252421,39.62370155659878</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.18">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">18</SimpleData>
+                        <SimpleData name="SerialNo">45</SimpleData>
+                        <SimpleData name="Bins">1</SimpleData>
+                        <SimpleData name="Location">Σταματίου Δεσύλλα (Πρώην Νομαρχία)</SimpleData>
+                        <SimpleData name="EGSA87_X">149644.9</SimpleData>
+                        <SimpleData name="EGSA87_Y">4393433.1</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.920403928301504,39.621621088280754</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.19">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">19</SimpleData>
+                        <SimpleData name="SerialNo">43</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Λεωφ. Δημοκρατίας &amp; Βράιλα Αρμένη</SimpleData>
+                        <SimpleData name="EGSA87_X">149785.5</SimpleData>
+                        <SimpleData name="EGSA87_Y">4393038.0</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.922246722817114,39.6181274684284</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.20">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">20</SimpleData>
+                        <SimpleData name="SerialNo">46</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Πλατεία Ανακτόρων Αγίων Μιχαήλ &amp;  Γεωργίου</SimpleData>
+                        <SimpleData name="EGSA87_X">150010.3</SimpleData>
+                        <SimpleData name="EGSA87_Y">4393820.0</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.924446383807258,39.62524735974773</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.21">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">21</SimpleData>
+                        <SimpleData name="SerialNo">48</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Δονάτου Δημουλίτσα (Villa Rossa)</SimpleData>
+                        <SimpleData name="EGSA87_X">149179.4</SimpleData>
+                        <SimpleData name="EGSA87_Y">4393131.3</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.91515426231306,39.61871835966073</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.22">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">22</SimpleData>
+                        <SimpleData name="SerialNo">49</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Χώρος Στάθμευσης (Σπηλιά)</SimpleData>
+                        <SimpleData name="EGSA87_X">149595.6</SimpleData>
+                        <SimpleData name="EGSA87_Y">4393999.2</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.919531131988684,39.62668845475533</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.23">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">23</SimpleData>
+                        <SimpleData name="SerialNo">50</SimpleData>
+                        <SimpleData name="Bins">2</SimpleData>
+                        <SimpleData name="Location">Χώρος Στάθμευσης (Σπηλιά)</SimpleData>
+                        <SimpleData name="EGSA87_X">149578.8</SimpleData>
+                        <SimpleData name="EGSA87_Y">4393998.3</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.919337099813713,39.626673754784775</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPOGEIOI_KADOI.12">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPOGEIOI_KADOI_1">
+                        <SimpleData name="gid">12</SimpleData>
+                        <SimpleData name="SerialNo">30</SimpleData>
+                        <SimpleData name="Bins">1</SimpleData>
+                        <SimpleData name="Location">Ανεμόμυλος (Ναυτίλος)</SimpleData>
+                        <SimpleData name="EGSA87_X">150208.0</SimpleData>
+                        <SimpleData name="EGSA87_Y">4392124.4</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.927638363651155,39.610088408759005</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="biike" id="biike">
+	<SimpleField name="id" type="float"></SimpleField>
+	<SimpleField name="Usage" type="string"></SimpleField>
+	<SimpleField name="Road Name" type="string"></SimpleField>
+</Schema>
+<Folder><name>biike</name>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#biike">
+		<SimpleData name="id">1</SimpleData>
+		<SimpleData name="Usage">Bike Lane</SimpleData>
+		<SimpleData name="Road Name">Pine Street</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.33431792143,47.6125591864216 -122.334647666249,47.6124219838017 -122.334777802928,47.6123500842081 -122.335307155886,47.6121284481416</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#biike">
+		<SimpleData name="id">2</SimpleData>
+		<SimpleData name="Usage">Bike Lane</SimpleData>
+		<SimpleData name="Road Name">7th Aveue</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.33431792143,47.6125591864216 -122.333415770918,47.61156775747</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#biike">
+		<SimpleData name="id">3</SimpleData>
+		<SimpleData name="Usage">Bike Lane</SimpleData>
+		<SimpleData name="Road Name">Pike Street</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.334331130793,47.6112435435917 -122.333446856168,47.611601919285</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#biike">
+		<SimpleData name="id">4</SimpleData>
+		<SimpleData name="Usage">Bike Lane</SimpleData>
+		<SimpleData name="Road Name">Pike Street</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.334331130793,47.6112435435917 -122.334655004784,47.6111432776517 -122.335338956203,47.6108616084891 -122.335411363077,47.6108101558787 -122.335461265112,47.610782450606 -122.335702947516,47.6106828434327</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#biike">
+		<SimpleData name="id">5</SimpleData>
+		<SimpleData name="Usage">Bike Lane</SimpleData>
+		<SimpleData name="Road Name">Pike Street</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.335702947516,47.6106828434327 -122.335801329744,47.6106439196305 -122.335907279837,47.6106262612818 -122.336434087241,47.6104040603936 -122.336516492868,47.6103437277021 -122.336734279169,47.6102524929003</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#biike">
+		<SimpleData name="id">6</SimpleData>
+		<SimpleData name="Usage">Bike Lane</SimpleData>
+		<SimpleData name="Road Name">Pike Street</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.336734279169,47.6102524929003 -122.337839397494,47.6097904327751</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#biike">
+		<SimpleData name="id">7</SimpleData>
+		<SimpleData name="Usage">Bike Lane</SimpleData>
+		<SimpleData name="Road Name">Pine Street</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.335307155886,47.6121284481416 -122.336281048218,47.6117225504324</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#biike">
+		<SimpleData name="id">8</SimpleData>
+		<SimpleData name="Usage">Bike Lane</SimpleData>
+		<SimpleData name="Road Name">Pine Street</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.337809966913,47.6110971505814 -122.336281048218,47.6117225504324</coordinates></LineString></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>

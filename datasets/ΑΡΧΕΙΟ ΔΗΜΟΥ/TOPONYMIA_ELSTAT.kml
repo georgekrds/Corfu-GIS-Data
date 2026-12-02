@@ -1,0 +1,3628 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:ns2="http://www.google.com/kml/ext/2.2" xmlns:ns3="http://www.w3.org/2005/Atom" xmlns:ns4="urn:oasis:names:tc:ciq:xsdschema:xAL:2.0">
+    <Document>
+        <Schema name="TOPONYMIA_ELSTAT_1" id="TOPONYMIA_ELSTAT_1">
+            <SimpleField type="int" name="gid"/>
+            <SimpleField type="int" name="Recid"/>
+            <SimpleField type="int" name="Topoid"/>
+            <SimpleField type="string" name="Description"/>
+        </Schema>
+        <Folder>
+            <name>TOPONYMIA_ELSTAT</name>
+            <Placemark id="TOPONYMIA_ELSTAT.1">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">1</SimpleData>
+                        <SimpleData name="Recid">1</SimpleData>
+                        <SimpleData name="Topoid">9552</SimpleData>
+                        <SimpleData name="Description">Άγιος Αθανάσιος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.718854188314307,39.72473088122147</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.2">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">2</SimpleData>
+                        <SimpleData name="Recid">2</SimpleData>
+                        <SimpleData name="Topoid">9554</SimpleData>
+                        <SimpleData name="Description">Αγρός, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.724745271866176,39.72096286808734</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.3">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">3</SimpleData>
+                        <SimpleData name="Recid">3</SimpleData>
+                        <SimpleData name="Topoid">9555</SimpleData>
+                        <SimpleData name="Description">Ασπιωτάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.713619523301013,39.72076153373255</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.4">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">4</SimpleData>
+                        <SimpleData name="Recid">4</SimpleData>
+                        <SimpleData name="Topoid">9556</SimpleData>
+                        <SimpleData name="Description">Μανατάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.71801322745449,39.72132882390475</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.5">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">5</SimpleData>
+                        <SimpleData name="Recid">5</SimpleData>
+                        <SimpleData name="Topoid">9557</SimpleData>
+                        <SimpleData name="Description">Ραφαλάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.732805876677478,39.71766609110304</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.6">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">6</SimpleData>
+                        <SimpleData name="Recid">6</SimpleData>
+                        <SimpleData name="Topoid">9559</SimpleData>
+                        <SimpleData name="Description">Αρκαδάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.73026986074036,39.708676213139256</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.7">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">7</SimpleData>
+                        <SimpleData name="Recid">7</SimpleData>
+                        <SimpleData name="Topoid">9561</SimpleData>
+                        <SimpleData name="Description">Άγιος Γεώργιος, ο (Τ.Κ.Αρμενάδων)</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.677792360980316,39.718898364147314</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.8">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">8</SimpleData>
+                        <SimpleData name="Recid">8</SimpleData>
+                        <SimpleData name="Topoid">9562</SimpleData>
+                        <SimpleData name="Description">Αρμενάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.690984203037804,39.74488142432747</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.9">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">9</SimpleData>
+                        <SimpleData name="Recid">9</SimpleData>
+                        <SimpleData name="Topoid">9563</SimpleData>
+                        <SimpleData name="Description">Τερμενάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.691360880341524,39.736068018207085</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.10">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">10</SimpleData>
+                        <SimpleData name="Recid">10</SimpleData>
+                        <SimpleData name="Topoid">9565</SimpleData>
+                        <SimpleData name="Description">Αφιωνίτικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.656171449524685,39.73650138944745</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.11">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">11</SimpleData>
+                        <SimpleData name="Recid">11</SimpleData>
+                        <SimpleData name="Topoid">9566</SimpleData>
+                        <SimpleData name="Description">Αφιών, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.65999478723499,39.72184198281665</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.12">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">12</SimpleData>
+                        <SimpleData name="Recid">12</SimpleData>
+                        <SimpleData name="Topoid">9568</SimpleData>
+                        <SimpleData name="Description">Γαβράδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.707583477385125,39.734636948482205</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.13">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">13</SimpleData>
+                        <SimpleData name="Recid">13</SimpleData>
+                        <SimpleData name="Topoid">9569</SimpleData>
+                        <SimpleData name="Description">Δάφνη, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.701221628460175,39.72937866423681</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.14">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">14</SimpleData>
+                        <SimpleData name="Recid">14</SimpleData>
+                        <SimpleData name="Topoid">9571</SimpleData>
+                        <SimpleData name="Description">Δροσάτον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.736572665465086,39.73354090058665</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.15">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">15</SimpleData>
+                        <SimpleData name="Recid">15</SimpleData>
+                        <SimpleData name="Topoid">9573</SimpleData>
+                        <SimpleData name="Description">Αρίλλας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.65024235438632,39.74399079077688</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.16">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">16</SimpleData>
+                        <SimpleData name="Recid">16</SimpleData>
+                        <SimpleData name="Topoid">9574</SimpleData>
+                        <SimpleData name="Description">Καββαδάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.681809986086137,39.746340841773254</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.17">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">17</SimpleData>
+                        <SimpleData name="Recid">17</SimpleData>
+                        <SimpleData name="Topoid">9575</SimpleData>
+                        <SimpleData name="Description">Σαουλάτικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.661384261541507,39.74288306449278</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.18">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">18</SimpleData>
+                        <SimpleData name="Recid">18</SimpleData>
+                        <SimpleData name="Topoid">9577</SimpleData>
+                        <SimpleData name="Description">Καστελλάνοι, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.736965238826876,39.71163283057957</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.19">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">19</SimpleData>
+                        <SimpleData name="Recid">19</SimpleData>
+                        <SimpleData name="Topoid">9578</SimpleData>
+                        <SimpleData name="Description">Τρουμπέττας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.74662047831709,39.707219601791294</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.20">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">20</SimpleData>
+                        <SimpleData name="Recid">20</SimpleData>
+                        <SimpleData name="Topoid">9580</SimpleData>
+                        <SimpleData name="Description">Κοψοχειλάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.723099587861242,39.748482826117794</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.21">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">21</SimpleData>
+                        <SimpleData name="Recid">21</SimpleData>
+                        <SimpleData name="Topoid">9581</SimpleData>
+                        <SimpleData name="Description">Μεσαριά, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.723856761483106,39.74074334670529</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.22">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">22</SimpleData>
+                        <SimpleData name="Recid">22</SimpleData>
+                        <SimpleData name="Topoid">9583</SimpleData>
+                        <SimpleData name="Description">Άγιος Γεώργιος, ο (Τ.Κ.Πάγων)</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.68132051861251,39.71654552703521</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.23">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">23</SimpleData>
+                        <SimpleData name="Recid">23</SimpleData>
+                        <SimpleData name="Topoid">9584</SimpleData>
+                        <SimpleData name="Description">Βατωνιαί, αι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.716339232797097,39.70323684312916</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.24">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">24</SimpleData>
+                        <SimpleData name="Recid">24</SimpleData>
+                        <SimpleData name="Topoid">9585</SimpleData>
+                        <SimpleData name="Description">Πάγοι, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.701524234099317,39.70831922630278</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.25">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">25</SimpleData>
+                        <SimpleData name="Recid">25</SimpleData>
+                        <SimpleData name="Topoid">9586</SimpleData>
+                        <SimpleData name="Description">Πρινύλας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.69668232176155,39.70516801484935</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.26">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">26</SimpleData>
+                        <SimpleData name="Recid">26</SimpleData>
+                        <SimpleData name="Topoid">9588</SimpleData>
+                        <SimpleData name="Description">Ραχτάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.696607513425946,39.74855318696623</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.27">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">27</SimpleData>
+                        <SimpleData name="Recid">27</SimpleData>
+                        <SimpleData name="Topoid">9590</SimpleData>
+                        <SimpleData name="Description">Χωρεπίσκοποι, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.741680079487725,39.72222089632056</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.28">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">28</SimpleData>
+                        <SimpleData name="Recid">28</SimpleData>
+                        <SimpleData name="Topoid">9593</SimpleData>
+                        <SimpleData name="Description">Άγιος Γεώργιος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.876830184956333,39.58988968605312</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.29">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">29</SimpleData>
+                        <SimpleData name="Recid">29</SimpleData>
+                        <SimpleData name="Topoid">9594</SimpleData>
+                        <SimpleData name="Description">Βιρός, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.88181161311528,39.58324175699037</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.30">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">30</SimpleData>
+                        <SimpleData name="Recid">30</SimpleData>
+                        <SimpleData name="Topoid">9595</SimpleData>
+                        <SimpleData name="Description">Καστανέα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.88410463167704,39.592797860664895</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.31">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">31</SimpleData>
+                        <SimpleData name="Recid">31</SimpleData>
+                        <SimpleData name="Topoid">9596</SimpleData>
+                        <SimpleData name="Description">Μπαστούνιον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.87476659170705,39.595417285050736</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.32">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">32</SimpleData>
+                        <SimpleData name="Recid">32</SimpleData>
+                        <SimpleData name="Topoid">9598</SimpleData>
+                        <SimpleData name="Description">Γαστούρι, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.898751455149316,39.56156587336583</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.33">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">33</SimpleData>
+                        <SimpleData name="Recid">33</SimpleData>
+                        <SimpleData name="Topoid">9599</SimpleData>
+                        <SimpleData name="Description">Πέραμα, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.913355241587546,39.58260259882721</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.34">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">34</SimpleData>
+                        <SimpleData name="Recid">34</SimpleData>
+                        <SimpleData name="Topoid">9601</SimpleData>
+                        <SimpleData name="Description">Κυνοπιάσται, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.883497370662713,39.5685123439514</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.35">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">35</SimpleData>
+                        <SimpleData name="Recid">35</SimpleData>
+                        <SimpleData name="Topoid">9602</SimpleData>
+                        <SimpleData name="Description">Πικουλάτικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.899601353185247,39.57889076862839</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.36">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">36</SimpleData>
+                        <SimpleData name="Recid">36</SimpleData>
+                        <SimpleData name="Topoid">9603</SimpleData>
+                        <SimpleData name="Description">Σουλαίικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.892203620701608,39.57423944968872</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.37">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">37</SimpleData>
+                        <SimpleData name="Recid">37</SimpleData>
+                        <SimpleData name="Topoid">9604</SimpleData>
+                        <SimpleData name="Description">Χρυσηίς, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.89860477436747,39.59091137524445</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.38">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">38</SimpleData>
+                        <SimpleData name="Recid">38</SimpleData>
+                        <SimpleData name="Topoid">9606</SimpleData>
+                        <SimpleData name="Description">Άγιος Προκόπιος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.875234617591243,39.57033168123067</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.39">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">39</SimpleData>
+                        <SimpleData name="Recid">39</SimpleData>
+                        <SimpleData name="Topoid">9608</SimpleData>
+                        <SimpleData name="Description">Άγιοι Δέκα, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.886788291012532,39.554055837498304</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.40">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">40</SimpleData>
+                        <SimpleData name="Recid">40</SimpleData>
+                        <SimpleData name="Topoid">9610</SimpleData>
+                        <SimpleData name="Description">Άνω Γαρούνα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.872625263474056,39.546503026572935</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.41">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">41</SimpleData>
+                        <SimpleData name="Recid">41</SimpleData>
+                        <SimpleData name="Topoid">9612</SimpleData>
+                        <SimpleData name="Description">Βαρυπατάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.848609067297183,39.58454156340094</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.42">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">42</SimpleData>
+                        <SimpleData name="Recid">42</SimpleData>
+                        <SimpleData name="Topoid">9614</SimpleData>
+                        <SimpleData name="Description">Καλαφατιώνες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.860463301166767,39.580336891266015</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.43">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">43</SimpleData>
+                        <SimpleData name="Recid">43</SimpleData>
+                        <SimpleData name="Topoid">9616</SimpleData>
+                        <SimpleData name="Description">Αλεποχώριον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.87233166468918,39.55644228645639</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.44">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">44</SimpleData>
+                        <SimpleData name="Recid">44</SimpleData>
+                        <SimpleData name="Topoid">9617</SimpleData>
+                        <SimpleData name="Description">Καμάρα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.865555827736973,39.556279435508195</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.45">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">45</SimpleData>
+                        <SimpleData name="Recid">45</SimpleData>
+                        <SimpleData name="Topoid">9618</SimpleData>
+                        <SimpleData name="Description">Καρδαμάτικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.867790709373843,39.55924139403829</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.46">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">46</SimpleData>
+                        <SimpleData name="Recid">46</SimpleData>
+                        <SimpleData name="Topoid">9620</SimpleData>
+                        <SimpleData name="Description">Εσταυρωμένος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.873386409009914,39.578246484147854</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.47">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">47</SimpleData>
+                        <SimpleData name="Recid">47</SimpleData>
+                        <SimpleData name="Topoid">9621</SimpleData>
+                        <SimpleData name="Description">Καστελλάνοι, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.86536703831661,39.56803686484411</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.48">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">48</SimpleData>
+                        <SimpleData name="Recid">48</SimpleData>
+                        <SimpleData name="Topoid">9623</SimpleData>
+                        <SimpleData name="Description">Άγιος Γόρδιος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.851079779146126,39.54652434292787</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.49">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">49</SimpleData>
+                        <SimpleData name="Recid">49</SimpleData>
+                        <SimpleData name="Topoid">9624</SimpleData>
+                        <SimpleData name="Description">Κάτω Γαρούνα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.86466417567494,39.539288178692836</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.50">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">50</SimpleData>
+                        <SimpleData name="Recid">50</SimpleData>
+                        <SimpleData name="Topoid">9626</SimpleData>
+                        <SimpleData name="Description">Κουραμάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.854260295487514,39.570837706665124</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.51">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">51</SimpleData>
+                        <SimpleData name="Recid">51</SimpleData>
+                        <SimpleData name="Topoid">9628</SimpleData>
+                        <SimpleData name="Description">Μπενίτσαι, αι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.913673431171848,39.54459720945772</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.52">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">52</SimpleData>
+                        <SimpleData name="Recid">52</SimpleData>
+                        <SimpleData name="Topoid">9630</SimpleData>
+                        <SimpleData name="Description">Δαφνάτα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.906877955375194,39.533162619421425</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.53">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">53</SimpleData>
+                        <SimpleData name="Recid">53</SimpleData>
+                        <SimpleData name="Topoid">9631</SimpleData>
+                        <SimpleData name="Description">Κομιανάτα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.90601525416394,39.5292955049735</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.54">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">54</SimpleData>
+                        <SimpleData name="Recid">54</SimpleData>
+                        <SimpleData name="Topoid">9632</SimpleData>
+                        <SimpleData name="Description">Κορνάτα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.901006672716278,39.517311909613476</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.55">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">55</SimpleData>
+                        <SimpleData name="Recid">55</SimpleData>
+                        <SimpleData name="Topoid">9633</SimpleData>
+                        <SimpleData name="Description">Λουκάτα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.90129665959241,39.5381835150516</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.56">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">56</SimpleData>
+                        <SimpleData name="Recid">56</SimpleData>
+                        <SimpleData name="Topoid">9634</SimpleData>
+                        <SimpleData name="Description">Μακράτα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.898614999059255,39.53896274009938</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.57">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">57</SimpleData>
+                        <SimpleData name="Recid">57</SimpleData>
+                        <SimpleData name="Topoid">9635</SimpleData>
+                        <SimpleData name="Description">Χαλιδιάτα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.902421276869536,39.53618979073277</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.58">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">58</SimpleData>
+                        <SimpleData name="Recid">58</SimpleData>
+                        <SimpleData name="Topoid">9641</SimpleData>
+                        <SimpleData name="Description">Αγία Πελαγία, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.65737183628409,39.76555707519561</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.59">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">59</SimpleData>
+                        <SimpleData name="Recid">59</SimpleData>
+                        <SimpleData name="Topoid">9642</SimpleData>
+                        <SimpleData name="Description">Άγιος Στέφανος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.644095175385164,39.75269227856987</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.60">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">60</SimpleData>
+                        <SimpleData name="Recid">60</SimpleData>
+                        <SimpleData name="Topoid">9643</SimpleData>
+                        <SimpleData name="Description">Αυλιώται, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.6618147393883,39.77723626896434</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.61">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">61</SimpleData>
+                        <SimpleData name="Recid">61</SimpleData>
+                        <SimpleData name="Topoid">9644</SimpleData>
+                        <SimpleData name="Description">Γαρνάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.662552849267346,39.76502355215251</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.62">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">62</SimpleData>
+                        <SimpleData name="Recid">62</SimpleData>
+                        <SimpleData name="Topoid">9645</SimpleData>
+                        <SimpleData name="Description">Κουκνικάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.67661213328332,39.77301132298769</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.63">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">63</SimpleData>
+                        <SimpleData name="Recid">63</SimpleData>
+                        <SimpleData name="Topoid">9646</SimpleData>
+                        <SimpleData name="Description">Στάουσα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.6643881802853,39.766700465686604</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.64">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">64</SimpleData>
+                        <SimpleData name="Recid">64</SimpleData>
+                        <SimpleData name="Topoid">9648</SimpleData>
+                        <SimpleData name="Description">Άγιος Ιωάννης, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.723464822179068,39.78653996699917</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.65">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">65</SimpleData>
+                        <SimpleData name="Recid">65</SimpleData>
+                        <SimpleData name="Topoid">9649</SimpleData>
+                        <SimpleData name="Description">Αστρακερή, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.753965441039515,39.79555336755068</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.66">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">66</SimpleData>
+                        <SimpleData name="Recid">66</SimpleData>
+                        <SimpleData name="Topoid">9650</SimpleData>
+                        <SimpleData name="Description">Καρουσάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.744819839876357,39.780473050931015</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.67">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">67</SimpleData>
+                        <SimpleData name="Recid">67</SimpleData>
+                        <SimpleData name="Topoid">9651</SimpleData>
+                        <SimpleData name="Description">Ρόδα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.776541326645194,39.78714930228646</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.68">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">68</SimpleData>
+                        <SimpleData name="Recid">68</SimpleData>
+                        <SimpleData name="Topoid">9653</SimpleData>
+                        <SimpleData name="Description">Αρίλλας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.647072454914948,39.746417877998404</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.69">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">69</SimpleData>
+                        <SimpleData name="Recid">69</SimpleData>
+                        <SimpleData name="Topoid">9654</SimpleData>
+                        <SimpleData name="Description">Γουσάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.696998139430224,39.77656559371075</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.70">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">70</SimpleData>
+                        <SimpleData name="Recid">70</SimpleData>
+                        <SimpleData name="Topoid">9655</SimpleData>
+                        <SimpleData name="Description">Μαγουλάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.675209239676423,39.755988600833504</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.71">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">71</SimpleData>
+                        <SimpleData name="Recid">71</SimpleData>
+                        <SimpleData name="Topoid">9656</SimpleData>
+                        <SimpleData name="Description">Πουλημάτες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.68712310256022,39.760405610154415</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.72">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">72</SimpleData>
+                        <SimpleData name="Recid">72</SimpleData>
+                        <SimpleData name="Topoid">9657</SimpleData>
+                        <SimpleData name="Description">Τσουκαλιό, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.70025464492026,39.764721022397936</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.73">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">73</SimpleData>
+                        <SimpleData name="Recid">73</SimpleData>
+                        <SimpleData name="Topoid">9659</SimpleData>
+                        <SimpleData name="Description">Άγιοι Δούλοι, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.755208434245322,39.74740109101181</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.74">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">74</SimpleData>
+                        <SimpleData name="Recid">74</SimpleData>
+                        <SimpleData name="Topoid">9661</SimpleData>
+                        <SimpleData name="Description">Αγία Παρασκευή, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.748244220272213,39.762949004840095</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.75">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">75</SimpleData>
+                        <SimpleData name="Recid">75</SimpleData>
+                        <SimpleData name="Topoid">9662</SimpleData>
+                        <SimpleData name="Description">Αγραφοί, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.74275036268779,39.766817146195855</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.76">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">76</SimpleData>
+                        <SimpleData name="Recid">76</SimpleData>
+                        <SimpleData name="Topoid">9664</SimpleData>
+                        <SimpleData name="Description">Αντιπερνοί, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.742213250236652,39.77503853375627</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.77">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">77</SimpleData>
+                        <SimpleData name="Recid">77</SimpleData>
+                        <SimpleData name="Topoid">9666</SimpleData>
+                        <SimpleData name="Description">Βαλανείον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.755921585842596,39.73349149922536</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.78">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">78</SimpleData>
+                        <SimpleData name="Recid">78</SimpleData>
+                        <SimpleData name="Topoid">9668</SimpleData>
+                        <SimpleData name="Description">Βελονάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.70841761024843,39.75217512916761</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.79">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">79</SimpleData>
+                        <SimpleData name="Recid">79</SimpleData>
+                        <SimpleData name="Topoid">9669</SimpleData>
+                        <SimpleData name="Description">Κουναβάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.698291901126503,39.75790558067381</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.80">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">80</SimpleData>
+                        <SimpleData name="Recid">80</SimpleData>
+                        <SimpleData name="Topoid">9670</SimpleData>
+                        <SimpleData name="Description">Λιβάδι, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.715533734771604,39.768534592354555</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.81">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">81</SimpleData>
+                        <SimpleData name="Recid">81</SimpleData>
+                        <SimpleData name="Topoid">9671</SimpleData>
+                        <SimpleData name="Description">Ψαθύλας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.71738606083118,39.745847914584225</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.82">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">82</SimpleData>
+                        <SimpleData name="Recid">82</SimpleData>
+                        <SimpleData name="Topoid">9673</SimpleData>
+                        <SimpleData name="Description">Καβαλλούριον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.757263113122928,39.77527008428831</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.83">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">83</SimpleData>
+                        <SimpleData name="Recid">83</SimpleData>
+                        <SimpleData name="Topoid">9675</SimpleData>
+                        <SimpleData name="Description">Μέγα Υδρί, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.69785748576222,39.791312309907426</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.84">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">84</SimpleData>
+                        <SimpleData name="Recid">84</SimpleData>
+                        <SimpleData name="Topoid">9676</SimpleData>
+                        <SimpleData name="Description">Περουλάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.670923268825018,39.786332941702746</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.85">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">85</SimpleData>
+                        <SimpleData name="Recid">85</SimpleData>
+                        <SimpleData name="Topoid">9678</SimpleData>
+                        <SimpleData name="Description">Σιδάριον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.70688560463859,39.792257825188535</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.86">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">86</SimpleData>
+                        <SimpleData name="Recid">86</SimpleData>
+                        <SimpleData name="Topoid">9681</SimpleData>
+                        <SimpleData name="Description">Νύμφαι, αι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.78283302985805,39.75586505160796</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.87">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">87</SimpleData>
+                        <SimpleData name="Recid">87</SimpleData>
+                        <SimpleData name="Topoid">9682</SimpleData>
+                        <SimpleData name="Description">Πλάτωνας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.77678386996021,39.76967466868915</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.88">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">88</SimpleData>
+                        <SimpleData name="Recid">88</SimpleData>
+                        <SimpleData name="Topoid">9684</SimpleData>
+                        <SimpleData name="Description">Άγιος Παντελεήμων, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.82601125894118,39.77722376085557</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.89">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">89</SimpleData>
+                        <SimpleData name="Recid">89</SimpleData>
+                        <SimpleData name="Topoid">9685</SimpleData>
+                        <SimpleData name="Description">Αχαράβη, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.815297640121198,39.79099489876361</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.90">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">90</SimpleData>
+                        <SimpleData name="Recid">90</SimpleData>
+                        <SimpleData name="Topoid">9686</SimpleData>
+                        <SimpleData name="Description">Βραχλερή, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.83642191801222,39.78256050089048</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.91">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">91</SimpleData>
+                        <SimpleData name="Recid">91</SimpleData>
+                        <SimpleData name="Topoid">9687</SimpleData>
+                        <SimpleData name="Description">Λαζαράτικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.822333322640574,39.77569928660219</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.92">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">92</SimpleData>
+                        <SimpleData name="Recid">92</SimpleData>
+                        <SimpleData name="Topoid">9688</SimpleData>
+                        <SimpleData name="Description">Πριφτιάτικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.82172912178339,39.77796296810795</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.93">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">93</SimpleData>
+                        <SimpleData name="Recid">93</SimpleData>
+                        <SimpleData name="Topoid">9689</SimpleData>
+                        <SimpleData name="Description">Στρογγυλή, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.837583560669415,39.78572719684908</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.94">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">94</SimpleData>
+                        <SimpleData name="Recid">94</SimpleData>
+                        <SimpleData name="Topoid">9690</SimpleData>
+                        <SimpleData name="Description">Φουρνί, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.8258073102277,39.76979686291123</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.95">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">95</SimpleData>
+                        <SimpleData name="Recid">95</SimpleData>
+                        <SimpleData name="Topoid">9692</SimpleData>
+                        <SimpleData name="Description">Άγιος Στέφανος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.805768133058233,39.79189510130873</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.96">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">96</SimpleData>
+                        <SimpleData name="Recid">96</SimpleData>
+                        <SimpleData name="Topoid">9693</SimpleData>
+                        <SimpleData name="Description">Επίσκεψις, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.816920487641887,39.759632137225616</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.97">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">97</SimpleData>
+                        <SimpleData name="Recid">97</SimpleData>
+                        <SimpleData name="Topoid">9695</SimpleData>
+                        <SimpleData name="Description">Επισκοπή, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.768161295691296,39.74945705002038</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.98">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">98</SimpleData>
+                        <SimpleData name="Recid">98</SimpleData>
+                        <SimpleData name="Topoid">9696</SimpleData>
+                        <SimpleData name="Description">Κληματιά, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.783330798098625,39.74228990328988</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.99">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">99</SimpleData>
+                        <SimpleData name="Recid">99</SimpleData>
+                        <SimpleData name="Topoid">9697</SimpleData>
+                        <SimpleData name="Description">Κυπριανάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.766238804667786,39.74065430051917</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.100">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">100</SimpleData>
+                        <SimpleData name="Recid">100</SimpleData>
+                        <SimpleData name="Topoid">9699</SimpleData>
+                        <SimpleData name="Description">Άγιος Μαρτίνος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.847303882685,39.78876169838846</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.101">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">101</SimpleData>
+                        <SimpleData name="Recid">101</SimpleData>
+                        <SimpleData name="Topoid">9700</SimpleData>
+                        <SimpleData name="Description">Λαύκιον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.846148938361356,39.77410002719262</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.102">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">102</SimpleData>
+                        <SimpleData name="Recid">102</SimpleData>
+                        <SimpleData name="Topoid">9701</SimpleData>
+                        <SimpleData name="Description">Τριμόδιον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.837938343721028,39.77142399172225</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.103">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">103</SimpleData>
+                        <SimpleData name="Recid">103</SimpleData>
+                        <SimpleData name="Topoid">9702</SimpleData>
+                        <SimpleData name="Description">Ψαχνιά, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.847750953952776,39.784676422848925</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.104">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">104</SimpleData>
+                        <SimpleData name="Recid">104</SimpleData>
+                        <SimpleData name="Topoid">9704</SimpleData>
+                        <SimpleData name="Description">Αναπαυτήρια, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.886476087590502,39.785640088049604</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.105">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">105</SimpleData>
+                        <SimpleData name="Recid">105</SimpleData>
+                        <SimpleData name="Topoid">9705</SimpleData>
+                        <SimpleData name="Description">Απραός, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.88941371917838,39.79638839011393</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.106">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">106</SimpleData>
+                        <SimpleData name="Recid">106</SimpleData>
+                        <SimpleData name="Topoid">9706</SimpleData>
+                        <SimpleData name="Description">Λούτσαι, αι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.879928226831378,39.78549521845655</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.107">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">107</SimpleData>
+                        <SimpleData name="Recid">107</SimpleData>
+                        <SimpleData name="Topoid">9707</SimpleData>
+                        <SimpleData name="Description">Μαγάρικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.87643617541852,39.79072771079925</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.108">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">108</SimpleData>
+                        <SimpleData name="Recid">108</SimpleData>
+                        <SimpleData name="Topoid">9709</SimpleData>
+                        <SimpleData name="Description">Ξανθάται, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.766793323730884,39.75560194801143</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.109">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">109</SimpleData>
+                        <SimpleData name="Recid">109</SimpleData>
+                        <SimpleData name="Topoid">9711</SimpleData>
+                        <SimpleData name="Description">Άγιος Ηλίας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.87470700093212,39.79753441723088</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.110">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">110</SimpleData>
+                        <SimpleData name="Recid">110</SimpleData>
+                        <SimpleData name="Topoid">9712</SimpleData>
+                        <SimpleData name="Description">Βαθύ, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.867103844518372,39.79836130678505</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.111">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">111</SimpleData>
+                        <SimpleData name="Recid">111</SimpleData>
+                        <SimpleData name="Topoid">9713</SimpleData>
+                        <SimpleData name="Description">Βασιλικά, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.853157892651875,39.79773735723542</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.112">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">112</SimpleData>
+                        <SimpleData name="Recid">112</SimpleData>
+                        <SimpleData name="Topoid">9714</SimpleData>
+                        <SimpleData name="Description">Βουνίον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.860676340655996,39.792894953109666</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.113">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">113</SimpleData>
+                        <SimpleData name="Recid">113</SimpleData>
+                        <SimpleData name="Topoid">9715</SimpleData>
+                        <SimpleData name="Description">Κάρνιαρης, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.868398807915003,39.80721800333949</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.114">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">114</SimpleData>
+                        <SimpleData name="Recid">114</SimpleData>
+                        <SimpleData name="Topoid">9716</SimpleData>
+                        <SimpleData name="Description">Κρινιάς, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.85570372646317,39.78766315015119</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.115">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">115</SimpleData>
+                        <SimpleData name="Recid">115</SimpleData>
+                        <SimpleData name="Topoid">9717</SimpleData>
+                        <SimpleData name="Description">Πελεκητόν, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.870415694973147,39.80150685351418</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.116">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">116</SimpleData>
+                        <SimpleData name="Recid">116</SimpleData>
+                        <SimpleData name="Topoid">9718</SimpleData>
+                        <SimpleData name="Description">Περίθεια, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.875416894545037,39.76485138825049</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.117">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">117</SimpleData>
+                        <SimpleData name="Recid">117</SimpleData>
+                        <SimpleData name="Topoid">9719</SimpleData>
+                        <SimpleData name="Description">Περούλιον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.863744735201944,39.801063587761234</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.118">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">118</SimpleData>
+                        <SimpleData name="Recid">118</SimpleData>
+                        <SimpleData name="Topoid">9720</SimpleData>
+                        <SimpleData name="Description">Πίθος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.85591360256339,39.801118978698284</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.119">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">119</SimpleData>
+                        <SimpleData name="Recid">119</SimpleData>
+                        <SimpleData name="Topoid">9721</SimpleData>
+                        <SimpleData name="Description">Ριλιάτικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.84624407264823,39.791061108949975</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.120">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">120</SimpleData>
+                        <SimpleData name="Recid">120</SimpleData>
+                        <SimpleData name="Topoid">9723</SimpleData>
+                        <SimpleData name="Description">Δροσερή, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.82740119876339,39.75570402661676</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.121">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">121</SimpleData>
+                        <SimpleData name="Recid">121</SimpleData>
+                        <SimpleData name="Topoid">9724</SimpleData>
+                        <SimpleData name="Description">Ερίβα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.833815871175833,39.758050903529096</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.122">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">122</SimpleData>
+                        <SimpleData name="Recid">122</SimpleData>
+                        <SimpleData name="Topoid">9725</SimpleData>
+                        <SimpleData name="Description">Πέραμα, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.852504929320002,39.751940387611576</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.123">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">123</SimpleData>
+                        <SimpleData name="Recid">123</SimpleData>
+                        <SimpleData name="Topoid">9726</SimpleData>
+                        <SimpleData name="Description">Πετάλεια, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.840018991868188,39.75026371756133</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.124">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">124</SimpleData>
+                        <SimpleData name="Recid">124</SimpleData>
+                        <SimpleData name="Topoid">9727</SimpleData>
+                        <SimpleData name="Description">Στρινύλας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.83719941015767,39.74388260469822</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.125">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">125</SimpleData>
+                        <SimpleData name="Recid">125</SimpleData>
+                        <SimpleData name="Topoid">9729</SimpleData>
+                        <SimpleData name="Description">Ρόδα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.788913847740996,39.79010251891399</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.126">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">126</SimpleData>
+                        <SimpleData name="Recid">126</SimpleData>
+                        <SimpleData name="Topoid">9730</SimpleData>
+                        <SimpleData name="Description">Σφακερά, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.786674399139716,39.77768398210503</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.127">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">127</SimpleData>
+                        <SimpleData name="Recid">127</SimpleData>
+                        <SimpleData name="Topoid">9733</SimpleData>
+                        <SimpleData name="Description">Άγιος Γεώργιος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.911595176042923,39.76974506663728</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.128">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">128</SimpleData>
+                        <SimpleData name="Recid">128</SimpleData>
+                        <SimpleData name="Topoid">9734</SimpleData>
+                        <SimpleData name="Description">Ημερολιά, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.910325737560203,39.7876836351578</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.129">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">129</SimpleData>
+                        <SimpleData name="Recid">129</SimpleData>
+                        <SimpleData name="Topoid">9735</SimpleData>
+                        <SimpleData name="Description">Κασσιόπη, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.920863299736034,39.78878372853252</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.130">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">130</SimpleData>
+                        <SimpleData name="Recid">130</SimpleData>
+                        <SimpleData name="Topoid">9736</SimpleData>
+                        <SimpleData name="Description">Κελλία, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.915510602838776,39.77962577945547</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.131">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">131</SimpleData>
+                        <SimpleData name="Recid">131</SimpleData>
+                        <SimpleData name="Topoid">9737</SimpleData>
+                        <SimpleData name="Description">Λιθιασμένος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.916296314442466,39.77743714495517</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.132">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">132</SimpleData>
+                        <SimpleData name="Recid">132</SimpleData>
+                        <SimpleData name="Topoid">9738</SimpleData>
+                        <SimpleData name="Description">Περιστερές, οι (νησίς)</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.959017283250358,39.79223696086688</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.133">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">133</SimpleData>
+                        <SimpleData name="Recid">133</SimpleData>
+                        <SimpleData name="Topoid">9739</SimpleData>
+                        <SimpleData name="Description">Πηγή, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.91441479540741,39.76090265799286</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.134">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">134</SimpleData>
+                        <SimpleData name="Recid">134</SimpleData>
+                        <SimpleData name="Topoid">9740</SimpleData>
+                        <SimpleData name="Description">Ποδολάκκος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.903905377644183,39.775848090406704</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.135">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">135</SimpleData>
+                        <SimpleData name="Recid">135</SimpleData>
+                        <SimpleData name="Topoid">9741</SimpleData>
+                        <SimpleData name="Description">Ψύλλος δύο, ο (νησίς)</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.963825689915314,39.770644919878734</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.136">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">136</SimpleData>
+                        <SimpleData name="Recid">136</SimpleData>
+                        <SimpleData name="Topoid">9743</SimpleData>
+                        <SimpleData name="Description">Βλαχάτικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.93073567331205,39.744737693006044</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.137">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">137</SimpleData>
+                        <SimpleData name="Recid">137</SimpleData>
+                        <SimpleData name="Topoid">9744</SimpleData>
+                        <SimpleData name="Description">Γιμάριον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.927052500096515,39.739802034157215</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.138">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">138</SimpleData>
+                        <SimpleData name="Recid">138</SimpleData>
+                        <SimpleData name="Topoid">9745</SimpleData>
+                        <SimpleData name="Description">Καβαλλέραινα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.92108097228666,39.73764134461958</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.139">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">139</SimpleData>
+                        <SimpleData name="Recid">139</SimpleData>
+                        <SimpleData name="Topoid">9746</SimpleData>
+                        <SimpleData name="Description">Καλάμι, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.93399421229563,39.7443755242855</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.140">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">140</SimpleData>
+                        <SimpleData name="Recid">140</SimpleData>
+                        <SimpleData name="Topoid">9747</SimpleData>
+                        <SimpleData name="Description">Κέντρωμα, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.92493150534703,39.73490252937127</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.141">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">141</SimpleData>
+                        <SimpleData name="Recid">141</SimpleData>
+                        <SimpleData name="Topoid">9748</SimpleData>
+                        <SimpleData name="Description">Πλαγιά, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.93217343189789,39.74770317284839</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.142">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">142</SimpleData>
+                        <SimpleData name="Recid">142</SimpleData>
+                        <SimpleData name="Topoid">9749</SimpleData>
+                        <SimpleData name="Description">Ράχη, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.927871304873594,39.74293425849232</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.143">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">143</SimpleData>
+                        <SimpleData name="Recid">143</SimpleData>
+                        <SimpleData name="Topoid">9751</SimpleData>
+                        <SimpleData name="Description">Απολυσοί, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.895121042869036,39.729726949804814</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.144">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">144</SimpleData>
+                        <SimpleData name="Recid">144</SimpleData>
+                        <SimpleData name="Topoid">9752</SimpleData>
+                        <SimpleData name="Description">Βιγγλατούριον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.888523531951375,39.7293821577727</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.145">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">145</SimpleData>
+                        <SimpleData name="Recid">145</SimpleData>
+                        <SimpleData name="Topoid">9753</SimpleData>
+                        <SimpleData name="Description">Κατάβολος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.913898214117495,39.72907236885101</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.146">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">146</SimpleData>
+                        <SimpleData name="Recid">146</SimpleData>
+                        <SimpleData name="Topoid">9754</SimpleData>
+                        <SimpleData name="Description">Νησάκιον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.892798844437596,39.7245603247935</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.147">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">147</SimpleData>
+                        <SimpleData name="Recid">147</SimpleData>
+                        <SimpleData name="Topoid">9756</SimpleData>
+                        <SimpleData name="Description">Άγιος Στέφανος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.947664092399588,39.76671075515632</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.148">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">148</SimpleData>
+                        <SimpleData name="Recid">148</SimpleData>
+                        <SimpleData name="Topoid">9757</SimpleData>
+                        <SimpleData name="Description">Αγνίτσινη, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.93340303495651,39.76020625576471</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.149">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">149</SimpleData>
+                        <SimpleData name="Recid">149</SimpleData>
+                        <SimpleData name="Topoid">9758</SimpleData>
+                        <SimpleData name="Description">Βίγγλα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.930087656474207,39.74932588073596</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.150">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">150</SimpleData>
+                        <SimpleData name="Recid">150</SimpleData>
+                        <SimpleData name="Topoid">9759</SimpleData>
+                        <SimpleData name="Description">Καρυώτικον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.937430884023037,39.76739894374559</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.151">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">151</SimpleData>
+                        <SimpleData name="Recid">151</SimpleData>
+                        <SimpleData name="Topoid">9760</SimpleData>
+                        <SimpleData name="Description">Κόκκινη, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.926200516407917,39.75632791365429</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.152">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">152</SimpleData>
+                        <SimpleData name="Recid">152</SimpleData>
+                        <SimpleData name="Topoid">9761</SimpleData>
+                        <SimpleData name="Description">Κοκκοκύλας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.925014158048594,39.759438151618966</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.153">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">153</SimpleData>
+                        <SimpleData name="Recid">153</SimpleData>
+                        <SimpleData name="Topoid">9762</SimpleData>
+                        <SimpleData name="Description">Κρέμιθας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.92905468684639,39.7678026440533</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.154">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">154</SimpleData>
+                        <SimpleData name="Recid">154</SimpleData>
+                        <SimpleData name="Topoid">9763</SimpleData>
+                        <SimpleData name="Description">Μέγγουλας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.90280699834495,39.75440685183697</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.155">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">155</SimpleData>
+                        <SimpleData name="Recid">155</SimpleData>
+                        <SimpleData name="Topoid">9764</SimpleData>
+                        <SimpleData name="Description">Πόρτα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.917092554267086,39.749441862484666</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.156">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">156</SimpleData>
+                        <SimpleData name="Recid">156</SimpleData>
+                        <SimpleData name="Topoid">9765</SimpleData>
+                        <SimpleData name="Description">Ρού, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.91066716948912,39.74463372781992</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.157">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">157</SimpleData>
+                        <SimpleData name="Recid">157</SimpleData>
+                        <SimpleData name="Topoid">9766</SimpleData>
+                        <SimpleData name="Description">Σάντα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.91157119427579,39.75703362190899</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.158">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">158</SimpleData>
+                        <SimpleData name="Recid">158</SimpleData>
+                        <SimpleData name="Topoid">9767</SimpleData>
+                        <SimpleData name="Description">Σαρακηνάτικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.93330256341,39.749513488811075</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.159">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">159</SimpleData>
+                        <SimpleData name="Recid">159</SimpleData>
+                        <SimpleData name="Topoid">9768</SimpleData>
+                        <SimpleData name="Description">Τριτσίον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.92026839136639,39.754296297473914</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.160">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">160</SimpleData>
+                        <SimpleData name="Recid">160</SimpleData>
+                        <SimpleData name="Topoid">9771</SimpleData>
+                        <SimpleData name="Description">Αλεπού, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.887415524052322,39.61404620303405</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.161">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">161</SimpleData>
+                        <SimpleData name="Recid">161</SimpleData>
+                        <SimpleData name="Topoid">9773</SimpleData>
+                        <SimpleData name="Description">Κανάλιον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.897670950041995,39.60823085715864</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.162">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">162</SimpleData>
+                        <SimpleData name="Recid">162</SimpleData>
+                        <SimpleData name="Topoid">9775</SimpleData>
+                        <SimpleData name="Description">Γουβιά, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.84306554459267,39.653210935459065</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.163">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">163</SimpleData>
+                        <SimpleData name="Recid">163</SimpleData>
+                        <SimpleData name="Topoid">9776</SimpleData>
+                        <SimpleData name="Description">Κέρκυρα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.921467330928092,39.62565215745074</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.164">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">164</SimpleData>
+                        <SimpleData name="Recid">164</SimpleData>
+                        <SimpleData name="Topoid">9777</SimpleData>
+                        <SimpleData name="Description">Κοντοκάλιον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.847702885542294,39.64936537451929</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.165">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">165</SimpleData>
+                        <SimpleData name="Recid">165</SimpleData>
+                        <SimpleData name="Topoid">9778</SimpleData>
+                        <SimpleData name="Description">Κυρά Χρυσικού, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.83898538411121,39.6376872636531</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.166">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">166</SimpleData>
+                        <SimpleData name="Recid">166</SimpleData>
+                        <SimpleData name="Topoid">9779</SimpleData>
+                        <SimpleData name="Description">Λαζαρέτο, το (νησίς)</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.87876156288513,39.64904076756439</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.167">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">167</SimpleData>
+                        <SimpleData name="Recid">167</SimpleData>
+                        <SimpleData name="Topoid">9780</SimpleData>
+                        <SimpleData name="Description">Ποντικονήσιον, το (νησίς)</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.917308218806152,39.58609571439746</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.168">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">168</SimpleData>
+                        <SimpleData name="Recid">168</SimpleData>
+                        <SimpleData name="Topoid">9781</SimpleData>
+                        <SimpleData name="Description">Ποταμός, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.877808668264702,39.624202609707076</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.169">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">169</SimpleData>
+                        <SimpleData name="Recid">169</SimpleData>
+                        <SimpleData name="Topoid">9782</SimpleData>
+                        <SimpleData name="Description">Πτυχία, η (νησίς)</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.922005202678243,39.64063460908655</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.170">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">170</SimpleData>
+                        <SimpleData name="Recid">170</SimpleData>
+                        <SimpleData name="Topoid">9783</SimpleData>
+                        <SimpleData name="Description">Τεμπλόνιον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.805056306545076,39.6408431718108</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.171">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">171</SimpleData>
+                        <SimpleData name="Recid">171</SimpleData>
+                        <SimpleData name="Topoid">9785</SimpleData>
+                        <SimpleData name="Description">Εβροπούλοι, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.866392866568876,39.62470474744205</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.172">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">172</SimpleData>
+                        <SimpleData name="Recid">172</SimpleData>
+                        <SimpleData name="Topoid">9788</SimpleData>
+                        <SimpleData name="Description">Άγιος Γεώργιος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.95511848714851,39.42594285290911</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.173">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">173</SimpleData>
+                        <SimpleData name="Recid">173</SimpleData>
+                        <SimpleData name="Topoid">9789</SimpleData>
+                        <SimpleData name="Description">Αργυράδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.976226161043922,39.43634275858189</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.174">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">174</SimpleData>
+                        <SimpleData name="Recid">174</SimpleData>
+                        <SimpleData name="Topoid">9790</SimpleData>
+                        <SimpleData name="Description">Μαραθιάς, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.99516194176383,39.42738098288657</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.175">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">175</SimpleData>
+                        <SimpleData name="Recid">175</SimpleData>
+                        <SimpleData name="Topoid">9791</SimpleData>
+                        <SimpleData name="Description">Νεοχωράκιον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.98012871778602,39.44072772619448</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.176">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">176</SimpleData>
+                        <SimpleData name="Recid">176</SimpleData>
+                        <SimpleData name="Topoid">9793</SimpleData>
+                        <SimpleData name="Description">Περιβόλιον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>20.01437306029959,39.4208283880509</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.177">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">177</SimpleData>
+                        <SimpleData name="Recid">177</SimpleData>
+                        <SimpleData name="Topoid">9794</SimpleData>
+                        <SimpleData name="Description">Ποτάμια, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.98830793207079,39.412421116692116</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.178">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">178</SimpleData>
+                        <SimpleData name="Recid">178</SimpleData>
+                        <SimpleData name="Topoid">9796</SimpleData>
+                        <SimpleData name="Description">Άγιος Νικόλαος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.99743132248752,39.44172874675558</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.179">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">179</SimpleData>
+                        <SimpleData name="Recid">179</SimpleData>
+                        <SimpleData name="Topoid">9797</SimpleData>
+                        <SimpleData name="Description">Νότος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>20.003824712352614,39.4465877865345</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.180">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">180</SimpleData>
+                        <SimpleData name="Recid">180</SimpleData>
+                        <SimpleData name="Topoid">9798</SimpleData>
+                        <SimpleData name="Description">Ρουμανάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.994238672694117,39.43977825055263</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.181">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">181</SimpleData>
+                        <SimpleData name="Recid">181</SimpleData>
+                        <SimpleData name="Topoid">9800</SimpleData>
+                        <SimpleData name="Description">Βασιλάτικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.985001131603365,39.45418252562657</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.182">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">182</SimpleData>
+                        <SimpleData name="Recid">182</SimpleData>
+                        <SimpleData name="Topoid">9802</SimpleData>
+                        <SimpleData name="Description">Κουσπάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.97772042673825,39.45362969327901</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.183">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">183</SimpleData>
+                        <SimpleData name="Recid">183</SimpleData>
+                        <SimpleData name="Topoid">9803</SimpleData>
+                        <SimpleData name="Description">Μπούκαρης, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.97988753507197,39.45901796532868</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.184">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">184</SimpleData>
+                        <SimpleData name="Recid">184</SimpleData>
+                        <SimpleData name="Topoid">9805</SimpleData>
+                        <SimpleData name="Description">Κορακάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.989105741484533,39.45671479450871</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.185">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">185</SimpleData>
+                        <SimpleData name="Recid">185</SimpleData>
+                        <SimpleData name="Topoid">9806</SimpleData>
+                        <SimpleData name="Description">Πετριτή, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>20.001484428507702,39.453057501405354</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.186">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">186</SimpleData>
+                        <SimpleData name="Recid">186</SimpleData>
+                        <SimpleData name="Topoid">9809</SimpleData>
+                        <SimpleData name="Description">Κάβος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>20.11555892234488,39.38364698518557</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.187">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">187</SimpleData>
+                        <SimpleData name="Recid">187</SimpleData>
+                        <SimpleData name="Topoid">9810</SimpleData>
+                        <SimpleData name="Description">Λευκίμμη, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>20.065985330564885,39.42422466926361</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.188">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">188</SimpleData>
+                        <SimpleData name="Recid">188</SimpleData>
+                        <SimpleData name="Topoid">9812</SimpleData>
+                        <SimpleData name="Description">Δραγωτινά, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>20.083153581821787,39.38342149830785</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.189">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">189</SimpleData>
+                        <SimpleData name="Recid">189</SimpleData>
+                        <SimpleData name="Topoid">9813</SimpleData>
+                        <SimpleData name="Description">Κρητικά, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>20.05229854558273,39.39365809468584</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.190">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">190</SimpleData>
+                        <SimpleData name="Recid">190</SimpleData>
+                        <SimpleData name="Topoid">9814</SimpleData>
+                        <SimpleData name="Description">Νεοχώριον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>20.076788038136158,39.393904310421405</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.191">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">191</SimpleData>
+                        <SimpleData name="Recid">191</SimpleData>
+                        <SimpleData name="Topoid">9815</SimpleData>
+                        <SimpleData name="Description">Παλαιοχώριον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>20.067583498088357,39.38958795429701</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.192">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">192</SimpleData>
+                        <SimpleData name="Recid">192</SimpleData>
+                        <SimpleData name="Topoid">9816</SimpleData>
+                        <SimpleData name="Description">Σπαρτερά, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>20.093469162557298,39.37881335830838</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.193">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">193</SimpleData>
+                        <SimpleData name="Recid">193</SimpleData>
+                        <SimpleData name="Topoid">9818</SimpleData>
+                        <SimpleData name="Description">Μώλος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>20.058190883344203,39.44297033889014</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.194">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">194</SimpleData>
+                        <SimpleData name="Recid">194</SimpleData>
+                        <SimpleData name="Topoid">9820</SimpleData>
+                        <SimpleData name="Description">Βιταλάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>20.02092651924449,39.411244235697666</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.195">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">195</SimpleData>
+                        <SimpleData name="Recid">195</SimpleData>
+                        <SimpleData name="Topoid">9821</SimpleData>
+                        <SimpleData name="Description">Γαρδένος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>20.02036948499264,39.39544281895454</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.196">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">196</SimpleData>
+                        <SimpleData name="Recid">196</SimpleData>
+                        <SimpleData name="Topoid">9824</SimpleData>
+                        <SimpleData name="Description">Διάκοπο, το (νησίς)</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.588888161522295,39.76418762842977</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.197">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">197</SimpleData>
+                        <SimpleData name="Recid">197</SimpleData>
+                        <SimpleData name="Topoid">9825</SimpleData>
+                        <SimpleData name="Description">Διάπλο, το (νησίς)</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.5936361307907,39.76801544727353</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.198">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">198</SimpleData>
+                        <SimpleData name="Recid">198</SimpleData>
+                        <SimpleData name="Topoid">9826</SimpleData>
+                        <SimpleData name="Description">Μαθράκιον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.52678906815317,39.76224400072692</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.199">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">199</SimpleData>
+                        <SimpleData name="Recid">199</SimpleData>
+                        <SimpleData name="Topoid">9827</SimpleData>
+                        <SimpleData name="Description">Πλατειά, η (νησίς)</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.512960198356822,39.74595547493365</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.200">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">200</SimpleData>
+                        <SimpleData name="Recid">200</SimpleData>
+                        <SimpleData name="Topoid">9828</SimpleData>
+                        <SimpleData name="Description">Τραχειά, η (νησίς)</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.496629591088112,39.77201655911814</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.201">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">201</SimpleData>
+                        <SimpleData name="Recid">201</SimpleData>
+                        <SimpleData name="Topoid">9829</SimpleData>
+                        <SimpleData name="Description">Ψύλλος ένα, ο (νησίς)</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.572889098925717,39.74760332835246</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.202">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">202</SimpleData>
+                        <SimpleData name="Recid">202</SimpleData>
+                        <SimpleData name="Topoid">9832</SimpleData>
+                        <SimpleData name="Description">Άγιος Ματθαίος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.87232883133972,39.49436600074568</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.203">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">203</SimpleData>
+                        <SimpleData name="Recid">203</SimpleData>
+                        <SimpleData name="Topoid">9833</SimpleData>
+                        <SimpleData name="Description">Σκάλα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.851392080371816,39.49624575686047</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.204">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">204</SimpleData>
+                        <SimpleData name="Recid">204</SimpleData>
+                        <SimpleData name="Topoid">9834</SimpleData>
+                        <SimpleData name="Description">Χαλικούνας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.87183716911711,39.45758218153022</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.205">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">205</SimpleData>
+                        <SimpleData name="Recid">205</SimpleData>
+                        <SimpleData name="Topoid">9836</SimpleData>
+                        <SimpleData name="Description">Άγιος Δημήτριος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.949027022235377,39.46073864766322</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.206">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">206</SimpleData>
+                        <SimpleData name="Recid">206</SimpleData>
+                        <SimpleData name="Topoid">9837</SimpleData>
+                        <SimpleData name="Description">Λίνια, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.944297021925017,39.44322643007226</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.207">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">207</SimpleData>
+                        <SimpleData name="Recid">207</SimpleData>
+                        <SimpleData name="Topoid">9838</SimpleData>
+                        <SimpleData name="Description">Χλομός, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.957787941605368,39.45675812039034</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.208">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">208</SimpleData>
+                        <SimpleData name="Recid">208</SimpleData>
+                        <SimpleData name="Topoid">9839</SimpleData>
+                        <SimpleData name="Description">Ψαράς, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.942394504634066,39.47011930942609</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.209">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">209</SimpleData>
+                        <SimpleData name="Recid">209</SimpleData>
+                        <SimpleData name="Topoid">9841</SimpleData>
+                        <SimpleData name="Description">Άνω Παυλιάνα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.862627263298336,39.520500998229075</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.210">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">210</SimpleData>
+                        <SimpleData name="Recid">210</SimpleData>
+                        <SimpleData name="Topoid">9842</SimpleData>
+                        <SimpleData name="Description">Παραμόνας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.85394815614774,39.50304835809147</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.211">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">211</SimpleData>
+                        <SimpleData name="Recid">211</SimpleData>
+                        <SimpleData name="Topoid">9844</SimpleData>
+                        <SimpleData name="Description">Βουνιατάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.879043419937275,39.515853432004846</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.212">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">212</SimpleData>
+                        <SimpleData name="Recid">212</SimpleData>
+                        <SimpleData name="Topoid">9846</SimpleData>
+                        <SimpleData name="Description">Κάτω Παυλιάνα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.868738981598725,39.52560628233505</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.213">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">213</SimpleData>
+                        <SimpleData name="Recid">213</SimpleData>
+                        <SimpleData name="Topoid">9848</SimpleData>
+                        <SimpleData name="Description">Επισκοπιανά, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.918278252834217,39.49508341815851</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.214">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">214</SimpleData>
+                        <SimpleData name="Recid">214</SimpleData>
+                        <SimpleData name="Topoid">9849</SimpleData>
+                        <SimpleData name="Description">Μοραΐτικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.925039470489626,39.48649090471255</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.215">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">215</SimpleData>
+                        <SimpleData name="Recid">215</SimpleData>
+                        <SimpleData name="Topoid">9851</SimpleData>
+                        <SimpleData name="Description">Πεντάτιον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.846905294056583,39.53352090493562</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.216">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">216</SimpleData>
+                        <SimpleData name="Recid">216</SimpleData>
+                        <SimpleData name="Topoid">9853</SimpleData>
+                        <SimpleData name="Description">Άγιος Ιωάννης Περιστερών, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.922992196865597,39.50776856797604</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.217">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">217</SimpleData>
+                        <SimpleData name="Recid">217</SimpleData>
+                        <SimpleData name="Topoid">9854</SimpleData>
+                        <SimpleData name="Description">Στρογγυλή, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.910065424652853,39.509208407284966</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.218">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">218</SimpleData>
+                        <SimpleData name="Recid">218</SimpleData>
+                        <SimpleData name="Topoid">9856</SimpleData>
+                        <SimpleData name="Description">Βραγκανιώτικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.913020516640326,39.466584275215546</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.219">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">219</SimpleData>
+                        <SimpleData name="Recid">219</SimpleData>
+                        <SimpleData name="Topoid">9857</SimpleData>
+                        <SimpleData name="Description">Κάτω Σπήλαιον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.93948721393273,39.46433957168259</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.220">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">220</SimpleData>
+                        <SimpleData name="Recid">220</SimpleData>
+                        <SimpleData name="Topoid">9858</SimpleData>
+                        <SimpleData name="Description">Μεσογγή, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.933387243512357,39.478278418711966</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.221">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">221</SimpleData>
+                        <SimpleData name="Recid">221</SimpleData>
+                        <SimpleData name="Topoid">9859</SimpleData>
+                        <SimpleData name="Description">Χλοματιανά, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.92063718693857,39.46234436045355</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.222">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">222</SimpleData>
+                        <SimpleData name="Recid">222</SimpleData>
+                        <SimpleData name="Topoid">9862</SimpleData>
+                        <SimpleData name="Description">Οθωνοί, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.40392949750493,39.845338828732416</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.223">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">223</SimpleData>
+                        <SimpleData name="Recid">223</SimpleData>
+                        <SimpleData name="Topoid">9865</SimpleData>
+                        <SimpleData name="Description">Γέφυρα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.72982402683082,39.67335787942084</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.224">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">224</SimpleData>
+                        <SimpleData name="Recid">224</SimpleData>
+                        <SimpleData name="Topoid">9866</SimpleData>
+                        <SimpleData name="Description">Λιαπάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.740518027468,39.668587614561794</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.225">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">225</SimpleData>
+                        <SimpleData name="Recid">225</SimpleData>
+                        <SimpleData name="Topoid">9868</SimpleData>
+                        <SimpleData name="Description">Αγία Άννα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.732286391931687,39.69789182980659</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.226">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">226</SimpleData>
+                        <SimpleData name="Recid">226</SimpleData>
+                        <SimpleData name="Topoid">9869</SimpleData>
+                        <SimpleData name="Description">Αλειμματάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.7263049371267,39.69821071882022</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.227">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">227</SimpleData>
+                        <SimpleData name="Recid">227</SimpleData>
+                        <SimpleData name="Topoid">9871</SimpleData>
+                        <SimpleData name="Description">Γαρδελάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.7438576784084,39.679713201153085</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.228">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">228</SimpleData>
+                        <SimpleData name="Recid">228</SimpleData>
+                        <SimpleData name="Topoid">9873</SimpleData>
+                        <SimpleData name="Description">Δουκάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.739960581396996,39.68917596493956</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.229">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">229</SimpleData>
+                        <SimpleData name="Recid">229</SimpleData>
+                        <SimpleData name="Topoid">9874</SimpleData>
+                        <SimpleData name="Description">Παπαθανάτικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.745382638936498,39.68344390046379</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.230">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">230</SimpleData>
+                        <SimpleData name="Recid">230</SimpleData>
+                        <SimpleData name="Topoid">9876</SimpleData>
+                        <SimpleData name="Description">Κρήνη, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.685685884215072,39.68446342378171</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.231">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">231</SimpleData>
+                        <SimpleData name="Recid">231</SimpleData>
+                        <SimpleData name="Topoid">9878</SimpleData>
+                        <SimpleData name="Description">Λάκωνες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.70896673447972,39.68138447871786</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.232">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">232</SimpleData>
+                        <SimpleData name="Recid">232</SimpleData>
+                        <SimpleData name="Topoid">9879</SimpleData>
+                        <SimpleData name="Description">Παλαιοκαστρίτσα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.707959178083485,39.67546264644324</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.233">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">233</SimpleData>
+                        <SimpleData name="Recid">233</SimpleData>
+                        <SimpleData name="Topoid">9881</SimpleData>
+                        <SimpleData name="Description">Βίστωνας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.697449459036637,39.692715208117434</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.234">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">234</SimpleData>
+                        <SimpleData name="Recid">234</SimpleData>
+                        <SimpleData name="Topoid">9882</SimpleData>
+                        <SimpleData name="Description">Μακράδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.688665086094073,39.68963587801708</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.235">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">235</SimpleData>
+                        <SimpleData name="Recid">235</SimpleData>
+                        <SimpleData name="Topoid">9884</SimpleData>
+                        <SimpleData name="Description">Σκριπερόν, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.77566538377639,39.70028900538944</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.236">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">236</SimpleData>
+                        <SimpleData name="Recid">236</SimpleData>
+                        <SimpleData name="Topoid">9885</SimpleData>
+                        <SimpleData name="Description">Φέλεκας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.78535008903248,39.678872430940075</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.237">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">237</SimpleData>
+                        <SimpleData name="Recid">237</SimpleData>
+                        <SimpleData name="Topoid">9888</SimpleData>
+                        <SimpleData name="Description">Ασπάι, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.839849193427202,39.56587280373191</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.238">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">238</SimpleData>
+                        <SimpleData name="Recid">238</SimpleData>
+                        <SimpleData name="Topoid">9889</SimpleData>
+                        <SimpleData name="Description">Κοντογιαλός, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.826197621798954,39.57858038603065</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.239">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">239</SimpleData>
+                        <SimpleData name="Recid">239</SimpleData>
+                        <SimpleData name="Topoid">9890</SimpleData>
+                        <SimpleData name="Description">Σιναράδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.847346348828996,39.5664544884369</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.240">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">240</SimpleData>
+                        <SimpleData name="Recid">240</SimpleData>
+                        <SimpleData name="Topoid">9892</SimpleData>
+                        <SimpleData name="Description">Αγία Τριάς, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.84449740727589,39.60821669775569</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.241">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">241</SimpleData>
+                        <SimpleData name="Recid">241</SimpleData>
+                        <SimpleData name="Topoid">9893</SimpleData>
+                        <SimpleData name="Description">Άγιος Ιωάννης, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.84518182089154,39.61541817517087</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.242">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">242</SimpleData>
+                        <SimpleData name="Recid">242</SimpleData>
+                        <SimpleData name="Topoid">9894</SimpleData>
+                        <SimpleData name="Description">Βασιλικά, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.828451759746923,39.62090324602239</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.243">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">243</SimpleData>
+                        <SimpleData name="Recid">243</SimpleData>
+                        <SimpleData name="Topoid">9895</SimpleData>
+                        <SimpleData name="Description">Κουραμαδίτικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.802707231080664,39.63153337495301</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.244">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">244</SimpleData>
+                        <SimpleData name="Recid">244</SimpleData>
+                        <SimpleData name="Topoid">9897</SimpleData>
+                        <SimpleData name="Description">Άγιος Βλάσιος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.871861489002303,39.6110156442007</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.245">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">245</SimpleData>
+                        <SimpleData name="Recid">245</SimpleData>
+                        <SimpleData name="Topoid">9898</SimpleData>
+                        <SimpleData name="Description">Άφρα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.857638153093628,39.62248808666393</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.246">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">246</SimpleData>
+                        <SimpleData name="Recid">246</SimpleData>
+                        <SimpleData name="Topoid">9899</SimpleData>
+                        <SimpleData name="Description">Κουρκουλαίικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.84320945615525,39.62779469118001</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.247">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">247</SimpleData>
+                        <SimpleData name="Recid">247</SimpleData>
+                        <SimpleData name="Topoid">9901</SimpleData>
+                        <SimpleData name="Description">Βάτος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.791279795202396,39.60818075354362</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.248">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">248</SimpleData>
+                        <SimpleData name="Recid">248</SimpleData>
+                        <SimpleData name="Topoid">9903</SimpleData>
+                        <SimpleData name="Description">Γιαννάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.762180073144552,39.63190750732706</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.249">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">249</SimpleData>
+                        <SimpleData name="Recid">249</SimpleData>
+                        <SimpleData name="Topoid">9904</SimpleData>
+                        <SimpleData name="Description">Έρμονες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.77829527955909,39.611789035639994</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.250">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">250</SimpleData>
+                        <SimpleData name="Recid">250</SimpleData>
+                        <SimpleData name="Topoid">9906</SimpleData>
+                        <SimpleData name="Description">Κανακάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.762455177885865,39.6482494531595</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.251">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">251</SimpleData>
+                        <SimpleData name="Recid">251</SimpleData>
+                        <SimpleData name="Topoid">9908</SimpleData>
+                        <SimpleData name="Description">Κοκκίνιον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.815052538943434,39.60909087004417</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.252">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">252</SimpleData>
+                        <SimpleData name="Recid">252</SimpleData>
+                        <SimpleData name="Topoid">9910</SimpleData>
+                        <SimpleData name="Description">Κομπίτσιον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.86762303051445,39.60308829015804</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.253">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">253</SimpleData>
+                        <SimpleData name="Recid">253</SimpleData>
+                        <SimpleData name="Topoid">9912</SimpleData>
+                        <SimpleData name="Description">Μάρμαρον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.762822193894724,39.64335423147035</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.254">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">254</SimpleData>
+                        <SimpleData name="Recid">254</SimpleData>
+                        <SimpleData name="Topoid">9914</SimpleData>
+                        <SimpleData name="Description">Αβράμης, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.821223210957072,39.583779969398236</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.255">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">255</SimpleData>
+                        <SimpleData name="Recid">255</SimpleData>
+                        <SimpleData name="Topoid">9915</SimpleData>
+                        <SimpleData name="Description">Άγιος Ονούφριος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.824819640452613,39.59745320542277</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.256">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">256</SimpleData>
+                        <SimpleData name="Recid">256</SimpleData>
+                        <SimpleData name="Topoid">9916</SimpleData>
+                        <SimpleData name="Description">Γλυφάδα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.80780150578932,39.59258757556293</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.257">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">257</SimpleData>
+                        <SimpleData name="Recid">257</SimpleData>
+                        <SimpleData name="Topoid">9917</SimpleData>
+                        <SimpleData name="Description">Κοκκινόγεια, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.799182737461678,39.60447794181714</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.258">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">258</SimpleData>
+                        <SimpleData name="Recid">258</SimpleData>
+                        <SimpleData name="Topoid">9919</SimpleData>
+                        <SimpleData name="Description">Πέλεκας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.82214516024442,39.59216021973517</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.259">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">259</SimpleData>
+                        <SimpleData name="Recid">259</SimpleData>
+                        <SimpleData name="Topoid">9920</SimpleData>
+                        <SimpleData name="Description">Πλακωτό, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.81316489522543,39.59659721069031</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.260">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">260</SimpleData>
+                        <SimpleData name="Recid">260</SimpleData>
+                        <SimpleData name="Topoid">9923</SimpleData>
+                        <SimpleData name="Description">Άνω Κορακιάνα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.795376799718575,39.70686383845294</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.261">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">261</SimpleData>
+                        <SimpleData name="Recid">261</SimpleData>
+                        <SimpleData name="Topoid">9924</SimpleData>
+                        <SimpleData name="Description">Πουλάδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.818472754576806,39.67029296941525</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.262">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">262</SimpleData>
+                        <SimpleData name="Recid">262</SimpleData>
+                        <SimpleData name="Topoid">9926</SimpleData>
+                        <SimpleData name="Description">Άγιος Βασίλειος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.816330772127415,39.68956696909033</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.263">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">263</SimpleData>
+                        <SimpleData name="Recid">263</SimpleData>
+                        <SimpleData name="Topoid">9927</SimpleData>
+                        <SimpleData name="Description">Ανάληψις, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.82299957463433,39.69900747126134</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.264">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">264</SimpleData>
+                        <SimpleData name="Recid">264</SimpleData>
+                        <SimpleData name="Topoid">9928</SimpleData>
+                        <SimpleData name="Description">Γαζάτικα, τα</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.81718591032253,39.67583962347987</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.265">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">265</SimpleData>
+                        <SimpleData name="Recid">265</SimpleData>
+                        <SimpleData name="Topoid">9929</SimpleData>
+                        <SimpleData name="Description">Κάτω Κορακιάνα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.82833092963,39.689121244570416</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.266">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">266</SimpleData>
+                        <SimpleData name="Recid">266</SimpleData>
+                        <SimpleData name="Topoid">9930</SimpleData>
+                        <SimpleData name="Description">Λίμνη, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.841748996752504,39.66059479566896</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.267">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">267</SimpleData>
+                        <SimpleData name="Recid">267</SimpleData>
+                        <SimpleData name="Topoid">9931</SimpleData>
+                        <SimpleData name="Description">Ύψος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.839639961565265,39.701504829203806</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.268">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">268</SimpleData>
+                        <SimpleData name="Recid">268</SimpleData>
+                        <SimpleData name="Topoid">9933</SimpleData>
+                        <SimpleData name="Description">Άγιος Μάρκος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.824039652821714,39.70970351953239</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.269">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">269</SimpleData>
+                        <SimpleData name="Recid">269</SimpleData>
+                        <SimpleData name="Topoid">9934</SimpleData>
+                        <SimpleData name="Description">Κάτω Άγιος Μάρκος, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.833884827910634,39.70530324561579</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.270">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">270</SimpleData>
+                        <SimpleData name="Recid">270</SimpleData>
+                        <SimpleData name="Topoid">9936</SimpleData>
+                        <SimpleData name="Description">Ζυγός, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.8030360896862,39.726207435579546</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.271">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">271</SimpleData>
+                        <SimpleData name="Recid">271</SimpleData>
+                        <SimpleData name="Topoid">9938</SimpleData>
+                        <SimpleData name="Description">Ομαλή, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.817553931055766,39.74349767489453</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.272">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">272</SimpleData>
+                        <SimpleData name="Recid">272</SimpleData>
+                        <SimpleData name="Topoid">9939</SimpleData>
+                        <SimpleData name="Description">Σγουράδες, οι</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.822308162360518,39.73098455479325</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.273">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">273</SimpleData>
+                        <SimpleData name="Recid">273</SimpleData>
+                        <SimpleData name="Topoid">9941</SimpleData>
+                        <SimpleData name="Description">Μπαρμπάτι, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.868576081960512,39.71800510519365</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.274">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">274</SimpleData>
+                        <SimpleData name="Recid">274</SimpleData>
+                        <SimpleData name="Topoid">9942</SimpleData>
+                        <SimpleData name="Description">Πυργί, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.844653510668863,39.70719287424018</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.275">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">275</SimpleData>
+                        <SimpleData name="Recid">275</SimpleData>
+                        <SimpleData name="Topoid">9943</SimpleData>
+                        <SimpleData name="Description">Σπαρτύλας, ο</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.841782779491954,39.720821216870505</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.276">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">276</SimpleData>
+                        <SimpleData name="Recid">276</SimpleData>
+                        <SimpleData name="Topoid">9945</SimpleData>
+                        <SimpleData name="Description">Πηλίδα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.770119683067783,39.71152808607521</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.277">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">277</SimpleData>
+                        <SimpleData name="Recid">277</SimpleData>
+                        <SimpleData name="Topoid">9946</SimpleData>
+                        <SimpleData name="Description">Σωκράκιον, το</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.79267870214025,39.71774422034441</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="TOPONYMIA_ELSTAT.278">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#TOPONYMIA_ELSTAT_1">
+                        <SimpleData name="gid">278</SimpleData>
+                        <SimpleData name="Recid">278</SimpleData>
+                        <SimpleData name="Topoid">9638</SimpleData>
+                        <SimpleData name="Description">Ερεικούσσα, η</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.58965607595573,39.88318106855755</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

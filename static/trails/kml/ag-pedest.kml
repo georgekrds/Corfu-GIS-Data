@@ -1,0 +1,1756 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>ag-pedest.xlsx</name>
+    <Style id="line-0288D1-1200-normal">
+      <LineStyle>
+        <color>ffd18802</color>
+        <width>1.2</width>
+      </LineStyle>
+    </Style>
+    <Style id="line-0288D1-1200-highlight">
+      <LineStyle>
+        <color>ffd18802</color>
+        <width>1.8</width>
+      </LineStyle>
+    </Style>
+    <StyleMap id="line-0288D1-1200">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#line-0288D1-1200-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#line-0288D1-1200-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Placemark>
+      <name>Trail</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.875559,39.569587,0
+          19.875512,39.56962,0
+          19.875421,39.569692,0
+          19.875291,39.569795,0
+          19.875132,39.56986,0
+          19.874898,39.569922,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Trail</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874056,39.571465,0
+          19.87405,39.571457,0
+          19.874022,39.571368,0
+          19.874025,39.571341,0
+          19.874035,39.571299,0
+          19.874031,39.571275,0
+          19.874026,39.571236,0
+          19.874021,39.571215,0
+          19.874021,39.571204,0
+          19.874025,39.571198,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Trail</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874451,39.571762,0
+          19.874484,39.571758,0
+          19.87453,39.571741,0
+          19.87462,39.571702,0
+          19.874679,39.571677,0
+          19.874705,39.571673,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Trail</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.877416,39.574356,0
+          19.877444,39.574478,0
+          19.877449,39.574585,0
+          19.877249,39.574629,0
+          19.87717,39.574649,0
+          19.877121,39.574659,0
+          19.877066,39.574672,0
+          19.877022,39.57469,0
+          19.876988,39.574716,0
+          19.876974,39.574753,0
+          19.876993,39.574783,0
+          19.877035,39.574798,0
+          19.877079,39.5748,0
+          19.87712,39.574786,0
+          19.877158,39.574756,0
+          19.877177,39.574702,0
+          19.87717,39.574649,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Trail</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874846,39.571936,0
+          19.874923,39.572007,0
+          19.874958,39.57204,0
+          19.87503,39.572106,0
+          19.875059,39.572162,0
+          19.875145,39.572278,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Trail</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.87815,39.570418,0
+          19.878135,39.570376,0
+          19.878119,39.570325,0
+          19.87809,39.570241,0
+          19.878073,39.570196,0
+          19.878043,39.570125,0
+          19.878014,39.570041,0
+          19.877986,39.569974,0
+          19.877947,39.569943,0
+          19.877926,39.569908,0
+          19.877904,39.569863,0
+          19.877881,39.56981,0
+          19.877838,39.56978,0
+          19.877782,39.569761,0
+          19.877711,39.569764,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: Αγίου Προκοπίου<br>NAME ENGLISH: Agiou Prokopiou<br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value>Αγίου Προκοπίου</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Agiou Prokopiou</value>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874074,39.57082,0
+          19.874167,39.571025,0
+          19.874189,39.571114,0
+          19.874199,39.571126,0
+          19.874259,39.571205,0
+          19.874257,39.571244,0
+          19.874314,39.571357,0
+          19.874379,39.571466,0
+          19.87443,39.571523,0
+          19.874482,39.571583,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874379,39.571466,0
+          19.87426,39.571576,0
+          19.874276,39.571585,0
+          19.87431,39.571605,0
+          19.874391,39.571739,0
+          19.874451,39.571762,0
+          19.874474,39.571771,0
+          19.874534,39.571808,0
+          19.874706,39.572015,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874314,39.571357,0
+          19.874111,39.571445,0
+          19.87426,39.571576,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.87443,39.571523,0
+          19.874506,39.571488,0
+          19.874488,39.571408,0
+          19.874657,39.571384,0
+          19.874707,39.571388,0
+          19.874768,39.571378,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874279,39.571012,0
+          19.874393,39.571143,0
+          19.874399,39.571154,0
+          19.874446,39.571256,0
+          19.874568,39.571237,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874399,39.571154,0
+          19.874518,39.571118,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874527,39.570833,0
+          19.874586,39.570831,0
+          19.874652,39.570826,0
+          19.874806,39.57082,0
+          19.874897,39.570824,0
+          19.874998,39.570823,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874629,39.570961,0
+          19.874657,39.570963,0
+          19.874724,39.570948,0
+          19.874783,39.570943,0
+          19.874886,39.570958,0
+          19.87498,39.57097,0
+          19.875024,39.57097,0
+          19.875038,39.570894,0
+          19.875073,39.570772,0
+          19.875116,39.570728,0
+          19.875134,39.570705,0
+          19.875143,39.570665,0
+          19.875148,39.570638,0
+          19.875147,39.570598,0
+          19.875142,39.570489,0
+          19.875094,39.570478,0
+          19.875088,39.570457,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.875094,39.570478,0
+          19.875014,39.570491,0
+          19.874959,39.570501,0
+          19.874945,39.570504,0
+          19.874933,39.570506,0
+          19.874886,39.570514,0
+          19.874766,39.57053,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.875142,39.570489,0
+          19.875226,39.570495,0
+          19.875326,39.570505,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.875024,39.57097,0
+          19.875095,39.571008,0
+          19.875145,39.571037,0
+          19.87525,39.571044,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.8747,39.572289,0
+          19.874601,39.572312,0
+          19.874621,39.572358,0
+          19.874653,39.572432,0
+          19.874699,39.572415,0
+          19.874717,39.57241,0
+          19.874737,39.572405,0
+          19.874762,39.5724,0
+          19.87479,39.572392,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.8747,39.572289,0
+          19.874845,39.572251,0
+          19.874886,39.572323,0
+          19.874881,39.57238,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874591,39.572363,0
+          19.87454,39.572371,0
+          19.874503,39.572292,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.875999,39.569874,0
+          19.876055,39.569976,0
+          19.876081,39.570017,0
+          19.876149,39.57007,0
+          19.876179,39.570084,0
+          19.876232,39.57017,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.876208,39.569818,0
+          19.876246,39.569772,0
+          19.87631,39.569746,0
+          19.876394,39.56974,0
+          19.876459,39.569728,0
+          19.876437,39.569657,0
+          19.876456,39.569588,0
+          19.876489,39.569557,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.87454,39.572371,0
+          19.874444,39.572393,0
+          19.874417,39.572399,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.87479,39.572392,0
+          19.874802,39.572389,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874199,39.571126,0
+          19.874134,39.571144,0
+          19.874128,39.571178,0
+          19.874025,39.571198,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: tunnel]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value>tunnel</value>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874463,39.57095,0
+          19.874542,39.570907,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874542,39.570907,0
+          19.874572,39.57089,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874752,39.571195,0
+          19.874779,39.571186,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874678,39.571071,0
+          19.874699,39.571066,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.875088,39.570457,0
+          19.875022,39.570469,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.875022,39.570469,0
+          19.875014,39.570449,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.875896,39.569938,0
+          19.875566,39.570013,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874946,39.571468,0
+          19.875009,39.57144,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.87487,39.571356,0
+          19.874923,39.571336,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.87469,39.572196,0
+          19.874693,39.572228,0
+          19.874693,39.572231,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874621,39.572358,0
+          19.874616,39.572359,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874992,39.570477,0
+          19.874959,39.570501,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874391,39.571739,0
+          19.874377,39.571803,0
+          19.87434,39.571849,0
+          19.874276,39.571882,0
+          19.874215,39.571934,0
+          19.874214,39.57199,0
+          19.874258,39.572031,0
+          19.874276,39.572085,0
+          19.874246,39.572144,0
+          19.874201,39.572189,0
+          19.874217,39.5722,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874276,39.571585,0
+          19.874272,39.571596,0
+          19.87426,39.571606,0
+          19.87422,39.571627,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874056,39.571465,0
+          19.873969,39.571538,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.875143,39.570665,0
+          19.875314,39.570664,0
+          19.875323,39.570712,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874463,39.57095,0
+          19.874454,39.570958,0
+          19.874449,39.570961,0
+          19.874279,39.571012,0
+          19.874245,39.571023,0
+          19.874167,39.571025,0
+          19.874144,39.571031,0
+          19.874101,39.571037,0
+          19.873912,39.57104,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874215,39.568729,0
+          19.874233,39.568714,0
+          19.874458,39.568598,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.873938,39.568408,0
+          19.873912,39.568416,0
+          19.873873,39.568424,0
+          19.873812,39.568437,0
+          19.873724,39.56846,0
+          19.873691,39.568469,0
+          19.873645,39.56848,0
+          19.873611,39.568507,0
+          19.873585,39.568537,0
+          19.87356,39.568572,0
+          19.873519,39.568583,0
+          19.873417,39.568586,0
+          19.873337,39.56859,0
+          19.873287,39.568592,0
+          19.873234,39.568602,0
+          19.873192,39.568612,0
+          19.873158,39.568618,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874158,39.568422,0
+          19.874171,39.568391,0
+          19.87418,39.568365,0
+          19.874214,39.568347,0
+          19.874266,39.568327,0
+          19.87431,39.568313,0
+          19.874352,39.568331,0
+          19.874381,39.56832,0
+          19.874425,39.568295,0
+          19.87447,39.568273,0
+          19.874502,39.568242,0
+          19.874507,39.568203,0
+          19.874517,39.568174,0
+          19.874554,39.568155,0
+          19.874651,39.568106,0
+          19.874707,39.56809,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874848,39.571507,0
+          19.874867,39.57153,0
+          19.874883,39.571551,0
+          19.874894,39.571579,0
+          19.874903,39.571615,0
+          19.874903,39.571642,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874111,39.571445,0
+          19.874073,39.571458,0
+          19.874056,39.571465,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874482,39.571583,0
+          19.874848,39.571507,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: tunnel]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value>tunnel</value>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.877628,39.570303,0
+          19.877804,39.570295,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.877804,39.570295,0
+          19.877816,39.570294,0
+          19.877822,39.570288,0
+          19.877824,39.570256,0
+          19.877822,39.570216,0
+          19.877824,39.570207,0
+          19.877832,39.570203,0
+          19.877841,39.570204,0
+          19.877851,39.570212,0
+          19.877867,39.570248,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.877822,39.570216,0
+          19.877806,39.570215,0
+          19.877794,39.570201,0
+          19.877768,39.57015,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Trail</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.873912,39.57104,0
+          19.873839,39.571039,0
+          19.873731,39.571046,0
+          19.873629,39.571079,0
+          19.873565,39.571129,0
+          19.873415,39.571275,0
+          19.873202,39.57148,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874258,39.572222,0
+          19.874352,39.572289,0
+          19.874385,39.57234,0
+          19.874407,39.572374,0
+          19.874417,39.572399,0
+          19.874436,39.572445,0
+          19.87445,39.57249,0
+          19.874456,39.5725,0
+          19.874479,39.572546,0
+          19.874514,39.572603,0
+          19.874544,39.572647,0
+          19.874574,39.572662,0
+          19.874603,39.572641,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874437,39.572321,0
+          19.874385,39.57234,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.87384,39.568128,0
+          19.8738,39.56814,0
+          19.873646,39.568146,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.873974,39.568463,0
+          19.873995,39.568451,0
+          19.874042,39.56844,0
+          19.874104,39.56843,0
+          19.874158,39.568422,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: ]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.877312,39.570349,0
+          19.877362,39.570322,0
+          19.87742,39.570307,0
+          19.877525,39.570299,0
+          19.877628,39.570303,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: steps]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value>steps</value>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.8749,39.572076,0
+          19.874958,39.57204,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: steps]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value>steps</value>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874848,39.571507,0
+          19.874946,39.571468,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: steps]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value>steps</value>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874693,39.572231,0
+          19.8747,39.572289,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: steps]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value>steps</value>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874591,39.572363,0
+          19.874616,39.572359,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: steps]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value>steps</value>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874752,39.571195,0
+          19.874568,39.571237,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: steps]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value>steps</value>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.87487,39.571356,0
+          19.874768,39.571378,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: steps]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value>steps</value>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874518,39.571118,0
+          19.874548,39.571114,0
+          19.874678,39.571071,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: steps]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value>steps</value>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.875022,39.570469,0
+          19.874992,39.570477,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Walkway</name>
+      <description><![CDATA[NAME GREEK: <br>NAME ENGLISH: <br>ELEV: steps]]></description>
+      <styleUrl>#line-0288D1-1200</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value/>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value/>
+        </Data>
+        <Data name="ELEV">
+          <value>steps</value>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          19.874217,39.5722,0
+          19.874258,39.572222,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

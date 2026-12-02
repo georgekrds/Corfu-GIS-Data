@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:ns2="http://www.google.com/kml/ext/2.2" xmlns:ns3="http://www.w3.org/2005/Atom" xmlns:ns4="urn:oasis:names:tc:ciq:xsdschema:xAL:2.0">
+    <Document>
+        <Schema name="YPAITHRIES_DIAFIMISEIS_1" id="YPAITHRIES_DIAFIMISEIS_1">
+            <SimpleField type="int" name="RecID"/>
+            <SimpleField type="string" name="Url"/>
+            <SimpleField type="string" name="Location"/>
+            <SimpleField type="string" name="Comments"/>
+            <SimpleField type="string" name="Apofasi"/>
+            <SimpleField type="string" name="Ada"/>
+            <SimpleField type="string" name="Filename"/>
+        </Schema>
+        <Folder>
+            <name>YPAITHRIES_DIAFIMISEIS</name>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.1">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">1</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/1.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της Λ. Αλεξάνδρας στην συμβολή της με την οδό Σάμαρα (έμπροσθεν του
+πιστωτικού ιδρύματος, υπό την επωνυμία «ΤΡΑΠΕΖΑΣ PROBANK»).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">1.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.918873380276725,39.621169092202294</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.2">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">2</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/2.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της οδού Γεωργίου Θεοτόκη αριθ. 61 (έμπροσθεν τουεμπορικού καταστήματος,
+υπό την επωνυμία «ΓΕΡΜΑΝΟΣ»).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">2.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.918872594539074,39.62194766848457</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.3">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">3</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/3.jpg</SimpleData>
+                        <SimpleData name="Location">Παρτέρι</SimpleData>
+                        <SimpleData name="Comments">Επί το παρτέρι του πεζοδρομίου της πλατείας Γεωργίου Θεοτόκη (έμπροσθεν του πρώην πιστωτικού
+ιδρύματος, υπό την επωνυμία «MILLENNIUM BANK»).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">3.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.9180120946864,39.62156532448113</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.4">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">4</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/4.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της οδού Σαμάρα αριθ. 13 (έμπροσθεν του κτηρίου όπου στεγάζονται οι
+υπηρεσίες της ΔΟΥ, ΠΙΝ, Δήμου Κέρκυρας).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">4.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.920226116830673,39.62170633546616</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.5">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">5</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/5.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της οδού Μαντζάρου στην συμβολή της με το πεζοδρόμο της οδόυ Σαμάρα.</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">5.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.91978706638592,39.62144995730212</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.6">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">6</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/6.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της οδού Ριζοσπαστών Βουλευτών στην συμβολή της με το πεζόδρομο της οδόυ
+Ιακώβου Πολυλά (πλησίον του πιστωτικού ιδρύματος, υπό την επωνυμία «ΤΡΑΠΕΖΑΣ ΑΤΤΙΚΗΣ»).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">6.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.919913338507563,39.62071005273128</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.7">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">7</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/7.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της Λεωφ. Αλεξάνδρας στην συμβολή της με την οδό Πάνου
+Ζαφειροπούλου (πλησίον καταστήματος ΕΛΤΑ).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">7.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.919114746739176,39.62019732139188</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.8">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">8</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/8.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της οδού Δονάτου Δημουλίτσα (πλατεία Ψυχιατρείου), πλησίον του εκεί
+ευρισκομένου περιπτέρου.</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">8.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.916359386521048,39.62127953214921</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.9">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">9</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/9.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της οδού Κ. Γεωργάκη (πλησίον της είσοδου του Εθνικού Σταδίου Κέρκυρας).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">9.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.915024604912638,39.61176734985151</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.10">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">10</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/10.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της οδού Κ. Γεωργάκη στην συμβολή της με την οδό Αναπαύσεως.</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">10.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.91708148946824,39.61233304377295</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.11">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">11</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/11.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της οδού Αλκίνοου αριθ. 56 (πλησίον στάσης Αστικού ΚΤΕΛ «Μπαλάνου»).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">11.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.919001734638414,39.614359822945445</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.12">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">12</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/12.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της οδού Αλέξανδρου Δεσύλλα στην συμβολή της με την οδό
+Μητρ. Αθανασίου (πρώην εργοστάσιο Δεσύλλα).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">12.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.920588608418445,39.611832813848224</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.13">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">13</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/13.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της οδού Εθν. Αντιστάσεως στην συμβολή της με την οδό Ιωάννου Γαρδικιώτη.</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">13.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.906634652777395,39.626231953474914</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.15">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">15</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/15.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της Λ. Αλεξάνδρας αριθ. 6Α (πλησίον του κτηρίου του Μαράσλειου
+Μεγάρου).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">15.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.92019988258761,39.618135167793774</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.16">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">16</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/16.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της Λ. Αλεξάνδρας αριθ. 6Α (πλησίον του κτηρίου του Μαράσλειου
+Μεγάρου).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">16.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.92030724093111,39.61825990260109</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.17">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">17</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/17.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της Λ. Αλεξάνδρας (έμπροσθεν κτηρίου πρώην Αστυνομικής Δ/νσης
+Κέρκυρας).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">17.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.920011299463724,39.61891879705396</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.18">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">18</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/18.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της Λ. Αλεξάνδρας (έμπροσθεν κτηρίου πρώην Αστυνομικής Δ/νσης
+Κέρκυρας).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">18.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.91985869359952,39.61879515825249</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.19">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">19</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/19.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της Πλατείας Γ. Θεοτόκη, πλησίον των αυτομάτων εκδοτηρίων εισιτηρίων του
+Αστικού ΚΤΕΛ και αφετηρίας αυτού.</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">19.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.91842795832664,39.621551057295996</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.20">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">20</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/20.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της Πλατείας Γ. Θεοτόκη, αριθ. 19 (αφετηρία Δασιάς Αστικού ΚΤΕΛ) στην
+συμβολή με την οδό Σαμαρτζή.</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">20.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.917912050064604,39.622108125860386</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.21">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">21</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/21.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της οδού Πολυχρονίου Κωνσταντά (πλησίον κεντρικής εισόδου
+Γενικών Λύκειων).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">21.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.91425465828842,39.621592278897026</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.22">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">22</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/22.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί της στάσης του Αστικού ΚΤΕΛ επί της οδού Εθν. Κέρκυρας-Λευκίμμης (Κανάλια, πλησίον της
+ιδιωτικής επιχείρησης υπό την επωνυμία «Φυτικόυ Κέντρου»).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">22.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.894461945577444,39.606357076440695</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.23">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">23</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/23.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του παρτεριού της πλατείας Μαντουκιού στην συμβολή της με την οδό Εθν. Αντιστάσεως (Νέο
+Λιμάνι).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">23.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.904467754264854,39.62666213159745</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.24">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">24</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/24.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της παραλίας του Σιδαριού (πλησίον γήπεδων τένις και του εκεί ευρισκομένου
+ελεύθερου χώρου στάθμευσης).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">24.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.704852833319222,39.79236076259278</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.25">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">25</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/25.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της παραλίας του Σιδαριού (πλησίον του δημοτικόυ αναψυκτήριου, υπό την
+επωνυμία «Mojito»)</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">25.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.704144260968544,39.79228090339478</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.26">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">26</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/26.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου της παραλίας (πλησίον της πιάτσας ΤΑΞΙ)</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">26.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.786368153541687,39.79173008030409</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.27">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">27</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/27.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου, έμπροσθεν της ιδιωτικής επιχείρησης (εστιατορίου), υπό την επωνυμία «The
+Pumphouse»</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">27.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.816407216427987,39.79203562851262</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.28">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">28</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/28.jpg</SimpleData>
+                        <SimpleData name="Location">Παρτέρι</SimpleData>
+                        <SimpleData name="Comments">Επί του παρτεριού του πεζοδρομίου, πλησίον της δημοτικής παιδικής χαράς.</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">28.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.821389166089933,39.79518556947411</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.29">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">29</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/29.jpg</SimpleData>
+                        <SimpleData name="Location">Πεζοδρόμιο</SimpleData>
+                        <SimpleData name="Comments">Επί του πεζοδρομίου του λιμανιού.</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">29.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.922206466402923,39.79044518846281</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="YPAITHRIES_DIAFIMISEIS.14">
+                <ExtendedData>
+                    <SchemaData schemaUrl="#YPAITHRIES_DIAFIMISEIS_1">
+                        <SimpleData name="RecID">14</SimpleData>
+                        <SimpleData name="Url">ypaithria_diafimisi/14.jpg</SimpleData>
+                        <SimpleData name="Location">Παρτέρι</SimpleData>
+                        <SimpleData name="Comments">Επί του παρτεριού του πεζοδρομίου της οδού Εθν. Αντιστάσεως αριθ. 70 στην συμβολή της με την οδό Σπύρου Ραθ (Κεφαλουμάντουκο).</SimpleData>
+                        <SimpleData name="Apofasi">19-489/30-09-2015</SimpleData>
+                        <SimpleData name="Ada">Ω5ΜΟΩΕΑ-ΚΣΣ</SimpleData>
+                        <SimpleData name="Filename">14.jpg</SimpleData>
+                    </SchemaData>
+                </ExtendedData>
+                <Point>
+                    <coordinates>19.88796423238076,39.62939061320871</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

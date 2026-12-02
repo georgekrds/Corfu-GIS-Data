@@ -1,0 +1,13 @@
+WKT,@id,bus,highway,name,name:en,network,operator,public_transport,departures_board,description,ref,shelter
+"POINT (19.9120308 39.6160373)",node/11233605103,yes,bus_stop,7,,Green Buses,Υπεραστικά ΚΤΕΛ Κέρκυρας,platform,yes,A5, A7, A13, A14, A15, A16, A17,7,yes
+"POINT (19.9120235 39.6160819)",node/11233605104,yes,bus_stop,8,,Green Buses,Υπεραστικά ΚΤΕΛ Κέρκυρας,platform,yes,A9, A10, A11, A17,8,yes
+"POINT (19.9120175 39.6161241)",node/11233605105,yes,bus_stop,9,,Green Buses,Υπεραστικά ΚΤΕΛ Κέρκυρας,platform,yes,A4, A5, A12,9,yes
+"POINT (19.9120082 39.6161783)",node/11233605106,yes,bus_stop,10,,Green Buses,Υπεραστικά ΚΤΕΛ Κέρκυρας,platform,yes,A3, A11,10,yes
+"POINT (19.9119935 39.6162552)",node/11233605107,yes,bus_stop,12,,Green Buses,Υπεραστικά ΚΤΕΛ Κέρκυρας,platform,yes,-,12,yes
+"POINT (19.9120002 39.6162207)",node/11233605108,yes,bus_stop,11,,Green Buses,Υπεραστικά ΚΤΕΛ Κέρκυρας,platform,yes,A1, A2, A6, A8,11,yes
+"POINT (19.9118409 39.6162394)",node/11233605109,yes,bus_stop,6,,Green Buses,Υπεραστικά ΚΤΕΛ Κέρκυρας,platform,yes,B10, B14,6,yes
+"POINT (19.9118456 39.6162029)",node/11233605110,yes,bus_stop,5,,Green Buses,Υπεραστικά ΚΤΕΛ Κέρκυρας,platform,yes,B2, B13, B15, B16, B17,5,yes
+"POINT (19.9118522 39.6161609)",node/11233605111,yes,bus_stop,4,,Green Buses,Υπεραστικά ΚΤΕΛ Κέρκυρας,platform,yes,B1, B7,4,yes
+"POINT (19.9118636 39.6161134)",node/11233605112,yes,bus_stop,3,,Green Buses,Υπεραστικά ΚΤΕΛ Κέρκυρας,platform,yes,B3, B4, B7, B8, B12, X4,3,yes
+"POINT (19.9118743 39.616069)",node/11233605113,yes,bus_stop,2,,Green Buses,Υπεραστικά ΚΤΕΛ Κέρκυρας,platform,yes,B5, B6, B7, B11, B16, X3,2,yes
+"POINT (19.9118836 39.6160235)",node/11233605114,yes,bus_stop,1,,Green Buses,Υπεραστικά ΚΤΕΛ Κέρκυρας,platform,yes,B9, X1,1,yes

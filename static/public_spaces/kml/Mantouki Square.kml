@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Mantouki Square.xlsx</name>
+    <Style id="poly-000000-1200-76-normal">
+      <LineStyle>
+        <color>ff000000</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4c000000</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-000000-1200-76-highlight">
+      <LineStyle>
+        <color>ff000000</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4c000000</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-000000-1200-76">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-000000-1200-76-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-000000-1200-76-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Placemark>
+      <name>park</name>
+      <description><![CDATA[NAME GREEK: Πλατεία Μαντουκίου<br>NAME ENGLISH: Mantouki Square]]></description>
+      <styleUrl>#poly-000000-1200-76</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value>Πλατεία Μαντουκίου</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Mantouki Square</value>
+        </Data>
+      </ExtendedData>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>
+              19.902216,39.626929,0
+              19.90219,39.626896,0
+              19.902142,39.626792,0
+              19.902137,39.626735,0
+              19.902147,39.626713,0
+              19.902392,39.626583,0
+              19.902494,39.626538,0
+              19.902681,39.626465,0
+              19.902778,39.626438,0
+              19.902876,39.626422,0
+              19.903147,39.626402,0
+              19.903372,39.626383,0
+              19.9037399,39.6263448,0
+              19.9037628,39.626367,0
+              19.9037652,39.6264084,0
+              19.903803,39.62673,0
+              19.903806,39.626754,0
+              19.902216,39.626929,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>park</name>
+      <description><![CDATA[NAME GREEK: Πλατεία Μαντουκίου<br>NAME ENGLISH: Mantouki Square]]></description>
+      <styleUrl>#poly-000000-1200-76</styleUrl>
+      <ExtendedData>
+        <Data name="NAME GREEK">
+          <value>Πλατεία Μαντουκίου</value>
+        </Data>
+        <Data name="NAME ENGLISH">
+          <value>Mantouki Square</value>
+        </Data>
+      </ExtendedData>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>
+              19.903953,39.62675,0
+              19.903938,39.626739,0
+              19.903927,39.626714,0
+              19.903861,39.626326,0
+              19.903864,39.626315,0
+              19.903876,39.626312,0
+              19.904522,39.626251,0
+              19.904848,39.626214,0
+              19.904887,39.626221,0
+              19.904908,39.62624,0
+              19.904916,39.626295,0
+              19.904559,39.626337,0
+              19.904608,39.626584,0
+              19.904813,39.626561,0
+              19.904802,39.626505,0
+              19.904954,39.626488,0
+              19.904983,39.626614,0
+              19.904977,39.626628,0
+              19.90496,39.626638,0
+              19.904142,39.626734,0
+              19.903953,39.62675,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

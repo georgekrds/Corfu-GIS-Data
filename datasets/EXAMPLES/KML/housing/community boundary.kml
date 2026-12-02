@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="community_boundary" id="community_boundary">
+	<SimpleField name="id" type="float"></SimpleField>
+	<SimpleField name="Community" type="string"></SimpleField>
+	<SimpleField name="City" type="string"></SimpleField>
+	<SimpleField name="State" type="string"></SimpleField>
+	<SimpleField name="Country" type="string"></SimpleField>
+	<SimpleField name="ZipCode" type="float"></SimpleField>
+</Schema>
+<Folder><name>community_boundary</name>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#community_boundary">
+		<SimpleData name="Community">Stillwater</SimpleData>
+		<SimpleData name="City">Conroe</SimpleData>
+		<SimpleData name="State">Texas</SimpleData>
+		<SimpleData name="Country">USA</SimpleData>
+		<SimpleData name="ZipCode">77384</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>-95.473681448978,30.2279361061293 -95.4737913666585,30.2278457109453 -95.4736668815746,30.2277558878004 -95.4737754749456,30.2276694973097 -95.4734669108547,30.2274503740692 -95.4734569785342,30.2273943059031 -95.4735913959386,30.2272381158432 -95.4737211782601,30.2270481700881 -95.4738244743935,30.2268313339733 -95.473876784615,30.2265681549332 -95.474282685447,30.2262843784834 -95.4742853340659,30.2262374637495 -95.4773411780137,30.2262268793247 -95.4773335632347,30.2262560580065 -95.477636830088,30.2265841745471 -95.4776427894803,30.2266539742628 -95.4775070477665,30.2266900183589 -95.4773931571578,30.2267317837236 -95.4773329010799,30.2267621065115 -95.4773871977655,30.2268851139514 -95.4775070477665,30.2268364831214 -95.4776282220769,30.226798150568 -95.4777169508069,30.2267798424774 -95.4777970715258,30.2267689720471 -95.4777871392052,30.226873099278 -95.4778778543993,30.2269703608776 -95.4779513535712,30.2270613289925 -95.4776262356127,30.2274372152167 -95.4777017212487,30.2274715426542 -95.4777553557795,30.2274904227396 -95.4778103146197,30.227505297956 -95.4776060398943,30.2278571533782 -95.477601073734,30.2278946273368 -95.473681448978,30.2279361061293</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>

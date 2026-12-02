@@ -1,0 +1,654 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="path_walk" id="path_walk">
+	<SimpleField name="id" type="float"></SimpleField>
+	<SimpleField name="RoadType" type="string"></SimpleField>
+</Schema>
+<Folder><name>path_walk</name>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307856744213,47.6576940040239 -122.307239502561,47.6572678276587 -122.307239502561,47.6572678276587 -122.306634837933,47.6568559841964</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.308268693516,47.6565841163181 -122.307834920947,47.6568762928941 -122.306197582235,47.6579599382182</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.308198943702,47.6571190862698 -122.307834920947,47.6568762928941 -122.307575268353,47.6566962547043</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307575268353,47.6566962547043 -122.307612434312,47.6566715637042 -122.307914853216,47.6566749930105 -122.307964747244,47.6566852809279 -122.30804595232,47.6567341485082 -122.308286003689,47.6569225883283</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.308286003689,47.6569225883283 -122.30784484884,47.6568696057725</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.30784484884,47.6568696057725 -122.307789049845,47.6566735664519</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.308286003689,47.6569225883283 -122.308092270753,47.6570479384022</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.308092270753,47.6570479384022 -122.308058425827,47.6570477572596 -122.307654122626,47.6569959523528</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307575268353,47.6566962547043 -122.306994636063,47.6571010468928 -122.306182817676,47.6576245592521</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307654122626,47.6569959523528 -122.307625671504,47.6569819150099 -122.307538102393,47.6569832867242 -122.307091321257,47.6570336422966</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.306883986445,47.6575056557753 -122.307624295301,47.6575335093779</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.30684467723,47.6574997346287 -122.30684467723,47.6574997346287 -122.306869633977,47.6575151547007</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.30684467723,47.6574997346287 -122.306885474278,47.6571714416911</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.30684467723,47.6574997346287 -122.306371020086,47.6575031947821</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.306371020086,47.6575031947821 -122.306638971233,47.6576678144846</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.306182817676,47.6576245592521 -122.306442802354,47.6577976448033 -122.30655040429,47.6578721500671 -122.306624736209,47.6579613099069 -122.306698049883,47.6580401819459 -122.306820748461,47.6581204255503 -122.307059527024,47.6582562221384</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.306638971233,47.6576678144846 -122.306810056884,47.6577891626948</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.306810056884,47.6577891626948 -122.306843420134,47.6575325038603</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.306810056884,47.6577891626948 -122.306770715166,47.658087704306</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.306803427115,47.6578394723096 -122.306442802354,47.6577976448033</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.306442802354,47.6577976448033 -122.306371020086,47.6575031947821</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.306371020086,47.6575031947821 -122.306347264319,47.6574935619748 -122.306057064361,47.6575347129874</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.306057064361,47.6575347129874 -122.306182817676,47.6576245592521</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.306057064361,47.6575347129874 -122.305670131083,47.657264487412</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307654122626,47.6569959523528 -122.307575268353,47.6566962547043</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.308092270753,47.6570479384022 -122.307460116217,47.6574201514244</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.3076301318,47.6573200463939 -122.307654122626,47.6569959523528</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307995803731,47.6576135856708 -122.307584771351,47.6573467546066</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307460116217,47.6574201514244 -122.307318643327,47.6575220094381</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307318643327,47.6575220094381 -122.307413367324,47.6575552884815 -122.307757534292,47.6577740740675</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.306803427115,47.6578394723096 -122.307318643327,47.6575220094381</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307540648007,47.6579194733857 -122.307757534292,47.6577740740675 -122.307856744213,47.6576940040239 -122.307995803731,47.6576135856708 -122.308202507561,47.6574777874113</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307575268353,47.6566962547043 -122.307505009416,47.6566479014848</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.306810056884,47.6577891626948 -122.306844773137,47.6578139960339 -122.306982649491,47.6579064423312</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.308286003689,47.6569225883283 -122.308409211391,47.656936648415</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.306347264319,47.6574935619748 -122.3062953338,47.6574578977376</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307856744213,47.6576940040239 -122.308659699776,47.6582493637333</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.308659699776,47.6582493637333 -122.308256474571,47.6585195842115 -122.306982649491,47.6593624710836</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.30833863869,47.6584645222221 -122.307686257109,47.6580134340504</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307686257109,47.6580134340504 -122.30776466201,47.6578406011642 -122.307772807974,47.6578097380887 -122.307766698501,47.6577925919277 -122.307757534292,47.6577740740675</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.308184436752,47.6574896594084 -122.308988593062,47.6580298942954</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.308659699776,47.6582493637333 -122.308988593062,47.6580298942954 -122.30958426666,47.6576286743445</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.30830300843,47.658002660895 -122.308933342923,47.6580667626011 -122.309666744543,47.6580854475841</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.30830300843,47.658002660895 -122.307715464298,47.6579490508615</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307769804072,47.6578013076774 -122.307897047515,47.6579656192948 -122.308085653952,47.6582895968036</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.30830300843,47.658002660895 -122.308308405089,47.6580827042132 -122.308378453128,47.6584378406987</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307686257109,47.6580134340504 -122.30766792869,47.6580573280256 -122.307666910445,47.6580923060107 -122.307747351837,47.6583604697845 -122.307765680255,47.6584324828395</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307765680255,47.6584324828395 -122.308193260922,47.6585614128457</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307765680255,47.6584324828395 -122.307199535775,47.6583069743079</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307199535775,47.6583069743079 -122.307059527024,47.6582562221384</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307817497178,47.658448107408 -122.307978067611,47.6587038065629</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307715824841,47.6584214304083 -122.307701530791,47.6587369940886 -122.307812134217,47.6588136046586</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307701530791,47.6587369940886 -122.307597669753,47.6586917290153 -122.307434750478,47.6585813095052 -122.307194444548,47.6583783015979</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307194444548,47.6583783015979 -122.307289466205,47.6583269109988</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307848898521,47.6584981123346 -122.307803355338,47.6585538760504 -122.307768734992,47.6585785661604 -122.307707281223,47.6586100444655</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309570011224,47.657331015158 -122.308964155171,47.6573989145227 -122.308536492074,47.6574462382702 -122.30848354331,47.6574654420975 -122.308301916329,47.6575685829277 -122.307962390315,47.6577670738952 -122.307812863429,47.6578569110137</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.30830300843,47.658002660895 -122.30834676019,47.657598709285</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309666744543,47.6580854475841 -122.31012800974,47.6581684344855 -122.310374425143,47.6582054699195 -122.310696190711,47.6582287885127 -122.312034165255,47.658241133646</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.312023982801,47.6583769299201 -122.311824406689,47.658365956497 -122.311146255208,47.6583632131408 -122.311035266452,47.6583693856919 -122.310773577366,47.6584119076911 -122.310351005497,47.658460602196 -122.309999710811,47.6585216417225 -122.309825590836,47.6585449601744 -122.30969220068,47.6585518185407 -122.309464113695,47.6585792519966 -122.309381635812,47.6586114862889 -122.309266574074,47.6586642956185</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.311824406689,47.658365956497 -122.311681848694,47.6582378829156</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.311681848694,47.6582378829156 -122.311618211982,47.6582071845223 -122.310639678087,47.6577617288237 -122.310406499875,47.6576602233754 -122.310309766556,47.6576293601932 -122.310212014991,47.6576067271813 -122.31009084378,47.6575998686909 -122.30992690626,47.6576019262381 -122.309798607331,47.6576163290663</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.310075537466,47.6576000607974 -122.310037895016,47.6577013742566 -122.309975782043,47.6577919060811 -122.309916723805,47.6578440303938</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309798607331,47.6576163290663 -122.309784351895,47.6577116619718 -122.309816203069,47.6581123369022 -122.309824063468,47.6582452486898 -122.309815424869,47.6585454828661 -122.309803698558,47.6593295514286 -122.309835264168,47.6597033254583</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309804169718,47.6592980480543 -122.310159066227,47.6593028041936</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.310159066227,47.6593028041936 -122.310170266927,47.6588803332285 -122.310171285172,47.6587994049586 -122.3101875771,47.6587335649178 -122.310200814291,47.6586814414932 -122.3102211792,47.6586327471943 -122.310251726564,47.6585730794703 -122.310272091474,47.6585346726234 -122.310283292174,47.6585010666092 -122.310281360065,47.6584727035068</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.311117235212,47.6587939182917 -122.311131490648,47.6587397374251 -122.311165092749,47.6586917290153 -122.311208877304,47.6586409772198 -122.311275063259,47.658607371274 -122.311409471661,47.6585579910695 -122.311530642871,47.6585168408634 -122.311559153745,47.6585017524464 -122.311576463918,47.6584880356999 -122.311583591636,47.6584750047873 -122.3115917376,47.658452372142 -122.311599883563,47.6584208235898 -122.311598928492,47.6583650443601</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.311014392419,47.657551859233 -122.310762885789,47.6576657101614 -122.310676334924,47.6577171487525 -122.310629754409,47.657757408924</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.310670225451,47.6570546158225 -122.310838235954,47.6573557058463 -122.310913586118,47.6574455524191 -122.311014392419,47.657551859233</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.311014392419,47.657551859233 -122.311437982534,47.6579722834151 -122.311540825326,47.6580724165711 -122.311586646372,47.6581204255503 -122.311621266718,47.6581711778518 -122.311645591928,47.6582203926292</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.310820102021,47.657639809788 -122.310686517379,47.6575353988373 -122.310665643347,47.6575213389118 -122.310659533874,47.657511051159 -122.310659533874,47.6574997346287 -122.31066258861,47.6574877322453 -122.31067735317,47.657473672307 -122.310858092887,47.657379383015</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309798607331,47.6576163290663 -122.309810826277,47.6574513821532</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309810826277,47.6574513821532 -122.309585794028,47.6574554972592</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.30958426666,47.6576286743445 -122.309585794028,47.6574554972592</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309585794028,47.6574554972592 -122.309576629819,47.6574218905504 -122.309542009473,47.6573889696718 -122.309508407373,47.6573519336585 -122.309499088834,47.6573389635608</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309784351895,47.6577116619718 -122.309916723805,47.6578440303938 -122.31012800974,47.6581684344855 -122.310351005497,47.658460602196</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.310351005497,47.658460602196 -122.310386134966,47.6584959228295 -122.310454357412,47.6585363872153 -122.310561273186,47.6585878249486 -122.31066615247,47.6586145725499 -122.310791396662,47.6586372051249 -122.310882020509,47.6586605235252 -122.310968571373,47.6587064744601 -122.311117235212,47.6587939182917</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.311117235212,47.6587939182917 -122.311118253457,47.6590493906077 -122.311107052757,47.6590713371645 -122.311088724339,47.6590905403941 -122.311068359429,47.6591008278356 -122.311061231711,47.6591159160795 -122.311046976274,47.6592283919421 -122.311033739083,47.6592448518041 -122.311012355929,47.6592544533878 -122.31098282681,47.6592565108698 -122.310945151728,47.6592571966972 -122.310160656079,47.6592428379373</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.310159066227,47.6593028041936 -122.310142774299,47.6597187564387</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309804169718,47.6592980480543 -122.310150618273,47.6595184908837 -122.310452320921,47.6597256146507</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309835264168,47.6597033254583 -122.310142774299,47.6597187564387 -122.310452320921,47.6597256146507 -122.31182084283,47.659742074356</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309809561036,47.6589375639722 -122.31016154611,47.6592092675776</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.310170266927,47.6588803332285 -122.310136664826,47.6588504995164 -122.310095935008,47.6588292386998 -122.310033822034,47.6588093495409 -122.309975782043,47.6587970045419 -122.309914687314,47.6587922037082 -122.309811785878,47.6587888017775</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309939265846,47.6587941350932 -122.309813498641,47.6586742790839</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309824063468,47.6582452486898 -122.310144150027,47.6581895814481</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.310670225451,47.6570546158225 -122.310552108977,47.6570501577567 -122.310477777058,47.6570522153256 -122.310426864785,47.6570727910098 -122.31037391602,47.6571057120878 -122.310287365156,47.6571550936658 -122.310054186944,47.6573121542076 -122.309849519605,47.6574404085355 -122.309810826277,47.6574513821532</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309810826277,47.6574513821532 -122.309845446623,47.6574637274703 -122.310022673464,47.657600724283</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309804169718,47.6592980480543 -122.309461568081,47.659288744744</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309461568081,47.659288744744 -122.309402509844,47.6592379935289 -122.309343451607,47.6591995871711 -122.309166276896,47.6591296326611 -122.308993175166,47.6590473331175 -122.308909679038,47.6590061832971 -122.308856730274,47.6589609184572 -122.30882618291,47.6589142819145 -122.308775270636,47.658853242847 -122.308717230645,47.6588100353741 -122.30861947908,47.6587585978597 -122.308547183652,47.6587153903085 -122.308468778751,47.6586817844106 -122.308396483322,47.6586461209851 -122.308334370349,47.6585946833092 -122.308305859476,47.6585555906417 -122.308256474571,47.6585195842115</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309461568081,47.659288744744 -122.309466659309,47.6593470399979 -122.309434075454,47.6594053351866 -122.309365853007,47.6594643161349 -122.309240608815,47.6595342701965 -122.30920802496,47.6595603314895 -122.309170349878,47.659613825682 -122.309114346377,47.6596933810463 -122.309101109186,47.659741388535</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.309467677554,47.6596940668678 -122.309226851774,47.6595452733858</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Walkway</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.308396483322,47.6586461209851 -122.308144976692,47.6588127787068</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#path_walk">
+		<SimpleData name="RoadType">Stairs</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>-122.307978067611,47.6587038065629 -122.308144976692,47.6588127787068</coordinates></LineString></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>
