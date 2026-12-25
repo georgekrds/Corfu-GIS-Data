@@ -1,0 +1,10 @@
+# 1. ΠΑΚΕΤΑ
+google_ready/
+
+# 2. ΠΡΩΤΟΤΥΠΑ
+raw/large_originals/
+
+# 3. PYTHON
+__pycache__/
+.ruff_cache/
+.venv/

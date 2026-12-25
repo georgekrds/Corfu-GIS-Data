@@ -1,0 +1,9 @@
+{"type":"FeatureCollection","name":"site_entrances","features":[
+{"type":"Feature","properties":{"ID":"CFUBB5D4D6B","NAME":"Κεντρική Πύλη","NAME_EN":"Main Gate","TYPE":"Entrance"},"geometry":{"type":"Point","coordinates":[19.9259337,39.6233812]}},
+{"type":"Feature","properties":{"ID":"CFU8B6BD25C","NAME":"Πύλη Μαρίνας Μανδρακίου","NAME_EN":"Mandraki Marina Gate","TYPE":"Entrance"},"geometry":{"type":"Point","coordinates":[19.930087,39.624319]}},
+{"type":"Feature","properties":{"ID":"CFU6AD6A1AB","NAME":"Κεντρική Πύλη","NAME_EN":"Main Gate","TYPE":"Entrance"},"geometry":{"type":"Point","coordinates":[19.9175066,39.6244533]}},
+{"type":"Feature","properties":{"ID":"CFU4A81C8F4","TYPE":"Closed entrance"},"geometry":{"type":"Point","coordinates":[19.9174874,39.6256257]}},
+{"type":"Feature","properties":{"ID":"CFU10CDB4A0","TYPE":"Entrance"},"geometry":{"type":"Point","coordinates":[19.9045612,39.5626568]}},
+{"type":"Feature","properties":{"ID":"CFU7735FEFD","TYPE":"Entrance"},"geometry":{"type":"Point","coordinates":[19.9043561,39.5626503]}},
+{"type":"Feature","properties":{"ID":"CFU83024583","TYPE":"Entrance"},"geometry":{"type":"Point","coordinates":[19.9043685,39.5631927]}}
+]}

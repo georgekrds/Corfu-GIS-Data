@@ -1,0 +1,22 @@
+{"type":"FeatureCollection","name":"waymarked_trail_points","features":[
+{"type":"Feature","properties":{"ID":"CFU539F9617","NAME":"Μπενίτσες","TYPE":"Trailhead"},"geometry":{"type":"Point","coordinates":[19.912033,39.545658]}},
+{"type":"Feature","properties":{"ID":"CFUAF8C7D9F","NAME":"Προφήτης Ηλείας","TYPE":"Trailhead","DESCRIPTION":"Wednesday, December 2, 2015 10:51 AM EET<br>Elevation: 1841 feet"},"geometry":{"type":"Point","coordinates":[19.8780227,39.5481522]}},
+{"type":"Feature","properties":{"ID":"CFU650D7ECB","NAME":"Γέφυρα Καίζερ","TYPE":"Trailhead","DESCRIPTION":"Elevation: 0 feet"},"geometry":{"type":"Point","coordinates":[19.9102265,39.5620728]}},
+{"type":"Feature","properties":{"ID":"CFUD7030219","NAME":"Άγιοι Δέκα","TYPE":"Trailhead"},"geometry":{"type":"Point","coordinates":[19.8874913,39.5555925]}},
+{"type":"Feature","properties":{"ID":"CFU2E75CA52","NAME":"Άνω Γαρούνα","TYPE":"Trailhead","DESCRIPTION":"Elevation: 1216 feet"},"geometry":{"type":"Point","coordinates":[19.8705405,39.5480677]}},
+{"type":"Feature","properties":{"ID":"CFU7314C256","NAME":"Ραντάρ","TYPE":"Trailhead"},"geometry":{"type":"Point","coordinates":[19.8809081,39.5500405]}},
+{"type":"Feature","properties":{"ID":"CFU7FA248EF","NAME":"Άγιοι Δέκα","TYPE":"Trailhead","DESCRIPTION":"Elevation: 775 feet"},"geometry":{"type":"Point","coordinates":[19.8847799,39.5562689]}},
+{"type":"Feature","properties":{"ID":"CFU66D9ABBC","NAME":"Μοναστηρη Παντοκρατορας","TYPE":"Trailhead","DESCRIPTION":"Elevation: 1829 feet"},"geometry":{"type":"Point","coordinates":[19.8782856,39.5484846]}},
+{"type":"Feature","properties":{"ID":"CFU135D7480","NAME":"Κυνοπιάστες","TYPE":"Trailhead","DESCRIPTION":"Elevation: 243 feet"},"geometry":{"type":"Point","coordinates":[19.8802211,39.56582]}},
+{"type":"Feature","properties":{"ID":"CFU5CCBFD6F","NAME":"Καούνειος Βράχος","TYPE":"Trailhead","DESCRIPTION":"Elevation: 571 feet"},"geometry":{"type":"Point","coordinates":[19.878128,39.5593451]}},
+{"type":"Feature","properties":{"ID":"CFU26BAA63D","NAME":"Άη Γόρδης","TYPE":"Trailhead","DESCRIPTION":"Elevation: 30 feet"},"geometry":{"type":"Point","coordinates":[19.8503728,39.5416839]}},
+{"type":"Feature","properties":{"ID":"CFUAA378B25","NAME":"Πεντάτι","TYPE":"Trailhead"},"geometry":{"type":"Point","coordinates":[19.8475534,39.5323868]}},
+{"type":"Feature","properties":{"ID":"CFU3024FCF3","NAME":"Στρογγυλή","TYPE":"Trailhead"},"geometry":{"type":"Point","coordinates":[19.909264,39.5087193]}},
+{"type":"Feature","properties":{"ID":"CFU6F4DABB7","NAME":"Διασταύρωση","TYPE":"Trailhead"},"geometry":{"type":"Point","coordinates":[19.9181833,39.511398]}},
+{"type":"Feature","properties":{"ID":"CFU17E4E294","NAME":"Κορυφή Σταυρού","TYPE":"Trailhead","DESCRIPTION":"Elevation: 1430 feet"},"geometry":{"type":"Point","coordinates":[19.9103561,39.5290505]}},
+{"type":"Feature","properties":{"ID":"CFUC55F3381","NAME":"Ι.Ν. Παντοκράτορα","TYPE":"Trailhead"},"geometry":{"type":"Point","coordinates":[19.9121027,39.5187036]}},
+{"type":"Feature","properties":{"ID":"CFU01A76274","NAME":"Start of Ανω Γαρουνα - Καμαρα","TYPE":"Trailhead","DESCRIPTION":"Saturday, November 7, 2015 1:12 PM EET<br>Elevation: 1216 feet"},"geometry":{"type":"Point","coordinates":[19.8705405,39.5480677]}},
+{"type":"Feature","properties":{"ID":"CFUF687F242","NAME":"End of Ανω Γαρουνα - Καμαρα","TYPE":"Trailhead"},"geometry":{"type":"Point","coordinates":[19.865816,39.550949]}},
+{"type":"Feature","properties":{"ID":"CFU7E4FC21F","NAME":"Άγιοι Δέκα","TYPE":"Trailhead"},"geometry":{"type":"Point","coordinates":[19.8847799,39.5562689]}},
+{"type":"Feature","properties":{"ID":"CFUD998CCCD","NAME":"Σιναράδες","TYPE":"Trailhead"},"geometry":{"type":"Point","coordinates":[19.849129,39.557106]}}
+]}

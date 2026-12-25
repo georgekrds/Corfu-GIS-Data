@@ -1,0 +1,45 @@
+name: Check data
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install tools
+        run: pip install -r requirements.txt ruff==0.17.6
+
+      - name: Lint the scripts
+        run: |
+          ruff check scripts tests
+          ruff format --check scripts tests
+
+      - name: Test the scripts
+        run: python -m unittest discover tests
+
+      - name: Check every file
+        run: python scripts/check.py
+
+      - name: Build the Google packages
+        run: python scripts/export.py
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: google-ready
+          path: google_ready/
+          retention-days: 30

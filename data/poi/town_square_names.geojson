@@ -1,0 +1,19 @@
+{"type":"FeatureCollection","name":"town_square_names","features":[
+{"type":"Feature","properties":{"ID":"CFU08305455","NAME":"Πλατεία Γεωργάκη","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.9208641,39.6233183]}},
+{"type":"Feature","properties":{"ID":"CFUA1DFD402","NAME":"Πλατεία Σκαραμαγκά","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.921355,39.6233648]}},
+{"type":"Feature","properties":{"ID":"CFUAE87D3C2","NAME":"Πλατεία Ανουντσιάτας","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.9213675,39.6237866]}},
+{"type":"Feature","properties":{"ID":"CFU50E4D045","NAME":"Πλατεία Βραχλιώτη","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.9219093,39.6240719]}},
+{"type":"Feature","properties":{"ID":"CFU6DF6C990","NAME":"Πεντοφάναρο","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.9235024,39.6235957]}},
+{"type":"Feature","properties":{"ID":"CFUEDFD2EA2","NAME":"Πλατεία Σολωμού","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.924929,39.6214041]}},
+{"type":"Feature","properties":{"ID":"CFU332C0F79","NAME":"Πλατεία Πολίτη","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.9224748,39.6211603]}},
+{"type":"Feature","properties":{"ID":"CFUFABAE68E","NAME":"Πλατεία Αγ. Ελένης","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.9229481,39.6257987]}},
+{"type":"Feature","properties":{"ID":"CFU20420B51","NAME":"Πλατεία Ανακτόρων","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.9246587,39.62557]}},
+{"type":"Feature","properties":{"ID":"CFUC589FE82","NAME":"Πλακάδα","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.9226347,39.6245966]}},
+{"type":"Feature","properties":{"ID":"CFUCFFBBD2E","NAME":"Πλατεία Μητρόπολης","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.9210737,39.6260654]}},
+{"type":"Feature","properties":{"ID":"CFUE6B8C858","NAME":"Πλατεία Παλαιολόγου","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.9184678,39.6253072]}},
+{"type":"Feature","properties":{"ID":"CFUC4ED6D5E","NAME":"Πλατεία Μανδρακίνας","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.9253694,39.6249759]}},
+{"type":"Feature","properties":{"ID":"CFU093BC4FF","NAME":"Πλατεία Ταξιαρχών","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.9226291,39.6264528]}},
+{"type":"Feature","properties":{"ID":"CFUD0DC0962","NAME":"Πλατεία Κρεμαστής","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.9218669,39.6263686]}},
+{"type":"Feature","properties":{"ID":"CFU3C7ED795","NAME":"Πλατεία Βλάχου","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.9231702,39.6218998]}},
+{"type":"Feature","properties":{"ID":"CFU4D322B71","NAME":"Πλατεία Λεμονιάς","TYPE":"Square"},"geometry":{"type":"Point","coordinates":[19.920995,39.625312]}}
+]}

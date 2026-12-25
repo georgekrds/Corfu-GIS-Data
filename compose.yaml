@@ -1,0 +1,6 @@
+services:
+  gis:
+    build: .
+    image: corfu-gis
+    volumes:
+      - .:/repo

@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","name":"churches","features":[
+{"type":"Feature","properties":{"ID":"CFU4D76EF6C","NAME":"Ι.Ν.Αγίων Ιάσονως και Σωσίπατρος","NAME_EN":"Church of Saints Jason and Sosipater","TYPE":"Church","osm":{"name":"Ι.Ν.Αγίων Ιάσονως και Σωσίπατρος","id":"node/5097462353","amenity":"place_of_worship","building":"church","denomination":"orthodox","historic":"monument","name:el":"Ι.Ν.Αγίων Ιάσονως και Σωσίπατρος","name:en":"Church St Jason and Sosipater","name:fr":"Ayios Sossipatros","religion":"christian","tourism":"attraction","wikidata":"Q68826208"}},"geometry":{"type":"Point","coordinates":[19.924324,39.6097823]}}
+]}

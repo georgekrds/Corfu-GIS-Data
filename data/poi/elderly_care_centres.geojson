@@ -1,0 +1,4 @@
+{"type":"FeatureCollection","name":"elderly_care_centres","features":[
+{"type":"Feature","properties":{"ID":"CFU55FA8DF4","NAME":"Κέντρο Ανοικτής Προστασίας Ηλικιωμένων","TYPE":"Elderly care centre","FULL_AD":"Ακαδημίας 3","PHONE":"26610.36250","gid":"1","RecID":"1","DimEnotID":"9774","Places":"400","Ownership":"Ιδιόκτητο"},"geometry":{"type":"Point","coordinates":[19.9225808,39.6202596]}},
+{"type":"Feature","properties":{"ID":"CFUDDF34D7C","NAME":"Κέντρο Ημερήσιας Φροντίδας Ηλικιωμένων","TYPE":"Elderly care centre","FULL_AD":"Μαγουλάδες","PHONE":"26630.51144","gid":"2","RecID":"2","DimEnotID":"9652","Places":"25","Ownership":"Ενοίκιο"},"geometry":{"type":"Point","coordinates":[19.6900799,39.7607585]}}
+]}

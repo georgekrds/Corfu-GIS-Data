@@ -1,0 +1,9 @@
+{"type":"FeatureCollection","name":"bay_names","features":[
+{"type":"Feature","properties":{"ID":"CFU13AF9564","NAME":"Κόλπος Γαρίτσας","NAME_EN":"Garitsa Gulf","TYPE":"Gulf"},"geometry":{"type":"Point","coordinates":[19.9235273,39.6147904]}},
+{"type":"Feature","properties":{"ID":"CFU63E622A3","NAME":"Κόλπος Γουβιών","NAME_EN":"Gouvia Gulf","TYPE":"Gulf"},"geometry":{"type":"Point","coordinates":[19.8506247,39.6544332]}},
+{"type":"Feature","properties":{"ID":"CFU90C4F619","NAME":"Όρμος Ποταμού","NAME_EN":"Potamos Bay","TYPE":"Bay"},"geometry":{"type":"Point","coordinates":[19.892242,39.6324586]}},
+{"type":"Feature","properties":{"ID":"CFU67CA0B4D","NAME":"Όρμος Αλυκών","NAME_EN":"Alykes Bay","TYPE":"Bay"},"geometry":{"type":"Point","coordinates":[19.8776596,39.6370425]}},
+{"type":"Feature","properties":{"ID":"CFU9D0A958D","NAME":"Όρμος Κρεβατσούλα","NAME_EN":"Krevatsoula Bay","TYPE":"Bay"},"geometry":{"type":"Point","coordinates":[19.8451568,39.6812613]}},
+{"type":"Feature","properties":{"ID":"CFU0FBF1306","NAME":"Όρμος Ύψου","NAME_EN":"Ipsos Bay","TYPE":"Bay"},"geometry":{"type":"Point","coordinates":[19.8471666,39.6989693]}},
+{"type":"Feature","properties":{"ID":"CFUFA37F3C7","NAME":"Όρμος Λευκίμμης","TYPE":"Bay"},"geometry":{"type":"Point","coordinates":[20.0326477,39.4393044]}}
+]}
