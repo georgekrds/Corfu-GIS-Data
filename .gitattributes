@@ -1,2 +1,7 @@
 # 1. ΚΕΙΜΕΝΟ
 * text=auto eol=lf
+
+# 2. ΠΑΚΕΤΑ
+*.zip binary
+*.kmz binary
+packages/** linguist-generated

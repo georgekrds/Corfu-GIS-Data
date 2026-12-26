@@ -1,14 +1,21 @@
-"""Build a Shapefile ZIP and a KML file for each layer.
+"""Build the packages/ folder: the second copy of every layer, for other programs.
 
-Usage: python scripts/export.py
-It takes the datasets with export = yes in data/catalog.csv.
+Usage: python scripts/export.py          rewrite packages/
+       python scripts/export.py --check  only report packages that are out of date
+
+packages/ready/      layers with checked fields and a free licence: Shapefile and KMZ
+packages/reference/  all the other layers: Shapefile only
+The package column of data/catalog.csv decides the folder.
 """
 
 import io
 import json
 import shutil
+import sys
+import tempfile
 import zipfile
 from collections import Counter
+from collections.abc import Iterable, Iterator
 from pathlib import Path
 from typing import Any
 from xml.sax.saxutils import escape, quoteattr
@@ -34,8 +41,10 @@ SHAPE_TYPES = {
     "Polygon": shapefile.POLYGON,
 }
 MAX_TEXT = 254
+MAX_NAME = 10
 REGION = {"ADMIN": "Ionian Islands", "CNTRY": "GR"}
 FIXED_DATE = (2020, 1, 1, 0, 0, 0)
+DBF_DATE = bytes([2020 - 1900, 1, 1])
 
 Row = dict[str, str]
 
@@ -59,10 +68,19 @@ def split_at_junctions(features: list[geo.Feature]) -> list[geo.Feature]:
     return result
 
 
-# 2.2 ΓΡΑΜΜΕΣ
+# 2.2 ΠΕΔΙΑ
+def field_names(entry: Entry, found: Iterable[str]) -> list[str]:
+    """Give the standard fields; a reference layer keeps its other fields too."""
+    standard = KINDS[entry.kind].fields
+    if entry.package == "ready":
+        return list(standard)
+    return [*standard, *(name for name in found if name not in standard)]
+
+
+# 2.3 ΓΡΑΜΜΕΣ
 def rows(entry: Entry, features: list[geo.Feature]) -> list[tuple[BaseGeometry, Row]]:
     kind = entry.kind
-    region = REGION if entry.in_corfu else {}
+    region = REGION if entry.in_corfu and KINDS[kind].fields else {}
     if kind in ("roads", "trails", "bicycle"):
         features = split_at_junctions(features)
     repeats = Counter(props["ID"] for _, props in features)
@@ -70,19 +88,43 @@ def rows(entry: Entry, features: list[geo.Feature]) -> list[tuple[BaseGeometry, 
     result = []
     for geom, props in features:
         known = region | props
-        row = {key: str(known[key]) for key in KINDS[kind].fields if key in known}
+        names = field_names(entry, known)
+        row = {
+            key: str(known[key])
+            for key in names
+            if key in known and not isinstance(known[key], dict)
+        }
         order[row["ID"]] += 1
         if repeats[row["ID"]] > 1:
             row["ID"] += f"{order[row['ID']]:03d}"
         if "LAT" in KINDS[kind].fields:
+            east = "LON" if "LON" in KINDS[kind].fields else "LONG"
             spot = geom.representative_point()
-            row["LAT"], row["LONG"] = f"{spot.y:.7f}", f"{spot.x:.7f}"
+            row["LAT"], row[east] = f"{spot.y:.7f}", f"{spot.x:.7f}"
         result.append((geom, row))
     return result
 
 
 # 3. ΜΟΡΦΕΣ
 # 3.1 SHAPEFILE
+def dbf_names(fields: list[str]) -> dict[str, str]:
+    """Shorten the names to 10 characters, and keep them different."""
+    result: dict[str, str] = {}
+    for name in fields:
+        short = DBF_NAMES.get(name, name)[:MAX_NAME]
+        number = 1
+        while short.lower() in {item.lower() for item in result.values()}:
+            number += 1
+            short = f"{name[: MAX_NAME - 2]}_{number}"
+        result[name] = short
+    return result
+
+
+def dbf_text(value: str) -> str:
+    line = " ".join(value.split())
+    return line.encode()[:MAX_TEXT].decode(errors="ignore").rstrip()
+
+
 def shapefile_zip(
     target: Path, fields: list[str], data: list[tuple[BaseGeometry, Row]]
 ) -> None:
@@ -98,22 +140,24 @@ def shapefile_zip(
             with shapefile.Writer(
                 **files, shapeType=SHAPE_TYPES[shape_name], strict=True
             ) as writer:
-                for name in fields:
-                    texts = [row.get(name, "").encode() for _, row in items]
-                    size = min(max(map(len, texts), default=1) or 1, MAX_TEXT)
-                    writer.field(DBF_NAMES.get(name, name), "C", size=size)
+                for name, short in dbf_names(fields).items():
+                    texts = [dbf_text(row.get(name, "")).encode() for _, row in items]
+                    size = max(map(len, texts), default=1) or 1
+                    writer.field(short, "C", size=size)
                 for geom, row in items:
                     writer.shape(geo.geometry_json(geom))
-                    writer.record(*[row.get(name, "") for name in fields])
+                    writer.record(*[dbf_text(row.get(name, "")) for name in fields])
             content = {name: stream.getvalue() for name, stream in files.items()}
+            content["dbf"] = content["dbf"][:1] + DBF_DATE + content["dbf"][4:]
             content |= {"prj": WGS84.encode(), "cpg": b"UTF-8"}
             for suffix, body in content.items():
                 info = zipfile.ZipInfo(f"{stem}.{suffix}", FIXED_DATE)
                 archive.writestr(info, body, zipfile.ZIP_DEFLATED)
 
 
-def used_fields(kind: str, data: list[tuple[BaseGeometry, Row]]) -> list[str]:
-    return [name for name in KINDS[kind].fields if any(name in row for _, row in data)]
+def used_fields(entry: Entry, data: list[tuple[BaseGeometry, Row]]) -> list[str]:
+    used = dict.fromkeys(name for _, row in data for name in row)
+    return [name for name in field_names(entry, used) if name in used]
 
 
 # 3.2 KML
@@ -191,30 +235,67 @@ def closures_json(data: list[tuple[BaseGeometry, Row]]) -> str:
 
 
 # 4. ΠΑΚΕΤΑ
-def package(entry: Entry) -> int:
-    folder = OUTPUT / entry.kind
+def package(entry: Entry, output: Path) -> int:
+    folder = output / entry.package_folder
     folder.mkdir(parents=True, exist_ok=True)
     data = rows(entry, geo.read(entry.file))
     if entry.kind == "closures":
         (folder / f"{entry.name}.geojson").write_text(
-            closures_json(data), encoding="utf-8"
+            closures_json(data), encoding="utf-8", newline="\n"
         )
         return len(data)
-    fields = used_fields(entry.kind, data)
+    fields = used_fields(entry, data)
     shapefile_zip(folder / f"{entry.name}.zip", fields, data)
-    (folder / f"{entry.name}.kml").write_text(
-        kml_document(entry.name, fields, data), encoding="utf-8", newline="\n"
-    )
+    if entry.package == "ready":
+        with zipfile.ZipFile(folder / f"{entry.name}.kmz", "w") as archive:
+            info = zipfile.ZipInfo("doc.kml", FIXED_DATE)
+            text = kml_document(entry.name, fields, data)
+            archive.writestr(info, text, zipfile.ZIP_DEFLATED)
     return len(data)
+
+
+def build(output: Path) -> None:
+    for entry in load():
+        if entry.package != "none":
+            print(f"{entry.package_folder}/{entry.name}: {package(entry, output)}")
+
+
+# 4.1 ΣΥΓΚΡΙΣΗ
+def content(path: Path) -> dict[str, bytes]:
+    if path.suffix not in (".zip", ".kmz"):
+        return {"": path.read_bytes()}
+    with zipfile.ZipFile(path) as archive:
+        return {name: archive.read(name) for name in archive.namelist()}
+
+
+def outdated(saved: Path, fresh: Path) -> Iterator[str]:
+    names = {
+        path.relative_to(root)
+        for root in (saved, fresh)
+        for path in root.rglob("*")
+        if path.is_file() and path.name != "README.md"
+    }
+    for name in sorted(names):
+        pair = saved / name, fresh / name
+        if not all(path.exists() for path in pair) or content(pair[0]) != content(
+            pair[1]
+        ):
+            yield name.as_posix()
 
 
 # 5. ΕΚΤΕΛΕΣΗ
 def main() -> None:
-    shutil.rmtree(OUTPUT, ignore_errors=True)
-    layers = [entry for entry in load() if entry.export == "yes"]
-    for entry in layers:
-        print(f"{entry.kind}/{entry.name}: {package(entry)}")
-    print(f"{len(layers)} layers")
+    if sys.argv[1:] not in ([], ["--check"]):
+        sys.exit(__doc__)
+    if sys.argv[1:]:
+        with tempfile.TemporaryDirectory() as folder:
+            build(Path(folder))
+            old = list(outdated(OUTPUT, Path(folder)))
+        print("\n".join(f"packages/{name}: out of date" for name in old))
+        sys.exit("run python scripts/export.py" if old else 0)
+    for name in ("ready", "reference"):
+        shutil.rmtree(OUTPUT / name, ignore_errors=True)
+    build(OUTPUT)
 
 
 if __name__ == "__main__":

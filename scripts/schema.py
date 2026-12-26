@@ -1,5 +1,6 @@
 """Layer types, one per folder of data/."""
 
+import re
 from dataclasses import dataclass, field
 
 # 1. ΟΡΙΑ
@@ -12,6 +13,7 @@ WARN_FILE_MB = 50
 @dataclass(frozen=True)
 class Kind:
     title: str
+    title_el: str
     shapes: tuple[str, ...]
     fields: tuple[str, ...] = ()
     required: tuple[str, ...] = ()
@@ -70,8 +72,16 @@ ROAD_ALLOWED = {
 
 # 4. ΤΥΠΟΙ
 KINDS = {
+    "addresses": Kind(
+        title="Address points",
+        title_el="Διευθύνσεις",
+        shapes=("Point",),
+        fields=(*ADDRESS, "LAT", "LON", "ID"),
+        required=("ST_NUM", "ST_NAME", "LOCALITY", "POSTAL"),
+    ),
     "bicycle": Kind(
         title="Bicycle facilities",
+        title_el="Ποδηλατόδρομοι",
         shapes=("LineString",),
         fields=(
             "BIKE_FACILITY_CATEGORY",
@@ -112,18 +122,41 @@ KINDS = {
     ),
     "boundaries": Kind(
         title="Political and postal boundaries",
+        title_el="Διοικητικά και ταχυδρομικά όρια",
         shapes=("Polygon", "Point"),
         fields=("NAME_EN", "NAME_EL", "TYPE", "ID"),
         required=("NAME_EN", "NAME_EL", "TYPE"),
     ),
     "buildings": Kind(
         title="Building footprints",
+        title_el="Κτίρια",
         shapes=("Polygon",),
         fields=("NAME", "NAME_EN", "TYPE", "CATEG", "LAT", "LONG", *ADDRESS, "ID"),
         allowed={"TYPE": ("Building", "Footprint", "Property Boundaries", "Parcel")},
     ),
+    "charging": Kind(
+        title="Public charging stations for electric vehicles",
+        title_el="Δημόσιοι φορτιστές ηλεκτρικών οχημάτων",
+        shapes=("Point",),
+        fields=(
+            "NAME",
+            "TYPE",
+            "OPERATOR",
+            "LAT",
+            "LONG",
+            *ADDRESS,
+            "POINTS",
+            "CONNECTORS",
+            "MAX_KW",
+            "OPEN_24_7",
+            "STATION_ID",
+            "ID",
+        ),
+        required=("NAME", "TYPE", "OPERATOR", "STATION_ID"),
+    ),
     "closures": Kind(
         title="Road closures",
+        title_el="Κλειστοί δρόμοι",
         shapes=("LineString",),
         fields=(
             "TYPE",
@@ -145,8 +178,17 @@ KINDS = {
             "DIRECTION": ("BOTH_DIRECTIONS", "ONE_DIRECTION"),
         },
     ),
+    "parcels": Kind(
+        title="Land parcels",
+        title_el="Γεωτεμάχια",
+        shapes=("Polygon",),
+        fields=("APN", "TYPE", "AREA_M2", "ID"),
+        required=("APN", "TYPE"),
+        allowed={"TYPE": ("Parcel",)},
+    ),
     "parking": Kind(
         title="Parking features",
+        title_el="Χώροι στάθμευσης",
         shapes=("Polygon",),
         fields=("TYPE", "NAME", "NAME_EN", "ATTR", "LAT", "LONG", "ID"),
         required=("TYPE",),
@@ -154,12 +196,14 @@ KINDS = {
     ),
     "parks": Kind(
         title="Parks and protected areas",
+        title_el="Πάρκα και προστατευόμενες περιοχές",
         shapes=("Polygon",),
         fields=("TYPE", "NAME", "NAME_EN", "ID"),
         required=("TYPE",),
     ),
     "poi": Kind(
         title="Points of interest",
+        title_el="Σημεία ενδιαφέροντος",
         shapes=("Point",),
         fields=(
             "NAME",
@@ -175,27 +219,55 @@ KINDS = {
         required=("NAME", "TYPE"),
     ),
     "roads": Kind(
-        title="Roads", shapes=("LineString",), fields=ROAD_FIELDS, allowed=ROAD_ALLOWED
+        title="Roads",
+        title_el="Δρόμοι",
+        shapes=("LineString",),
+        fields=ROAD_FIELDS,
+        allowed=ROAD_ALLOWED,
     ),
     "trails": Kind(
         title="Trails and pedestrian paths",
+        title_el="Μονοπάτια και πεζόδρομοι",
         shapes=("LineString",),
         fields=ROAD_FIELDS,
         allowed=ROAD_ALLOWED,
     ),
     "transit": Kind(
-        title="Transit station footprints",
-        shapes=("Polygon", "Point"),
-        fields=("STN_NAME", "STN_NAME_E", "LAT", "LONG", "AGENCY", "STN_TYPE", "ID"),
+        title="Bus stops, lines, and stations",
+        title_el="Στάσεις, γραμμές και σταθμοί λεωφορείων",
+        shapes=("Polygon", "Point", "LineString"),
+        fields=(
+            "STN_NAME",
+            "STN_NAME_E",
+            "LAT",
+            "LONG",
+            "AGENCY",
+            "STN_TYPE",
+            "LINE",
+            "ROUTE",
+            "DIRECTION",
+            "STOPS",
+            "ID",
+        ),
         required=("STN_NAME", "AGENCY"),
     ),
     "water": Kind(
         title="Water bodies",
+        title_el="Νερά",
         shapes=("Polygon", "LineString"),
         fields=("TYPE", "NAME", "NAME_EN", "ID"),
         required=("TYPE",),
     ),
-    "other": Kind(title="Other layers", shapes=("Point", "LineString", "Polygon")),
+    "municipal": Kind(
+        title="Open data of the municipality",
+        title_el="Ανοικτά δεδομένα του δήμου",
+        shapes=("Point", "LineString", "Polygon"),
+    ),
+    "other": Kind(
+        title="Other layers",
+        title_el="Άλλα επίπεδα",
+        shapes=("Point", "LineString", "Polygon"),
+    ),
 }
 
 # 5. DBF
@@ -220,4 +292,7 @@ PRIVATE_FIELDS = (
     "created_user",
     "update_user",
     "last_edited_user",
+)
+OWNER = re.compile(
+    r"(?:,?\s*φερ[οό]μ[εέ]νης\s+ιδιοκτ|,\s*ιδ\.\s).*", re.IGNORECASE | re.DOTALL
 )

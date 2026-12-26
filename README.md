@@ -1,275 +1,314 @@
-<img src="https://static.vecteezy.com/system/resources/previews/030/933/668/non_2x/doodle-freehand-drawing-of-corfu-island-map-free-png.png" alt="Corfu Island Outline" width="40px" align="right">
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/Ελληνικά-0D5EAF?style=for-the-badge" alt="Ελληνικά"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-lightgrey?style=for-the-badge" alt="English"></a>
+</p>
 
-# Corfu Geospatial Data Repository
+<img src="https://static.vecteezy.com/system/resources/previews/030/933/668/non_2x/doodle-freehand-drawing-of-corfu-island-map-free-png.png" alt="Περίγραμμα της Κέρκυρας" width="40px" align="right">
 
-[![Check data](https://github.com/georgekrds/Corfu-GIS-Data/actions/workflows/check.yml/badge.svg)](https://github.com/georgekrds/Corfu-GIS-Data/actions/workflows/check.yml)
-[![Formats](https://img.shields.io/badge/Formats-GeoJSON%20%7C%20KMZ%20%7C%20CSV-F7DF1E?style=flat&logo=json&logoColor=black)](data/)
-[![GIS Tools](https://img.shields.io/badge/Tools-QGIS%20%7C%20Python-589632?style=flat&logo=qgis&logoColor=white)](#-look-at-the-data)
-[![Licence](https://img.shields.io/badge/Licence-see%20below-2D9F2D?style=flat)](#-licence)
+# Γεωχωρικά δεδομένα της Κέρκυρας
 
-This repository is an open collection of map layers for the island of **Corfu (Kerkyra), Greece**. It covers roads, trails, buildings, water, parks, public transport, and municipal infrastructure.
+[![Έλεγχος δεδομένων](https://github.com/georgekrds/Corfu-GIS-Data/actions/workflows/check.yml/badge.svg)](https://github.com/georgekrds/Corfu-GIS-Data/actions/workflows/check.yml)
+[![GeoJSON](https://img.shields.io/badge/GeoJSON-F7DF1E?style=flat&logo=json&logoColor=black)](data/)
+[![Shapefile, KMZ](https://img.shields.io/badge/Shapefile%20%7C%20KMZ-2563EB?style=flat)](packages/)
+[![QGIS, Python](https://img.shields.io/badge/QGIS%20%7C%20Python-589632?style=flat&logo=qgis&logoColor=white)](scripts/)
 
-![Two maps drawn from the layers of this repository. The left map shows the whole island with roads, bus stops, and contour lines. The right map shows Corfu town with buildings, city walls, parks, and paths.](docs/images/corfu_overview.png)
+Ανοικτή συλλογή με επίπεδα χάρτη για την **Κέρκυρα**: δρόμοι, μονοπάτια, κτίρια, νερά, πάρκα, λεωφορεία, φορτιστές ηλεκτρικών οχημάτων και τα ανοικτά δεδομένα του δήμου.
+
+![Δύο χάρτες από τα επίπεδα του repository. Αριστερά όλο το νησί με δρόμους, στάσεις και ισοϋψείς. Δεξιά η πόλη με κτίρια, τείχη, πάρκα και μονοπάτια.](docs/images/corfu_overview.png)
 
 > [!IMPORTANT]
-> The layers are for information, research, and education. Check the accuracy of a layer before you use it in an engineering or navigation project.
+> Τα δεδομένα είναι για ενημέρωση, έρευνα και εκπαίδευση. Έλεγξε την ακρίβειά τους πριν τα χρησιμοποιήσεις σε τεχνικό έργο ή για πλοήγηση.
 
 ---
 
-## 👀 Look at the data
+## 👀 Δες τα δεδομένα
 
-- **On GitHub.** Open any `.geojson` file in [data/](data/). GitHub draws it on a map.
-- **In QGIS.** Drag a `.geojson` or `.kmz` file into the QGIS window.
-- **In other map programs.** [Build the Shapefile and KML files](#-tools) first.
+Σχεδόν κάθε επίπεδο υπάρχει σε δύο αντίγραφα:
+
+| Αντίγραφο | Μορφή | Χρήση |
+| :--- | :--- | :--- |
+| [data/](data/) | GeoJSON | Για να δεις τον χάρτη εδώ. Άνοιξε ένα αρχείο `.geojson` και το GitHub τον σχεδιάζει. |
+| [packages/ready/](packages/ready/) | Shapefile και KMZ | Για να ανεβάσεις ή να ανοίξεις το επίπεδο σε άλλο πρόγραμμα. Τα πεδία είναι ελεγμένα και η άδεια επιτρέπει και εμπορική χρήση, με τους [όρους της](#-άδεια). |
+| [packages/reference/](packages/reference/) | Shapefile, και GeoJSON για τους κλειστούς δρόμους | Τα υπόλοιπα επίπεδα. Η άδειά τους έχει περιορισμούς ή δεν είναι σαφής, δεν έχουν τυποποιημένα πεδία, ή αλλάζουν κάθε μέρα. |
+
+Το GitHub δεν σχεδιάζει χάρτη πάνω από 10 MB. Γι' αυτό τα μεγάλα επίπεδα είναι φάκελοι με κομμάτια, από τον βορρά προς τον νότο: `part_1.geojson`, `part_2.geojson` και ούτω καθεξής. Στο `packages/` το ίδιο επίπεδο είναι ένα ενιαίο αρχείο.
 
 ---
 
-## 📂 Repository structure
+## 📂 Δομή
 
 ```mermaid
-flowchart TD
-    repo(["Corfu-GIS-Data"])
-
-    subgraph clean ["data"]
-        direction TB
-        move["roads, trails, bicycle,<br>parking, closures, transit"]
-        land["buildings, parks, water,<br>poi, boundaries"]
-        rest["other: terrain, utilities,<br>archaeology"]
-        move ~~~ land ~~~ rest
-    end
-
-    subgraph support ["more folders"]
-        direction TB
-        other["<b>other_places</b><br>Athens, Greece"]
-        docs["<b>docs</b><br>sources, road signs"]
-        other ~~~ docs
-    end
-
-    subgraph tools ["tools and models"]
-        direction TB
-        scripts["<b>scripts</b><br>convert, check, export"]
-        models["<b>models</b><br>3D Old Fortress"]
-        scripts ~~~ models
-    end
-
-    repo --> clean
-    repo --> support
-    repo --> tools
+flowchart LR
+    src(["Δήμος, μητρώα,<br>δική μου δουλειά"]) -->|"fetch.py, convert.py"| data["<b>data/</b><br>GeoJSON για το GitHub"]
+    data -->|"check.py"| ok{"Σωστά;"}
+    ok -->|"export.py"| ready["<b>packages/ready/</b><br>για ανέβασμα"]
+    ok -->|"export.py"| ref["<b>packages/reference/</b><br>για αναφορά"]
 
     classDef main fill:#dbeafe,stroke:#2563eb,color:#172554
     classDef leaf fill:#f1f5f9,stroke:#94a3b8,color:#0f172a
-    class move,land,rest main
-    class other,docs,scripts,models leaf
+    class data main
+    class ready,ref,ok,src leaf
 ```
 
-Each folder inside `data/` holds one type of layer. The folder decides the field names and the allowed shapes of its layers.
-
-| Folder | What it holds |
+| Φάκελος | Τι έχει |
 | :--- | :--- |
-| [data/](data/) | One file per layer, listed in [catalog.csv](data/catalog.csv) with its source and licence |
-| [other_places/](other_places/) | Layers outside Corfu, in the same folder layout |
-| [models/old_fortress/](models/old_fortress/) | 3D model of the Old Fortress from drone photos |
-| [docs/](docs/) | Data sources, a [reference map of the island](docs/maps/orientation_map_2016.pdf), a map of the underground bins, and [road signs](docs/road_signs/) |
-| [scripts/](scripts/) | Python tools that convert, check, and export the layers |
+| [data/](data/) | Όλα τα επίπεδα, ένας φάκελος για κάθε είδος. Το [catalog.csv](data/catalog.csv) γράφει πηγή και άδεια για το καθένα. |
+| [data/municipal/](data/municipal/) | Ανοικτά δεδομένα του δήμου: κρουνοί, γεωλογικός και δασικός χάρτης, μνημεία, εκπομπές και άλλα |
+| [packages/](packages/) | Το δεύτερο αντίγραφο, για άλλα προγράμματα |
+| [other_places/](other_places/) | Επίπεδα εκτός Κέρκυρας |
+| [models/old_fortress/](models/old_fortress/) | Τρισδιάστατο μοντέλο του Παλαιού Φρουρίου από φωτογραφίες drone |
+| [docs/](docs/) | [Πηγές και άδειες](docs/data_sources.md), [χάρτης αναφοράς του νησιού](docs/maps/orientation_map_2016.pdf), [πινακίδες δρόμων](docs/road_signs/) |
+| [scripts/](scripts/) | Τα προγράμματα που περιγράφονται παρακάτω |
 
 ---
 
-## 🧭 Layers
+## 🧭 Επίπεδα
 
 <!-- datasets:start -->
 
 <details>
-<summary><b>bicycle</b> · Bicycle facilities (2)</summary>
+<summary><b>addresses</b> · Διευθύνσεις (1)</summary>
 
-| Dataset | Τίτλος | Source |
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
 | :--- | :--- | :--- |
-| [Corfu town cycleways](data/bicycle/corfu_town_cycleways.geojson) | Ποδηλατόδρομοι πόλης Κέρκυρας | Own work |
-| [Old Port shared paths](data/bicycle/old_port_shared_paths.geojson) | Κοινόχρηστες διαδρομές Παλαιού Λιμανιού | Own work |
+| [Αριθμοί οδών](data/addresses/house_numbers.geojson) | [Shapefile](packages/reference/addresses/house_numbers.zip) | Δήμος Κέρκυρας |
 
 </details>
 
 <details>
-<summary><b>boundaries</b> · Political and postal boundaries (2)</summary>
+<summary><b>bicycle</b> · Ποδηλατόδρομοι (2)</summary>
 
-| Dataset | Τίτλος | Source |
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
 | :--- | :--- | :--- |
-| [Localities and suburbs](data/boundaries/localities.geojson) | Συνοικίες και τοπωνύμια | Own work |
-| [Municipal communities (Kallikratis)](data/boundaries/municipal_communities.geojson) | Κοινότητες (Καλλικράτης) | Municipality of Corfu |
+| [Ποδηλατόδρομοι πόλης Κέρκυρας](data/bicycle/corfu_town_cycleways.geojson) | [Shapefile](packages/ready/bicycle/corfu_town_cycleways.zip) · [KMZ](packages/ready/bicycle/corfu_town_cycleways.kmz) | Δική μου δουλειά |
+| [Κοινόχρηστες διαδρομές Παλαιού Λιμανιού](data/bicycle/old_port_shared_paths.geojson) | [Shapefile](packages/ready/bicycle/old_port_shared_paths.zip) · [KMZ](packages/ready/bicycle/old_port_shared_paths.kmz) | Δική μου δουλειά |
 
 </details>
 
 <details>
-<summary><b>buildings</b> · Building footprints (11)</summary>
+<summary><b>boundaries</b> · Διοικητικά και ταχυδρομικά όρια (3)</summary>
 
-| Dataset | Τίτλος | Source |
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
 | :--- | :--- | :--- |
-| [Airport buildings](data/buildings/airport_buildings.geojson) | Κτίρια αεροδρομίου | Own work |
-| [Aqualand buildings](data/buildings/aqualand_buildings.geojson) | Κτίρια Aqualand | Own work |
-| [Corfu port buildings](data/buildings/corfu_port_buildings.geojson) | Κτίρια λιμανιού Κέρκυρας | Own work |
-| [Corfu town buildings](data/buildings/corfu_town_buildings.geojson) | Κτίρια πόλης Κέρκυρας | Own work |
-| [General Hospital buildings](data/buildings/hospital_buildings.geojson) | Κτίρια Γενικού Νοσοκομείου | Own work |
-| [Landmark buildings of Corfu town](data/buildings/landmark_buildings.geojson) | Σημαντικά κτίρια πόλης Κέρκυρας | Own work |
-| [Mon Repos buildings](data/buildings/mon_repos_buildings.geojson) | Κτίρια Μον Ρεπό | Own work |
-| [National Stadium buildings](data/buildings/national_stadium_buildings.geojson) | Κτίρια Εθνικού Σταδίου | Own work |
-| [Old city walls](data/buildings/old_city_walls.geojson) | Τείχη Παλαιάς Πόλης | Own work |
-| [Old Fortress buildings](data/buildings/old_fortress_buildings.geojson) | Κτίρια Παλαιού Φρουρίου | Own work |
-| [Spianada buildings and monuments](data/buildings/spianada_buildings.geojson) | Κτίρια και μνημεία Σπιανάδας | Own work |
+| [Συνοικίες και τοπωνύμια](data/boundaries/localities.geojson) | [Shapefile](packages/reference/boundaries/localities.zip) | Δική μου δουλειά |
+| [Κοινότητες (Καλλικράτης)](data/boundaries/municipal_communities.geojson) | [Shapefile](packages/reference/boundaries/municipal_communities.zip) | Δήμος Κέρκυρας |
+| [Ταχυδρομικοί κώδικες](data/boundaries/postal_codes.geojson) | [Shapefile](packages/reference/boundaries/postal_codes.zip) | Δήμος Κέρκυρας |
 
 </details>
 
 <details>
-<summary><b>closures</b> · Road closures (2)</summary>
+<summary><b>buildings</b> · Κτίρια (11)</summary>
 
-| Dataset | Τίτλος | Source |
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
 | :--- | :--- | :--- |
-| [Holy Week road closures 2024](data/closures/holy_week_2024.geojson) | Κλειστοί δρόμοι Μεγάλης Εβδομάδας 2024 | Own work |
-| [Palm Sunday road closures 2024](data/closures/palm_sunday_2024.geojson) | Κλειστοί δρόμοι Κυριακής των Βαΐων 2024 | Own work |
+| [Κτίρια αεροδρομίου](data/buildings/airport_buildings.geojson) | [Shapefile](packages/ready/buildings/airport_buildings.zip) · [KMZ](packages/ready/buildings/airport_buildings.kmz) | Δική μου δουλειά |
+| [Κτίρια Aqualand](data/buildings/aqualand_buildings.geojson) | [Shapefile](packages/ready/buildings/aqualand_buildings.zip) · [KMZ](packages/ready/buildings/aqualand_buildings.kmz) | Δική μου δουλειά |
+| [Κτίρια λιμανιού Κέρκυρας](data/buildings/corfu_port_buildings.geojson) | [Shapefile](packages/ready/buildings/corfu_port_buildings.zip) · [KMZ](packages/ready/buildings/corfu_port_buildings.kmz) | Δική μου δουλειά |
+| [Κτίρια πόλης Κέρκυρας](data/buildings/corfu_town_buildings.geojson) | [Shapefile](packages/ready/buildings/corfu_town_buildings.zip) · [KMZ](packages/ready/buildings/corfu_town_buildings.kmz) | Δική μου δουλειά |
+| [Κτίρια Γενικού Νοσοκομείου](data/buildings/hospital_buildings.geojson) | [Shapefile](packages/ready/buildings/hospital_buildings.zip) · [KMZ](packages/ready/buildings/hospital_buildings.kmz) | Δική μου δουλειά |
+| [Σημαντικά κτίρια πόλης Κέρκυρας](data/buildings/landmark_buildings.geojson) | [Shapefile](packages/ready/buildings/landmark_buildings.zip) · [KMZ](packages/ready/buildings/landmark_buildings.kmz) | Δική μου δουλειά |
+| [Κτίρια Μον Ρεπό](data/buildings/mon_repos_buildings.geojson) | [Shapefile](packages/ready/buildings/mon_repos_buildings.zip) · [KMZ](packages/ready/buildings/mon_repos_buildings.kmz) | Δική μου δουλειά |
+| [Κτίρια Εθνικού Σταδίου](data/buildings/national_stadium_buildings.geojson) | [Shapefile](packages/ready/buildings/national_stadium_buildings.zip) · [KMZ](packages/ready/buildings/national_stadium_buildings.kmz) | Δική μου δουλειά |
+| [Τείχη Παλαιάς Πόλης](data/buildings/old_city_walls.geojson) | [Shapefile](packages/ready/buildings/old_city_walls.zip) · [KMZ](packages/ready/buildings/old_city_walls.kmz) | Δική μου δουλειά |
+| [Κτίρια Παλαιού Φρουρίου](data/buildings/old_fortress_buildings.geojson) | [Shapefile](packages/ready/buildings/old_fortress_buildings.zip) · [KMZ](packages/ready/buildings/old_fortress_buildings.kmz) | Δική μου δουλειά |
+| [Κτίρια και μνημεία Σπιανάδας](data/buildings/spianada_buildings.geojson) | [Shapefile](packages/ready/buildings/spianada_buildings.zip) · [KMZ](packages/ready/buildings/spianada_buildings.kmz) | Δική μου δουλειά |
 
 </details>
 
 <details>
-<summary><b>parking</b> · Parking features (2)</summary>
+<summary><b>charging</b> · Δημόσιοι φορτιστές ηλεκτρικών οχημάτων (1)</summary>
 
-| Dataset | Τίτλος | Source |
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
 | :--- | :--- | :--- |
-| [General Hospital parking](data/parking/hospital_parking.geojson) | Στάθμευση Γενικού Νοσοκομείου | Own work |
-| [Parking areas](data/parking/parking_areas.geojson) | Χώροι στάθμευσης | Own work |
+| [Δημόσιοι φορτιστές](data/charging/public_chargers.geojson) | [Shapefile](packages/reference/charging/public_chargers.zip) | Υπουργείο Υποδομών και Μεταφορών |
 
 </details>
 
 <details>
-<summary><b>parks</b> · Parks and protected areas (11)</summary>
+<summary><b>closures</b> · Κλειστοί δρόμοι (2)</summary>
 
-| Dataset | Τίτλος | Source |
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
 | :--- | :--- | :--- |
-| [Beaches](data/parks/beaches.geojson) | Παραλίες | Own work |
-| [Cemeteries](data/parks/cemeteries.geojson) | Κοιμητήρια | Own work |
-| [Fortresses](data/parks/fortresses.geojson) | Φρούρια | Own work |
-| [Grass and woodland](data/parks/green_spaces.geojson) | Χώροι πρασίνου και δάση | Own work |
-| [Natura 2000 sites](data/parks/natura_2000_sites.geojson) | Περιοχές Natura 2000 | Municipality of Corfu |
-| [Erimitis and Lefkimmi salt pans](data/parks/nature_areas.geojson) | Ερημίτης και Αλυκές Λευκίμμης | Own work |
-| [Parks and gardens](data/parks/parks_and_gardens.geojson) | Πάρκα και κήποι | Own work |
-| [Playgrounds](data/parks/playgrounds.geojson) | Παιδικές χαρές | Own work |
-| [Sports pitches](data/parks/sports_pitches.geojson) | Γήπεδα | Own work |
-| [Town squares](data/parks/town_squares.geojson) | Πλατείες | Own work |
-| [Wildlife refuges](data/parks/wildlife_refuges.geojson) | Καταφύγια άγριας ζωής | Municipality of Corfu |
+| [Κλειστοί δρόμοι Μεγάλης Εβδομάδας 2024](data/closures/holy_week_2024.geojson) | [GeoJSON](packages/reference/closures/holy_week_2024.geojson) | Δική μου δουλειά |
+| [Κλειστοί δρόμοι Κυριακής των Βαΐων 2024](data/closures/palm_sunday_2024.geojson) | [GeoJSON](packages/reference/closures/palm_sunday_2024.geojson) | Δική μου δουλειά |
 
 </details>
 
 <details>
-<summary><b>poi</b> · Points of interest (8)</summary>
+<summary><b>parcels</b> · Γεωτεμάχια (1)</summary>
 
-| Dataset | Τίτλος | Source |
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
 | :--- | :--- | :--- |
-| [Bay and gulf names](data/poi/bay_names.geojson) | Ονόματα όρμων και κόλπων | Own work |
-| [Capes](data/poi/capes.geojson) | Ακρωτήρια | Own work |
-| [Churches](data/poi/churches.geojson) | Ναοί | Own work |
-| [Citizen service centres (KEP)](data/poi/citizen_service_centres.geojson) | ΚΕΠ | Municipality of Corfu |
-| [Elderly care centres](data/poi/elderly_care_centres.geojson) | Κέντρα φροντίδας ηλικιωμένων | Municipality of Corfu |
-| [Listed monuments](data/poi/listed_monuments.geojson) | Κηρυγμένα μνημεία | Municipality of Corfu |
-| [Schools](data/poi/schools.geojson) | Σχολεία | Municipality of Corfu |
-| [Town square names](data/poi/town_square_names.geojson) | Ονόματα πλατειών | Own work |
+| [Γεωτεμάχια Κτηματολογίου](data/parcels/land_parcels) | [Shapefile](packages/reference/parcels/land_parcels.zip) | Δήμος Κέρκυρας |
 
 </details>
 
 <details>
-<summary><b>roads</b> · Roads (13)</summary>
+<summary><b>parking</b> · Χώροι στάθμευσης (2)</summary>
 
-| Dataset | Τίτλος | Source |
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
 | :--- | :--- | :--- |
-| [Agios Prokopios roads](data/roads/agios_prokopios_roads.geojson) | Δρόμοι Αγίου Προκοπίου | Own work |
-| [Corfu port roads](data/roads/corfu_port_roads.geojson) | Δρόμοι λιμανιού Κέρκυρας | Own work |
-| [General Hospital roads](data/roads/hospital_roads.geojson) | Δρόμοι Γενικού Νοσοκομείου | Own work |
-| [Map corrections: central villages](data/roads/map_corrections_central_villages.geojson) | Διορθώσεις χάρτη: χωριά Μέσης | Own work |
-| [Map corrections: Corfu town](data/roads/map_corrections_corfu_town.geojson) | Διορθώσεις χάρτη: πόλη Κέρκυρας | Own work |
-| [Map corrections: hospital](data/roads/map_corrections_hospital.geojson) | Διορθώσεις χάρτη: νοσοκομείο | Own work |
-| [Map corrections: port](data/roads/map_corrections_port.geojson) | Διορθώσεις χάρτη: λιμάνι | Own work |
-| [Corfu Motocross Park roads](data/roads/motocross_park_roads.geojson) | Δρόμοι πάρκου Motocross | Own work |
-| [National roads EO24, EO25 and the road to Lefkimmi (EO23)](data/roads/national_roads.geojson) | Εθνικές οδοί ΕΟ24, ΕΟ25 και ο δρόμος Λευκίμμης (ΕΟ23) | Own work |
-| [National Stadium roads](data/roads/national_stadium_roads.geojson) | Δρόμοι Εθνικού Σταδίου | Own work |
-| [Provincial roads 2201-2232](data/roads/provincial_roads.geojson) | Επαρχιακές οδοί 2201-2232 | Own work |
-| [Solari roads (EO24)](data/roads/solari_roads.geojson) | Δρόμοι Σολάρι (ΕΟ24) | Own work |
-| [Traffic Training Park roads](data/roads/traffic_training_park_roads.geojson) | Δρόμοι Πάρκου Κυκλοφοριακής Αγωγής | Own work |
+| [Στάθμευση Γενικού Νοσοκομείου](data/parking/hospital_parking.geojson) | [Shapefile](packages/ready/parking/hospital_parking.zip) · [KMZ](packages/ready/parking/hospital_parking.kmz) | Δική μου δουλειά |
+| [Χώροι στάθμευσης](data/parking/parking_areas.geojson) | [Shapefile](packages/ready/parking/parking_areas.zip) · [KMZ](packages/ready/parking/parking_areas.kmz) | Δική μου δουλειά |
 
 </details>
 
 <details>
-<summary><b>trails</b> · Trails and pedestrian paths (7)</summary>
+<summary><b>parks</b> · Πάρκα και προστατευόμενες περιοχές (11)</summary>
 
-| Dataset | Τίτλος | Source |
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
 | :--- | :--- | :--- |
-| [Trails of central Corfu](data/trails/central_corfu_trails.geojson) | Μονοπάτια κεντρικής Κέρκυρας | Own work |
-| [Paths of Corfu town and Vido](data/trails/corfu_town_paths.geojson) | Διαδρομές πόλης Κέρκυρας και Βίδο | Own work |
-| [Walkways of Corfu town and villages (March 2023)](data/trails/corfu_town_walkways.geojson) | Πεζόδρομοι πόλης και χωριών (Μάρτιος 2023) | Own work |
-| [Paths of the fortresses](data/trails/fortress_paths.geojson) | Μονοπάτια φρουρίων | Own work |
-| [Trails of north Corfu](data/trails/north_corfu_trails.geojson) | Μονοπάτια βόρειας Κέρκυρας | Own work |
-| [Trails of south Corfu](data/trails/south_corfu_trails.geojson) | Μονοπάτια νότιας Κέρκυρας | Own work |
-| [Waymarked trails of central Corfu](data/trails/waymarked_trails_central_corfu.geojson) | Σηματοδοτημένα μονοπάτια Μέσης Κέρκυρας | Unknown |
+| [Παραλίες](data/parks/beaches.geojson) | [Shapefile](packages/ready/parks/beaches.zip) · [KMZ](packages/ready/parks/beaches.kmz) | Δική μου δουλειά |
+| [Κοιμητήρια](data/parks/cemeteries.geojson) | [Shapefile](packages/ready/parks/cemeteries.zip) · [KMZ](packages/ready/parks/cemeteries.kmz) | Δική μου δουλειά |
+| [Φρούρια](data/parks/fortresses.geojson) | [Shapefile](packages/ready/parks/fortresses.zip) · [KMZ](packages/ready/parks/fortresses.kmz) | Δική μου δουλειά |
+| [Χώροι πρασίνου και δάση](data/parks/green_spaces.geojson) | [Shapefile](packages/reference/parks/green_spaces.zip) | Δική μου δουλειά |
+| [Περιοχές Natura 2000](data/parks/natura_2000_sites.geojson) | [Shapefile](packages/ready/parks/natura_2000_sites.zip) · [KMZ](packages/ready/parks/natura_2000_sites.kmz) | Δήμος Κέρκυρας |
+| [Ερημίτης και Αλυκές Λευκίμμης](data/parks/nature_areas.geojson) | [Shapefile](packages/ready/parks/nature_areas.zip) · [KMZ](packages/ready/parks/nature_areas.kmz) | Δική μου δουλειά |
+| [Πάρκα και κήποι](data/parks/parks_and_gardens.geojson) | [Shapefile](packages/ready/parks/parks_and_gardens.zip) · [KMZ](packages/ready/parks/parks_and_gardens.kmz) | Δική μου δουλειά |
+| [Παιδικές χαρές](data/parks/playgrounds.geojson) | [Shapefile](packages/ready/parks/playgrounds.zip) · [KMZ](packages/ready/parks/playgrounds.kmz) | Δική μου δουλειά |
+| [Γήπεδα](data/parks/sports_pitches.geojson) | [Shapefile](packages/ready/parks/sports_pitches.zip) · [KMZ](packages/ready/parks/sports_pitches.kmz) | Δική μου δουλειά |
+| [Πλατείες](data/parks/town_squares.geojson) | [Shapefile](packages/ready/parks/town_squares.zip) · [KMZ](packages/ready/parks/town_squares.kmz) | Δική μου δουλειά |
+| [Καταφύγια άγριας ζωής](data/parks/wildlife_refuges.geojson) | [Shapefile](packages/ready/parks/wildlife_refuges.zip) · [KMZ](packages/ready/parks/wildlife_refuges.kmz) | Δήμος Κέρκυρας |
 
 </details>
 
 <details>
-<summary><b>transit</b> · Transit station footprints (5)</summary>
+<summary><b>poi</b> · Σημεία ενδιαφέροντος (9)</summary>
 
-| Dataset | Τίτλος | Source |
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
 | :--- | :--- | :--- |
-| [City bus stops](data/transit/city_bus_stops.csv) | Στάσεις Αστικού ΚΤΕΛ | Bus operator |
-| [Intercity bus lines](data/transit/intercity_bus_lines.json) | Γραμμές Υπεραστικού ΚΤΕΛ | Bus operator |
-| [Intercity bus station platforms](data/transit/intercity_bus_platforms.geojson) | Αποβάθρες Υπεραστικού ΚΤΕΛ | Own work |
-| [Intercity bus station](data/transit/intercity_bus_station.geojson) | Σταθμός Υπεραστικού ΚΤΕΛ | Own work |
-| [Intercity bus stops](data/transit/intercity_bus_stops.csv) | Στάσεις Υπεραστικού ΚΤΕΛ | Bus operator |
+| [Ονόματα όρμων και κόλπων](data/poi/bay_names.geojson) | [Shapefile](packages/ready/poi/bay_names.zip) · [KMZ](packages/ready/poi/bay_names.kmz) | Δική μου δουλειά |
+| [Ακρωτήρια](data/poi/capes.geojson) | [Shapefile](packages/ready/poi/capes.zip) · [KMZ](packages/ready/poi/capes.kmz) | Δική μου δουλειά |
+| [Ναοί](data/poi/churches.geojson) | [Shapefile](packages/ready/poi/churches.zip) · [KMZ](packages/ready/poi/churches.kmz) | Δική μου δουλειά |
+| [ΚΕΠ](data/poi/citizen_service_centres.geojson) | [Shapefile](packages/ready/poi/citizen_service_centres.zip) · [KMZ](packages/ready/poi/citizen_service_centres.kmz) | Δήμος Κέρκυρας |
+| [Κέντρα φροντίδας ηλικιωμένων](data/poi/elderly_care_centres.geojson) | [Shapefile](packages/ready/poi/elderly_care_centres.zip) · [KMZ](packages/ready/poi/elderly_care_centres.kmz) | Δήμος Κέρκυρας |
+| [Κηρυγμένα μνημεία](data/poi/listed_monuments.geojson) | [Shapefile](packages/reference/poi/listed_monuments.zip) | Δήμος Κέρκυρας |
+| [Βρεφονηπιακοί σταθμοί](data/poi/nurseries.geojson) | [Shapefile](packages/ready/poi/nurseries.zip) · [KMZ](packages/ready/poi/nurseries.kmz) | Δήμος Κέρκυρας |
+| [Σχολεία και γραφεία εκπαίδευσης](data/poi/schools.geojson) | [Shapefile](packages/ready/poi/schools.zip) · [KMZ](packages/ready/poi/schools.kmz) | Δήμος Κέρκυρας |
+| [Ονόματα πλατειών](data/poi/town_square_names.geojson) | [Shapefile](packages/ready/poi/town_square_names.zip) · [KMZ](packages/ready/poi/town_square_names.kmz) | Δική μου δουλειά |
 
 </details>
 
 <details>
-<summary><b>water</b> · Water bodies (6)</summary>
+<summary><b>roads</b> · Δρόμοι (13)</summary>
 
-| Dataset | Τίτλος | Source |
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
 | :--- | :--- | :--- |
-| [Aqualand pools and slides](data/water/aqualand_pools.geojson) | Πισίνες και τσουλήθρες Aqualand | Own work |
-| [Bays and straits](data/water/bays_and_straits.geojson) | Όρμοι και στενά | Own work |
-| [Lagoons](data/water/lagoons.geojson) | Λιμνοθάλασσες | Own work |
-| [Ponds and fountains](data/water/ponds_and_fountains.geojson) | Λίμνες και συντριβάνια | Own work |
-| [Ports and marinas](data/water/ports_and_marinas.geojson) | Λιμάνια και μαρίνες | Own work |
-| [Rivers and canals](data/water/rivers_and_canals.geojson) | Ποτάμια και κανάλια | Own work |
+| [Δρόμοι Αγίου Προκοπίου](data/roads/agios_prokopios_roads.geojson) | [Shapefile](packages/ready/roads/agios_prokopios_roads.zip) · [KMZ](packages/ready/roads/agios_prokopios_roads.kmz) | Δική μου δουλειά |
+| [Δρόμοι λιμανιού Κέρκυρας](data/roads/corfu_port_roads.geojson) | [Shapefile](packages/ready/roads/corfu_port_roads.zip) · [KMZ](packages/ready/roads/corfu_port_roads.kmz) | Δική μου δουλειά |
+| [Δρόμοι Γενικού Νοσοκομείου](data/roads/hospital_roads.geojson) | [Shapefile](packages/ready/roads/hospital_roads.zip) · [KMZ](packages/ready/roads/hospital_roads.kmz) | Δική μου δουλειά |
+| [Διορθώσεις χάρτη: χωριά Μέσης](data/roads/map_corrections_central_villages.geojson) | [Shapefile](packages/ready/roads/map_corrections_central_villages.zip) · [KMZ](packages/ready/roads/map_corrections_central_villages.kmz) | Δική μου δουλειά |
+| [Διορθώσεις χάρτη: πόλη Κέρκυρας](data/roads/map_corrections_corfu_town.geojson) | [Shapefile](packages/ready/roads/map_corrections_corfu_town.zip) · [KMZ](packages/ready/roads/map_corrections_corfu_town.kmz) | Δική μου δουλειά |
+| [Διορθώσεις χάρτη: νοσοκομείο](data/roads/map_corrections_hospital.geojson) | [Shapefile](packages/ready/roads/map_corrections_hospital.zip) · [KMZ](packages/ready/roads/map_corrections_hospital.kmz) | Δική μου δουλειά |
+| [Διορθώσεις χάρτη: λιμάνι](data/roads/map_corrections_port.geojson) | [Shapefile](packages/ready/roads/map_corrections_port.zip) · [KMZ](packages/ready/roads/map_corrections_port.kmz) | Δική μου δουλειά |
+| [Δρόμοι πάρκου Motocross](data/roads/motocross_park_roads.geojson) | [Shapefile](packages/ready/roads/motocross_park_roads.zip) · [KMZ](packages/ready/roads/motocross_park_roads.kmz) | Δική μου δουλειά |
+| [Εθνικές οδοί ΕΟ24, ΕΟ25 και ο δρόμος Λευκίμμης (ΕΟ23)](data/roads/national_roads.geojson) | [Shapefile](packages/ready/roads/national_roads.zip) · [KMZ](packages/ready/roads/national_roads.kmz) | Δική μου δουλειά |
+| [Δρόμοι Εθνικού Σταδίου](data/roads/national_stadium_roads.geojson) | [Shapefile](packages/ready/roads/national_stadium_roads.zip) · [KMZ](packages/ready/roads/national_stadium_roads.kmz) | Δική μου δουλειά |
+| [Επαρχιακές οδοί 2201-2232](data/roads/provincial_roads.geojson) | [Shapefile](packages/ready/roads/provincial_roads.zip) · [KMZ](packages/ready/roads/provincial_roads.kmz) | Δική μου δουλειά |
+| [Δρόμοι Σολάρι (ΕΟ24)](data/roads/solari_roads.geojson) | [Shapefile](packages/ready/roads/solari_roads.zip) · [KMZ](packages/ready/roads/solari_roads.kmz) | Δική μου δουλειά |
+| [Δρόμοι Πάρκου Κυκλοφοριακής Αγωγής](data/roads/traffic_training_park_roads.geojson) | [Shapefile](packages/ready/roads/traffic_training_park_roads.zip) · [KMZ](packages/ready/roads/traffic_training_park_roads.kmz) | Δική μου δουλειά |
 
 </details>
 
 <details>
-<summary><b>other</b> · Other layers (18)</summary>
+<summary><b>trails</b> · Μονοπάτια και πεζόδρομοι (7)</summary>
 
-| Dataset | Τίτλος | Source |
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
 | :--- | :--- | :--- |
-| [Antennas](data/other/antennas.geojson) | Κεραίες | Municipality of Corfu |
-| [Archaeological sites](data/other/archaeological_sites.geojson) | Αρχαιολογικοί χώροι | Municipality of Corfu |
-| [City wall lines](data/other/city_wall_lines.geojson) | Γραμμές τειχών | Own work |
-| [Contour lines 25 m](data/other/contours_25m.kmz) | Ισοϋψείς 25 μ. | Municipality of Corfu |
-| [Contour lines 5 m](data/other/contours_5m.kmz) | Ισοϋψείς 5 μ. | Municipality of Corfu |
-| [Forest map 2021 (draft)](data/other/forest_map_2021.kmz) | Δασικός χάρτης 2021 (προσχέδιο) | Municipality of Corfu |
-| [Hillshade (link to the municipal map server)](data/other/hillshade_link.kml) | Σκίαση αναγλύφου (σύνδεσμος) | Municipality of Corfu |
-| [General Hospital indoor rooms](data/other/hospital_indoor_rooms.geojson) | Εσωτερικοί χώροι Γενικού Νοσοκομείου | Own work |
-| [Orthophoto tile index 1:5000](data/other/orthophoto_tile_index.geojson) | Ευρετήριο ορθοφωτοχαρτών 1:5000 | Municipality of Corfu |
-| [Outdoor advertising spots](data/other/outdoor_advertising.geojson) | Υπαίθριες διαφημίσεις | Municipality of Corfu |
-| [Place names (ELSTAT)](data/other/place_names_elstat.geojson) | Τοπωνύμια ΕΛΣΤΑΤ | Municipality of Corfu |
-| [Junctions of the national roads](data/other/road_junctions.geojson) | Κόμβοι εθνικών οδών | Own work |
-| [Roof parts and columns of landmarks](data/other/roof_and_column_details.geojson) | Στέγες και κίονες μνημείων | Own work |
-| [Entrances of fortresses and Achilleion](data/other/site_entrances.geojson) | Είσοδοι φρουρίων και Αχιλλείου | Own work |
-| [Street lights](data/other/street_lights.geojson) | Φωτιστικά δρόμων | Municipality of Corfu |
-| [Underground bins](data/other/underground_bins.geojson) | Υπόγειοι κάδοι | Municipality of Corfu |
-| [Water abstraction points](data/other/water_abstraction_points.geojson) | Σημεία υδροληψίας | Municipality of Corfu |
-| [Start and end points of the waymarked trails](data/other/waymarked_trail_points.geojson) | Σημεία αρχής και τέλους σηματοδοτημένων μονοπατιών | Unknown |
+| [Μονοπάτια κεντρικής Κέρκυρας](data/trails/central_corfu_trails.geojson) | [Shapefile](packages/ready/trails/central_corfu_trails.zip) · [KMZ](packages/ready/trails/central_corfu_trails.kmz) | Δική μου δουλειά |
+| [Διαδρομές πόλης Κέρκυρας και Βίδο](data/trails/corfu_town_paths.geojson) | [Shapefile](packages/ready/trails/corfu_town_paths.zip) · [KMZ](packages/ready/trails/corfu_town_paths.kmz) | Δική μου δουλειά |
+| [Πεζόδρομοι πόλης και χωριών (Μάρτιος 2023)](data/trails/corfu_town_walkways.geojson) | [Shapefile](packages/ready/trails/corfu_town_walkways.zip) · [KMZ](packages/ready/trails/corfu_town_walkways.kmz) | Δική μου δουλειά |
+| [Μονοπάτια φρουρίων](data/trails/fortress_paths.geojson) | [Shapefile](packages/ready/trails/fortress_paths.zip) · [KMZ](packages/ready/trails/fortress_paths.kmz) | Δική μου δουλειά |
+| [Μονοπάτια βόρειας Κέρκυρας](data/trails/north_corfu_trails.geojson) | [Shapefile](packages/ready/trails/north_corfu_trails.zip) · [KMZ](packages/ready/trails/north_corfu_trails.kmz) | Δική μου δουλειά |
+| [Μονοπάτια νότιας Κέρκυρας](data/trails/south_corfu_trails.geojson) | [Shapefile](packages/ready/trails/south_corfu_trails.zip) · [KMZ](packages/ready/trails/south_corfu_trails.kmz) | Δική μου δουλειά |
+| [Σηματοδοτημένα μονοπάτια Μέσης Κέρκυρας](data/trails/waymarked_trails_central_corfu.geojson) | [Shapefile](packages/reference/trails/waymarked_trails_central_corfu.zip) | Άγνωστη |
 
 </details>
 
 <details>
-<summary><b>other_places</b> · Outside Corfu (4)</summary>
+<summary><b>transit</b> · Στάσεις, γραμμές και σταθμοί λεωφορείων (8)</summary>
 
-| Dataset | Τίτλος | Source |
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
 | :--- | :--- | :--- |
-| [Lycabettus funicular line, Athens](other_places/athens/other/lycabettus_funicular_line.geojson) | Γραμμή τελεφερίκ Λυκαβηττού, Αθήνα | Own work |
-| [Lycabettus funicular stations, Athens](other_places/athens/transit/lycabettus_funicular_stations.geojson) | Σταθμοί τελεφερίκ Λυκαβηττού, Αθήνα | Own work |
-| [Municipal district borders 2009, Greece](other_places/greece/boundaries/municipal_district_borders_2009.shp) | Όρια δημοτικών διαμερισμάτων 2009, Ελλάδα | Unknown |
-| [Public Wi-Fi spots, Greece](other_places/greece/other/public_wifi.geojson) | Δημόσια Wi-Fi, Ελλάδα | Unknown |
+| [Στάσεις Αστικού ΚΤΕΛ (πίνακας)](data/transit/city_bus_stops.csv) |  | Δική μου δουλειά |
+| [Στάσεις Αστικού ΚΤΕΛ](data/transit/city_bus_stops.geojson) | [Shapefile](packages/reference/transit/city_bus_stops.zip) | Δική μου δουλειά |
+| [Γραμμές Υπεραστικού ΚΤΕΛ](data/transit/intercity_bus_lines.geojson) | [Shapefile](packages/reference/transit/intercity_bus_lines.zip) | Δική μου δουλειά |
+| [Γραμμές Υπεραστικού ΚΤΕΛ (JSON)](data/transit/intercity_bus_lines.json) |  | Δική μου δουλειά |
+| [Αποβάθρες Υπεραστικού ΚΤΕΛ](data/transit/intercity_bus_platforms.geojson) | [Shapefile](packages/reference/transit/intercity_bus_platforms.zip) | Δική μου δουλειά |
+| [Σταθμός Υπεραστικού ΚΤΕΛ](data/transit/intercity_bus_station.geojson) | [Shapefile](packages/ready/transit/intercity_bus_station.zip) · [KMZ](packages/ready/transit/intercity_bus_station.kmz) | Δική μου δουλειά |
+| [Στάσεις Υπεραστικού ΚΤΕΛ (πίνακας)](data/transit/intercity_bus_stops.csv) |  | Δική μου δουλειά |
+| [Στάσεις Υπεραστικού ΚΤΕΛ](data/transit/intercity_bus_stops.geojson) | [Shapefile](packages/reference/transit/intercity_bus_stops.zip) | Δική μου δουλειά |
+
+</details>
+
+<details>
+<summary><b>water</b> · Νερά (6)</summary>
+
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
+| :--- | :--- | :--- |
+| [Πισίνες και τσουλήθρες Aqualand](data/water/aqualand_pools.geojson) | [Shapefile](packages/ready/water/aqualand_pools.zip) · [KMZ](packages/ready/water/aqualand_pools.kmz) | Δική μου δουλειά |
+| [Όρμοι και στενά](data/water/bays_and_straits.geojson) | [Shapefile](packages/ready/water/bays_and_straits.zip) · [KMZ](packages/ready/water/bays_and_straits.kmz) | Δική μου δουλειά |
+| [Λιμνοθάλασσες](data/water/lagoons.geojson) | [Shapefile](packages/ready/water/lagoons.zip) · [KMZ](packages/ready/water/lagoons.kmz) | Δική μου δουλειά |
+| [Λίμνες και συντριβάνια](data/water/ponds_and_fountains.geojson) | [Shapefile](packages/ready/water/ponds_and_fountains.zip) · [KMZ](packages/ready/water/ponds_and_fountains.kmz) | Δική μου δουλειά |
+| [Λιμάνια και μαρίνες](data/water/ports_and_marinas.geojson) | [Shapefile](packages/ready/water/ports_and_marinas.zip) · [KMZ](packages/ready/water/ports_and_marinas.kmz) | Δική μου δουλειά |
+| [Ποτάμια και κανάλια](data/water/rivers_and_canals.geojson) | [Shapefile](packages/ready/water/rivers_and_canals.zip) · [KMZ](packages/ready/water/rivers_and_canals.kmz) | Δική μου δουλειά |
+
+</details>
+
+<details>
+<summary><b>municipal</b> · Ανοικτά δεδομένα του δήμου (12)</summary>
+
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
+| :--- | :--- | :--- |
+| [Ατμοσφαιρικές εκπομπές](data/municipal/air_emissions.geojson) | [Shapefile](packages/reference/municipal/air_emissions.zip) | Δήμος Κέρκυρας |
+| [Οικοδομικά τετράγωνα 2021](data/municipal/city_blocks_2021.geojson) | [Shapefile](packages/reference/municipal/city_blocks_2021.zip) | Δήμος Κέρκυρας |
+| [Πυροσβεστικοί κρουνοί](data/municipal/fire_hydrants.geojson) | [Shapefile](packages/reference/municipal/fire_hydrants.zip) | Δήμος Κέρκυρας |
+| [Τροποποίηση δασικού χάρτη 2022](data/municipal/forest_map_amendment_2022) | [Shapefile](packages/reference/municipal/forest_map_amendment_2022.zip) | Δήμος Κέρκυρας |
+| [Κυρωμένος δασικός χάρτης](data/municipal/forest_map_ratified) | [Shapefile](packages/reference/municipal/forest_map_ratified.zip) | Δήμος Κέρκυρας |
+| [Γεωλογικά ρήγματα](data/municipal/geological_faults.geojson) | [Shapefile](packages/reference/municipal/geological_faults.zip) | Δήμος Κέρκυρας |
+| [Γεωλογικός χάρτης](data/municipal/geological_map.geojson) | [Shapefile](packages/reference/municipal/geological_map.zip) | Δήμος Κέρκυρας |
+| [Μνημεία (πολύγωνα)](data/municipal/monument_areas.geojson) | [Shapefile](packages/reference/municipal/monument_areas.zip) | Δήμος Κέρκυρας |
+| [Όδευση οπτικών ινών](data/municipal/optical_fibre_routes.geojson) | [Shapefile](packages/reference/municipal/optical_fibre_routes.zip) | Δήμος Κέρκυρας |
+| [Πληθυσμός ανά κοινότητα 2011](data/municipal/population_2011.geojson) | [Shapefile](packages/reference/municipal/population_2011.zip) | Δήμος Κέρκυρας |
+| [Προστατευόμενοι τόποι](data/municipal/protected_places.geojson) | [Shapefile](packages/reference/municipal/protected_places.zip) | Δήμος Κέρκυρας |
+| [Λατομεία σχιστολιθικών](data/municipal/slate_quarries.geojson) | [Shapefile](packages/reference/municipal/slate_quarries.zip) | Δήμος Κέρκυρας |
+
+</details>
+
+<details>
+<summary><b>other</b> · Άλλα επίπεδα (17)</summary>
+
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
+| :--- | :--- | :--- |
+| [Κεραίες](data/other/antennas.geojson) | [Shapefile](packages/reference/other/antennas.zip) | Δήμος Κέρκυρας |
+| [Αρχαιολογικοί χώροι](data/other/archaeological_sites.geojson) | [Shapefile](packages/reference/other/archaeological_sites.zip) | Δήμος Κέρκυρας |
+| [Γραμμές τειχών](data/other/city_wall_lines.geojson) | [Shapefile](packages/reference/other/city_wall_lines.zip) | Δική μου δουλειά |
+| [Ισοϋψείς 25 μ.](data/other/contours_25m.geojson) | [Shapefile](packages/reference/other/contours_25m.zip) | Δήμος Κέρκυρας |
+| [Ισοϋψείς 5 μ.](data/other/contours_5m) | [Shapefile](packages/reference/other/contours_5m.zip) | Δήμος Κέρκυρας |
+| [Σκίαση αναγλύφου (σύνδεσμος)](data/other/hillshade_link.kml) |  | Δήμος Κέρκυρας |
+| [Εσωτερικοί χώροι Γενικού Νοσοκομείου](data/other/hospital_indoor_rooms.geojson) | [Shapefile](packages/reference/other/hospital_indoor_rooms.zip) | Δική μου δουλειά |
+| [Ευρετήριο ορθοφωτοχαρτών 1:5000](data/other/orthophoto_tile_index.geojson) | [Shapefile](packages/reference/other/orthophoto_tile_index.zip) | Δήμος Κέρκυρας |
+| [Υπαίθριες διαφημίσεις](data/other/outdoor_advertising.geojson) | [Shapefile](packages/reference/other/outdoor_advertising.zip) | Δήμος Κέρκυρας |
+| [Τοπωνύμια ΕΛΣΤΑΤ](data/other/place_names_elstat.geojson) | [Shapefile](packages/reference/other/place_names_elstat.zip) | Δήμος Κέρκυρας |
+| [Κόμβοι εθνικών οδών](data/other/road_junctions.geojson) | [Shapefile](packages/reference/other/road_junctions.zip) | Δική μου δουλειά |
+| [Στέγες και κίονες μνημείων](data/other/roof_and_column_details.geojson) | [Shapefile](packages/reference/other/roof_and_column_details.zip) | Δική μου δουλειά |
+| [Είσοδοι φρουρίων και Αχιλλείου](data/other/site_entrances.geojson) | [Shapefile](packages/reference/other/site_entrances.zip) | Δική μου δουλειά |
+| [Φωτιστικά δρόμων](data/other/street_lights.geojson) | [Shapefile](packages/reference/other/street_lights.zip) | Δήμος Κέρκυρας |
+| [Υπόγειοι κάδοι](data/other/underground_bins.geojson) | [Shapefile](packages/reference/other/underground_bins.zip) | Δήμος Κέρκυρας |
+| [Σημεία υδροληψίας](data/other/water_abstraction_points.geojson) | [Shapefile](packages/reference/other/water_abstraction_points.zip) | Δήμος Κέρκυρας |
+| [Σημεία αρχής και τέλους σηματοδοτημένων μονοπατιών](data/other/waymarked_trail_points.geojson) | [Shapefile](packages/reference/other/waymarked_trail_points.zip) | Άγνωστη |
+
+</details>
+
+<details>
+<summary><b>other_places</b> · Εκτός Κέρκυρας (4)</summary>
+
+| Χάρτης | Για άλλα προγράμματα | Πηγή |
+| :--- | :--- | :--- |
+| [Γραμμή τελεφερίκ Λυκαβηττού, Αθήνα](other_places/athens/other/lycabettus_funicular_line.geojson) | [Shapefile](packages/reference/other_places/athens/other/lycabettus_funicular_line.zip) | Δική μου δουλειά |
+| [Σταθμοί τελεφερίκ Λυκαβηττού, Αθήνα](other_places/athens/transit/lycabettus_funicular_stations.geojson) | [Shapefile](packages/ready/other_places/athens/transit/lycabettus_funicular_stations.zip) · [KMZ](packages/ready/other_places/athens/transit/lycabettus_funicular_stations.kmz) | Δική μου δουλειά |
+| [Όρια δημοτικών διαμερισμάτων 2009, Ελλάδα](other_places/greece/other/municipal_district_borders_2009) | [Shapefile](packages/reference/other_places/greece/other/municipal_district_borders_2009.zip) | Δήμος Κέρκυρας |
+| [Δημόσια Wi-Fi, Ελλάδα](other_places/greece/other/public_wifi.geojson) | [Shapefile](packages/reference/other_places/greece/other/public_wifi.zip) | Δήμος Κέρκυρας |
 
 </details>
 
@@ -277,76 +316,89 @@ Each folder inside `data/` holds one type of layer. The folder decides the field
 
 ---
 
-## 🔧 Tools
+## 🔧 Τι κάνουν τα scripts
 
-Check the layers and build a Shapefile ZIP and a KML file for each one, with Docker:
+Δεν τα χρειάζεσαι για να δεις ή να κατεβάσεις τα δεδομένα. Χρησιμεύουν μόνο όταν αλλάζει κάτι.
+
+| Script | Τι κάνει | Πότε το τρέχεις |
+| :--- | :--- | :--- |
+| [fetch.py](scripts/fetch.py) | Κατεβάζει ξανά [μέρος των δεδομένων του δήμου](docs/data_sources.md#municipality-of-corfu) και το μητρώο φορτιστών | Όταν θέλεις νεότερα δεδομένα. Κρατάει περίπου 10 λεπτά. |
+| [convert.py](scripts/convert.py) | Μετατρέπει ένα δικό σου αρχείο CSV, KML ή GeoJSON στα πεδία του φακέλου του | Όταν προσθέτεις επίπεδο |
+| [buses.py](scripts/buses.py) | Σχεδιάζει τους χάρτες των λεωφορείων από τα αρχεία CSV και JSON | Όταν αλλάζεις στάση ή γραμμή |
+| [catalog.py](scripts/catalog.py) | Γράφει τους πίνακες των δύο README από το `catalog.csv` | Όταν αλλάζεις τον κατάλογο |
+| [check.py](scripts/check.py) | Ελέγχει ότι όλα τα αρχεία ανοίγουν και έχουν σωστά πεδία | Πριν από κάθε commit |
+| [export.py](scripts/export.py) | Φτιάχνει ξανά τον φάκελο `packages/` | Όταν αλλάζει κάτι στο `data/` |
+
+Τα [geo.py](scripts/geo.py) και [schema.py](scripts/schema.py) δεν τρέχουν μόνα τους. Το πρώτο διαβάζει και γράφει γεωμετρίες, το δεύτερο έχει τα πεδία κάθε είδους.
+
+Με Docker δεν χρειάζεται να εγκαταστήσεις Python. Αυτή η εντολή τρέχει τον έλεγχο και μετά το `export.py`:
 
 ```shell
 docker compose run --rm gis
 ```
 
-Or with Python 3.12:
+Για ένα συγκεκριμένο script:
+
+```shell
+docker compose run --rm gis python scripts/fetch.py
+```
+
+Χωρίς Docker, με Python 3.12:
 
 ```shell
 pip install -r requirements.txt
 python scripts/check.py
-python scripts/export.py
 ```
 
-The files go to the `packages/` folder.
+---
+
+## ✅ Αυτόματος έλεγχος
+
+Το GitHub τρέχει το [check.yml](.github/workflows/check.yml) σε κάθε push στο `main` και σε κάθε pull request. Σταματάει όταν βρει:
+
+- όνομα αρχείου με κενά, κεφαλαία ή ελληνικά
+- αρχείο που δεν ανοίγει, ή χάρτη πάνω από 10 MB
+- χαλασμένο σχήμα, διπλό `ID` ή σημείο εκτός Κέρκυρας
+- επίπεδο χωρίς γραμμή στον κατάλογο, ή επίπεδο του `packages/ready/` χωρίς υποχρεωτικό πεδίο
+- πεδίο με προσωπικά δεδομένα
+- `packages/`, χάρτες λεωφορείων ή README που δεν συμφωνούν με το `data/`
+- λάθος στα ίδια τα scripts
 
 ---
 
-## ✅ Automatic checks
+## 🤝 Συνεισφορά
 
-GitHub runs [check.yml](.github/workflows/check.yml) on every push and pull request. It stops when it finds one of these problems:
+Για λάθος, άνοιξε ένα [issue](../../issues).
 
-- a file name with spaces, capital letters, or Greek letters
-- a file that does not open, or a Shapefile with a missing part
-- a layer with a broken shape, a repeated ID, or a point outside Corfu
-- a layer without a required field, or with a value that its type does not allow
-- a layer that is missing from the catalog
-- a file larger than 100 MB, which GitHub refuses
+Για να διορθώσεις ένα επίπεδο που υπάρχει, άλλαξε το αρχείο του στο `data/`, για παράδειγμα με το QGIS. Κράτησε το `ID` κάθε στοιχείου και συνέχισε από το βήμα 4. Μην τρέξεις το `convert.py`, γιατί ξαναγράφει τα πεδία.
 
-The run also keeps the Shapefile and KML files for 30 days. Open the run on the **Actions** tab to download them.
+Για στάσεις και γραμμές λεωφορείων, άλλαξε το αρχείο CSV ή JSON στο [data/transit/](data/transit/), τρέξε `python scripts/buses.py` και συνέχισε από το βήμα 4.
 
----
+Για νέο επίπεδο:
 
-## 🗺️ Formats and coordinates
-
-- **GeoJSON** for the layers, because GitHub draws it and QGIS reads it.
-- **KMZ** for the three layers that are too large for GeoJSON: the contour lines and the forest map.
-- **CSV and JSON** for the bus stops and bus lines.
-
-All of `data/` uses **WGS 84** (`EPSG:4326`). The district borders in `other_places/greece/` use the **Greek Grid** (`EPSG:2100`), and so do a few coordinate columns of the municipal layers.
-
----
-
-## 🤝 Contributing
-
-To report a mistake, open an [issue](../../issues). To add or correct a layer:
-
-1. Export the layer as CSV, KML, or GeoJSON. Do not use Excel. It cuts long shapes at 32,767 characters.
-2. Convert it. The folder name sets the data type:
+1. Κάνε εξαγωγή του επιπέδου σε CSV, KML ή GeoJSON. Μην το περάσεις από Excel, γιατί κόβει τα μεγάλα σχήματα.
+2. Μετάτρεψέ το. Ο φάκελος ορίζει το είδος:
    ```shell
    python scripts/convert.py export.kml data/trails/my_new_paths.geojson
    ```
-3. Add a row for the layer to [data/catalog.csv](data/catalog.csv) with its source and licence.
-4. Refresh the tables and check the result:
+3. Πρόσθεσε μία γραμμή στο [data/catalog.csv](data/catalog.csv). Η στήλη `package` δέχεται `ready`, `reference` ή `none`. Η στήλη `source` δέχεται μόνο τις πηγές της λίστας `SOURCES` στο [catalog.py](scripts/catalog.py), οπότε μια νέα πηγή μπαίνει πρώτα εκεί.
+4. Ενημέρωσε και έλεγξε:
    ```shell
    python scripts/catalog.py
+   python scripts/export.py
    python scripts/check.py
    ```
-5. Open a pull request.
+5. Άνοιξε ένα pull request.
 
-With Docker, put `docker compose run --rm gis` in front of each `python` command.
+Όλα τα επίπεδα είναι σε **WGS 84** (`EPSG:4326`). Λίγες στήλες των δεδομένων του δήμου έχουν συντεταγμένες στο **ΕΓΣΑ87** (`EPSG:2100`).
 
 ---
 
-## 📄 Licence
+## 📄 Άδεια
 
-The licence depends on where a layer comes from. The `licence` column of [catalog.csv](data/catalog.csv) gives it for each layer, and [docs/data_sources.md](docs/data_sources.md) lists the credits.
+Κάθε επίπεδο έχει τη δική του άδεια, στη στήλη `licence` του [catalog.csv](data/catalog.csv). Οι αναφορές στις πηγές είναι στο [docs/data_sources.md](docs/data_sources.md).
 
-- **Municipal layers.** Published by the Municipality of Corfu on [OpenDataCorfu.gr](https://opendatacorfu.gr), most of them under CC BY.
-- **Own work.** [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) or [CC0 1.0](LICENSE), as the catalog says.
-- **Scripts.** [CC0 1.0](LICENSE).
+- **Δική μου δουλειά:** [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) ή [CC0 1.0](LICENSE), όπως γράφει ο κατάλογος. Αν δημοσιεύσεις βάση δεδομένων που βγήκε από επίπεδο ODbL, πρέπει να μείνει ODbL. Εξαίρεση είναι τα δεδομένα των λεωφορείων, που προέρχονται από τις ιστοσελίδες των ΚΤΕΛ.
+- **Δεδομένα του δήμου:** πολλά είναι CC BY 4.0. Όσα προέρχονται από την ΕΛΣΤΑΤ, όπως οι αριθμοί οδών και οι ταχυδρομικοί κώδικες, δεν έχουν σαφή άδεια. Ο κυρωμένος δασικός χάρτης, τα γεωτεμάχια και τα μνημεία είναι μόνο για μη εμπορική χρήση.
+- **Δημόσιοι φορτιστές:** Υπουργείο Υποδομών και Μεταφορών, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.el).
+- **Scripts:** [CC0 1.0](LICENSE).

@@ -1,7 +1,4 @@
-# 1. ΠΑΚΕΤΑ
-packages/
-
-# 2. PYTHON
+# 1. PYTHON
 __pycache__/
 .ruff_cache/
 .venv/

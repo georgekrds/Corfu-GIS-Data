@@ -12,12 +12,20 @@ from pathlib import Path
 from xml.etree import ElementTree
 
 import geo
-from catalog import EXPORT, README, ROOT, SOURCES, Entry, load, render
-from schema import CORFU_BOX, KINDS, MAX_FILE_MB, PRIVATE_FIELDS, WARN_FILE_MB
+from buses import outdated
+from catalog import PACKAGES, READMES, ROOT, SOURCES, Entry, load, render
+from schema import (
+    CORFU_BOX,
+    KINDS,
+    MAX_FILE_MB,
+    OWNER,
+    PRIVATE_FIELDS,
+    WARN_FILE_MB,
+)
 from shapely import get_coordinates
 
 # 1. ΡΥΘΜΙΣΕΙΣ
-FOLDERS = ("data", "docs", "models", "other_places", "scripts")
+FOLDERS = ("data", "docs", "models", "other_places", "packages", "scripts")
 SNAKE = re.compile(r"[a-z0-9]+(?:[_.-][a-z0-9]+)*")
 FREE_NAMES = {"README.md"}
 SHAPEFILE = (".shp", ".shx", ".dbf", ".prj")
@@ -42,6 +50,8 @@ def check_name(path: Path) -> Iterator[str]:
 # 2.3 ΜΕΓΕΘΟΣ
 def check_size(path: Path) -> Iterator[str]:
     size = path.stat().st_size / MB
+    if path.suffix == ".geojson" and path.stat().st_size > geo.MAP_BYTES:
+        yield "over 10 MB, GitHub does not draw it; save it with convert.py"
     if size > MAX_FILE_MB:
         yield f"{size:.0f} MB, GitHub refuses files over {MAX_FILE_MB} MB"
     elif size > WARN_FILE_MB:
@@ -75,8 +85,13 @@ def check_opens(path: Path) -> Iterator[str]:
 def check_feature(entry: Entry, geom: geo.BaseGeometry, props: dict) -> Iterator[str]:
     kind = KINDS[entry.kind]
     name = props.get("ID", "feature without ID")
+    if not props.get("ID"):
+        yield "feature without ID"
     if private := set(PRIVATE_FIELDS) & set(props):
         yield f"{name}: personal data {sorted(private)}"
+    texts = {key: value for key, value in props.items() if isinstance(value, str)}
+    if owners := [key for key, value in texts.items() if OWNER.search(value)]:
+        yield f"{name}: owner of a building in {owners}"
     if geom.is_empty or not geom.is_valid:
         yield f"{name}: broken geometry"
         return
@@ -89,7 +104,7 @@ def check_feature(entry: Entry, geom: geo.BaseGeometry, props: dict) -> Iterator
         points = get_coordinates(geom)
         if not all(west < x < east and south < y < north for x, y in points):
             yield f"{name}: outside Corfu"
-    if entry.export == "yes":
+    if entry.package == "ready":
         if missing := [key for key in kind.required if not props.get(key)]:
             yield f"{name}: fill in {missing}"
         for key, allowed in kind.allowed.items():
@@ -99,18 +114,21 @@ def check_feature(entry: Entry, geom: geo.BaseGeometry, props: dict) -> Iterator
 
 # 3.2 ΣΤΡΩΜΑ
 def check_dataset(entry: Entry) -> Iterator[str]:
-    seen: set[str] = set()
-    for geom, props in geo.read_geojson(entry.file):
+    seen: set[str | None] = set()
+    for geom, props in geo.read(entry.file):
         yield from check_feature(entry, geom, props)
-        if props.get("ID") in seen:
-            yield f"{props['ID']}: ID used twice"
-        seen.add(props.get("ID", ""))
+        code = props.get("ID")
+        if code and code in seen:
+            yield f"{code}: ID used twice"
+        seen.add(code)
 
 
 # 3.3 ΣΤΑΣΕΙΣ
 def check_stops(path: Path) -> Iterator[str]:
     west, south, east, north = CORFU_BOX
     for geom, row in geo.read_csv(path):
+        if not row.get("ID"):
+            yield f"stop at {geom.y}, {geom.x}: without ID"
         if not (west < geom.x < east and south < geom.y < north):
             yield f"stop {row.get('ID')}: outside Corfu"
 
@@ -122,7 +140,8 @@ def check_catalog(entries: list[Entry]) -> Iterator[str]:
     for folder in ("data", "other_places"):
         for path in (ROOT / folder).rglob("*"):
             name = path.relative_to(ROOT).as_posix()
-            known = name in listed or name == "data/catalog.csv"
+            parent = name.rpartition("/")[0]
+            known = {name, parent} & listed or name == "data/catalog.csv"
             if path.suffix in suffixes and not known:
                 yield f"{name}: add a row to data/catalog.csv"
     for entry in entries:
@@ -130,11 +149,16 @@ def check_catalog(entries: list[Entry]) -> Iterator[str]:
             yield f"{entry.path}: listed in data/catalog.csv but missing"
         if entry.kind not in KINDS:
             yield f"{entry.path}: unknown folder {entry.kind}"
-        if entry.source not in SOURCES or entry.export not in EXPORT:
-            yield f"{entry.path}: unknown source or export value"
-    text = README.read_text(encoding="utf-8")
-    if render(text) != text:
-        yield "README.md: run python scripts/catalog.py to refresh the tables"
+        if entry.source not in SOURCES or entry.package not in PACKAGES:
+            yield f"{entry.path}: unknown source or package value"
+    for readme in READMES:
+        if render(readme) != readme.read_text(encoding="utf-8"):
+            yield f"{readme.name}: run python scripts/catalog.py to refresh the tables"
+    try:
+        for name in outdated():
+            yield f"data/transit/{name}: run python scripts/buses.py"
+    except (KeyError, ValueError) as error:
+        yield f"data/transit: buses.py cannot read the tables, {error!r}"
 
 
 # 5. ΕΚΤΕΛΕΣΗ
@@ -147,7 +171,8 @@ def problems() -> Iterator[str]:
             found += [*check_size(path), *check_opens(path)]
         yield from (f"{path.relative_to(ROOT).as_posix()}: {item}" for item in found)
     for entry in entries:
-        if entry.file.suffix == ".geojson" and entry.file.exists():
+        is_map = entry.file.is_dir() or entry.file.suffix == ".geojson"
+        if is_map and entry.file.exists():
             yield from (f"{entry.path}: {item}" for item in check_dataset(entry))
         elif entry.path.endswith("_stops.csv"):
             yield from (f"{entry.path}: {item}" for item in check_stops(entry.file))

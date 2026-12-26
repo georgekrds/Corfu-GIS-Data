@@ -355,8 +355,8 @@ def main() -> None:
     if kind not in KINDS:
         sys.exit(f"The folder must be one of: {', '.join(KINDS)}")
     kept, skipped = convert(kind, target.stem, geo.read(source))
-    geo.write_geojson(target, kept)
-    print(f"{target}: {len(kept)} features, skipped {dict(skipped)}")
+    written = geo.write_layer(target.with_suffix(""), kept)
+    print(f"{written}: {len(kept)} features, skipped {dict(skipped)}")
     print("Now add a row for it in data/catalog.csv")
 
 

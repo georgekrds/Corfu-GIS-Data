@@ -1,92 +1,111 @@
-path,title_en,title_el,source,licence,export,notes
-data/bicycle/corfu_town_cycleways.geojson,Corfu town cycleways,Ποδηλατόδρομοι πόλης Κέρκυρας,Own work,ODbL 1.0,yes,
-data/bicycle/old_port_shared_paths.geojson,Old Port shared paths,Κοινόχρηστες διαδρομές Παλαιού Λιμανιού,Own work,ODbL 1.0,yes,
-data/boundaries/localities.geojson,Localities and suburbs,Συνοικίες και τοπωνύμια,Own work,ODbL 1.0,no,
-data/boundaries/municipal_communities.geojson,Municipal communities (Kallikratis),Κοινότητες (Καλλικράτης),Municipality of Corfu,Not clear (ELSTAT data),no,
-data/buildings/airport_buildings.geojson,Airport buildings,Κτίρια αεροδρομίου,Own work,ODbL 1.0,yes,
-data/buildings/aqualand_buildings.geojson,Aqualand buildings,Κτίρια Aqualand,Own work,ODbL 1.0,yes,
-data/buildings/corfu_port_buildings.geojson,Corfu port buildings,Κτίρια λιμανιού Κέρκυρας,Own work,ODbL 1.0,yes,
-data/buildings/corfu_town_buildings.geojson,Corfu town buildings,Κτίρια πόλης Κέρκυρας,Own work,ODbL 1.0,yes,
-data/buildings/hospital_buildings.geojson,General Hospital buildings,Κτίρια Γενικού Νοσοκομείου,Own work,ODbL 1.0,yes,
-data/buildings/landmark_buildings.geojson,Landmark buildings of Corfu town,Σημαντικά κτίρια πόλης Κέρκυρας,Own work,ODbL 1.0,yes,
-data/buildings/mon_repos_buildings.geojson,Mon Repos buildings,Κτίρια Μον Ρεπό,Own work,ODbL 1.0,yes,
-data/buildings/national_stadium_buildings.geojson,National Stadium buildings,Κτίρια Εθνικού Σταδίου,Own work,ODbL 1.0,yes,
-data/buildings/old_city_walls.geojson,Old city walls,Τείχη Παλαιάς Πόλης,Own work,ODbL 1.0,yes,
-data/buildings/old_fortress_buildings.geojson,Old Fortress buildings,Κτίρια Παλαιού Φρουρίου,Own work,ODbL 1.0,yes,
-data/buildings/spianada_buildings.geojson,Spianada buildings and monuments,Κτίρια και μνημεία Σπιανάδας,Own work,ODbL 1.0,yes,
-data/closures/holy_week_2024.geojson,Holy Week road closures 2024,Κλειστοί δρόμοι Μεγάλης Εβδομάδας 2024,Own work,ODbL 1.0,no,Past event; copy it and change the dates for the next one
-data/closures/palm_sunday_2024.geojson,Palm Sunday road closures 2024,Κλειστοί δρόμοι Κυριακής των Βαΐων 2024,Own work,ODbL 1.0,no,Past event; copy it and change the dates for the next one
-data/other/antennas.geojson,Antennas,Κεραίες,Municipality of Corfu,PDDL 1.0,no,
-data/other/archaeological_sites.geojson,Archaeological sites,Αρχαιολογικοί χώροι,Municipality of Corfu,Ministry of Culture terms (non-profit use only),no,Ministry of Culture data: non-profit use only
-data/other/city_wall_lines.geojson,City wall lines,Γραμμές τειχών,Own work,ODbL 1.0,no,
-data/other/contours_25m.kmz,Contour lines 25 m,Ισοϋψείς 25 μ.,Municipality of Corfu,CC BY 4.0,no,
-data/other/contours_5m.kmz,Contour lines 5 m,Ισοϋψείς 5 μ.,Municipality of Corfu,CC0 1.0,no,
-data/other/forest_map_2021.kmz,Forest map 2021 (draft),Δασικός χάρτης 2021 (προσχέδιο),Municipality of Corfu,CC BY 4.0,no,Not the final map; the Hellenic Cadastre publishes the ratified one
-data/other/hillshade_link.kml,Hillshade (link to the municipal map server),Σκίαση αναγλύφου (σύνδεσμος),Municipality of Corfu,CC BY 4.0,no,Needs internet: the picture comes from the server
-data/other/hospital_indoor_rooms.geojson,General Hospital indoor rooms,Εσωτερικοί χώροι Γενικού Νοσοκομείου,Own work,ODbL 1.0,no,
-data/other/orthophoto_tile_index.geojson,Orthophoto tile index 1:5000,Ευρετήριο ορθοφωτοχαρτών 1:5000,Municipality of Corfu,PDDL 1.0,no,
-data/other/outdoor_advertising.geojson,Outdoor advertising spots,Υπαίθριες διαφημίσεις,Municipality of Corfu,CC BY 4.0,no,
-data/other/place_names_elstat.geojson,Place names (ELSTAT),Τοπωνύμια ΕΛΣΤΑΤ,Municipality of Corfu,Not clear (ELSTAT data),no,
-data/other/road_junctions.geojson,Junctions of the national roads,Κόμβοι εθνικών οδών,Own work,ODbL 1.0,no,
-data/other/roof_and_column_details.geojson,Roof parts and columns of landmarks,Στέγες και κίονες μνημείων,Own work,ODbL 1.0,no,"3D details, not building footprints"
-data/other/site_entrances.geojson,Entrances of fortresses and Achilleion,Είσοδοι φρουρίων και Αχιλλείου,Own work,CC0 1.0,no,
-data/other/street_lights.geojson,Street lights,Φωτιστικά δρόμων,Municipality of Corfu,CC BY 4.0,no,
-data/other/underground_bins.geojson,Underground bins,Υπόγειοι κάδοι,Municipality of Corfu,CC BY 4.0,no,
-data/other/water_abstraction_points.geojson,Water abstraction points,Σημεία υδροληψίας,Municipality of Corfu,CC BY 4.0,no,
-data/other/waymarked_trail_points.geojson,Start and end points of the waymarked trails,Σημεία αρχής και τέλους σηματοδοτημένων μονοπατιών,Unknown,Unknown,no,
-data/parking/hospital_parking.geojson,General Hospital parking,Στάθμευση Γενικού Νοσοκομείου,Own work,ODbL 1.0,yes,
-data/parking/parking_areas.geojson,Parking areas,Χώροι στάθμευσης,Own work,ODbL 1.0,yes,
-data/parks/beaches.geojson,Beaches,Παραλίες,Own work,ODbL 1.0,yes,
-data/parks/cemeteries.geojson,Cemeteries,Κοιμητήρια,Own work,ODbL 1.0,yes,
-data/parks/fortresses.geojson,Fortresses,Φρούρια,Own work,ODbL 1.0,yes,
-data/parks/green_spaces.geojson,Grass and woodland,Χώροι πρασίνου και δάση,Own work,ODbL 1.0,no,
-data/parks/natura_2000_sites.geojson,Natura 2000 sites,Περιοχές Natura 2000,Municipality of Corfu,CC BY 4.0,yes,Release of 2012; the Hellenic Cadastre publishes a newer one
-data/parks/nature_areas.geojson,Erimitis and Lefkimmi salt pans,Ερημίτης και Αλυκές Λευκίμμης,Own work,ODbL 1.0,yes,
-data/parks/parks_and_gardens.geojson,Parks and gardens,Πάρκα και κήποι,Own work,ODbL 1.0,yes,
-data/parks/playgrounds.geojson,Playgrounds,Παιδικές χαρές,Own work,ODbL 1.0,yes,
-data/parks/sports_pitches.geojson,Sports pitches,Γήπεδα,Own work,ODbL 1.0,yes,
-data/parks/town_squares.geojson,Town squares,Πλατείες,Own work,ODbL 1.0,yes,
-data/parks/wildlife_refuges.geojson,Wildlife refuges,Καταφύγια άγριας ζωής,Municipality of Corfu,CC BY 4.0,yes,
-data/poi/bay_names.geojson,Bay and gulf names,Ονόματα όρμων και κόλπων,Own work,CC0 1.0,yes,
-data/poi/capes.geojson,Capes,Ακρωτήρια,Own work,ODbL 1.0,yes,
-data/poi/churches.geojson,Churches,Ναοί,Own work,ODbL 1.0,yes,
-data/poi/citizen_service_centres.geojson,Citizen service centres (KEP),ΚΕΠ,Municipality of Corfu,CC BY 4.0,yes,
-data/poi/elderly_care_centres.geojson,Elderly care centres,Κέντρα φροντίδας ηλικιωμένων,Municipality of Corfu,CC BY 4.0,yes,
-data/poi/listed_monuments.geojson,Listed monuments,Κηρυγμένα μνημεία,Municipality of Corfu,Ministry of Culture terms (non-profit use only),no,Ministry of Culture data: non-profit use only
-data/poi/schools.geojson,Schools,Σχολεία,Municipality of Corfu,CC BY 4.0,yes,
-data/poi/town_square_names.geojson,Town square names,Ονόματα πλατειών,Own work,CC0 1.0,yes,
-data/roads/agios_prokopios_roads.geojson,Agios Prokopios roads,Δρόμοι Αγίου Προκοπίου,Own work,ODbL 1.0,yes,
-data/roads/corfu_port_roads.geojson,Corfu port roads,Δρόμοι λιμανιού Κέρκυρας,Own work,ODbL 1.0,yes,
-data/roads/hospital_roads.geojson,General Hospital roads,Δρόμοι Γενικού Νοσοκομείου,Own work,ODbL 1.0,yes,
-data/roads/map_corrections_central_villages.geojson,Map corrections: central villages,Διορθώσεις χάρτη: χωριά Μέσης,Own work,CC0 1.0,yes,
-data/roads/map_corrections_corfu_town.geojson,Map corrections: Corfu town,Διορθώσεις χάρτη: πόλη Κέρκυρας,Own work,CC0 1.0,yes,
-data/roads/map_corrections_hospital.geojson,Map corrections: hospital,Διορθώσεις χάρτη: νοσοκομείο,Own work,CC0 1.0,yes,
-data/roads/map_corrections_port.geojson,Map corrections: port,Διορθώσεις χάρτη: λιμάνι,Own work,CC0 1.0,yes,
-data/roads/motocross_park_roads.geojson,Corfu Motocross Park roads,Δρόμοι πάρκου Motocross,Own work,ODbL 1.0,yes,
-data/roads/national_roads.geojson,"National roads EO24, EO25 and the road to Lefkimmi (EO23)","Εθνικές οδοί ΕΟ24, ΕΟ25 και ο δρόμος Λευκίμμης (ΕΟ23)",Own work,ODbL 1.0,yes,EO23 is a common but unofficial number; by law it is provincial road 4
-data/roads/national_stadium_roads.geojson,National Stadium roads,Δρόμοι Εθνικού Σταδίου,Own work,ODbL 1.0,yes,
-data/roads/provincial_roads.geojson,Provincial roads 2201-2232,Επαρχιακές οδοί 2201-2232,Own work,ODbL 1.0,yes,
-data/roads/solari_roads.geojson,Solari roads (EO24),Δρόμοι Σολάρι (ΕΟ24),Own work,ODbL 1.0,yes,
-data/roads/traffic_training_park_roads.geojson,Traffic Training Park roads,Δρόμοι Πάρκου Κυκλοφοριακής Αγωγής,Own work,ODbL 1.0,yes,
-data/trails/central_corfu_trails.geojson,Trails of central Corfu,Μονοπάτια κεντρικής Κέρκυρας,Own work,ODbL 1.0,yes,The PLACE field names the place
-data/trails/corfu_town_paths.geojson,Paths of Corfu town and Vido,Διαδρομές πόλης Κέρκυρας και Βίδο,Own work,ODbL 1.0,yes,The PLACE field names the place
-data/trails/corfu_town_walkways.geojson,Walkways of Corfu town and villages (March 2023),Πεζόδρομοι πόλης και χωριών (Μάρτιος 2023),Own work,ODbL 1.0,yes,
-data/trails/fortress_paths.geojson,Paths of the fortresses,Μονοπάτια φρουρίων,Own work,ODbL 1.0,yes,The PLACE field names the place
-data/trails/north_corfu_trails.geojson,Trails of north Corfu,Μονοπάτια βόρειας Κέρκυρας,Own work,ODbL 1.0,yes,The PLACE field names the place
-data/trails/south_corfu_trails.geojson,Trails of south Corfu,Μονοπάτια νότιας Κέρκυρας,Own work,ODbL 1.0,yes,The PLACE field names the place
-data/trails/waymarked_trails_central_corfu.geojson,Waymarked trails of central Corfu,Σηματοδοτημένα μονοπάτια Μέσης Κέρκυρας,Unknown,Unknown,yes,GPS tracks of 2015 from a public web map
-data/transit/city_bus_stops.csv,City bus stops,Στάσεις Αστικού ΚΤΕΛ,Bus operator,Unknown,no,
-data/transit/intercity_bus_lines.json,Intercity bus lines,Γραμμές Υπεραστικού ΚΤΕΛ,Bus operator,Unknown,no,
-data/transit/intercity_bus_platforms.geojson,Intercity bus station platforms,Αποβάθρες Υπεραστικού ΚΤΕΛ,Own work,ODbL 1.0,no,
-data/transit/intercity_bus_station.geojson,Intercity bus station,Σταθμός Υπεραστικού ΚΤΕΛ,Own work,CC0 1.0,yes,
-data/transit/intercity_bus_stops.csv,Intercity bus stops,Στάσεις Υπεραστικού ΚΤΕΛ,Bus operator,Unknown,no,
-data/water/aqualand_pools.geojson,Aqualand pools and slides,Πισίνες και τσουλήθρες Aqualand,Own work,ODbL 1.0,yes,
-data/water/bays_and_straits.geojson,Bays and straits,Όρμοι και στενά,Own work,CC0 1.0,yes,
-data/water/lagoons.geojson,Lagoons,Λιμνοθάλασσες,Own work,ODbL 1.0,yes,
-data/water/ponds_and_fountains.geojson,Ponds and fountains,Λίμνες και συντριβάνια,Own work,ODbL 1.0,yes,
-data/water/ports_and_marinas.geojson,Ports and marinas,Λιμάνια και μαρίνες,Own work,ODbL 1.0,yes,
-data/water/rivers_and_canals.geojson,Rivers and canals,Ποτάμια και κανάλια,Own work,ODbL 1.0,yes,
-other_places/athens/other/lycabettus_funicular_line.geojson,"Lycabettus funicular line, Athens","Γραμμή τελεφερίκ Λυκαβηττού, Αθήνα",Own work,ODbL 1.0,no,
-other_places/athens/transit/lycabettus_funicular_stations.geojson,"Lycabettus funicular stations, Athens","Σταθμοί τελεφερίκ Λυκαβηττού, Αθήνα",Own work,ODbL 1.0,yes,
-other_places/greece/boundaries/municipal_district_borders_2009.shp,"Municipal district borders 2009, Greece","Όρια δημοτικών διαμερισμάτων 2009, Ελλάδα",Unknown,Unknown,no,Greek grid coordinates (EPSG:2100)
-other_places/greece/other/public_wifi.geojson,"Public Wi-Fi spots, Greece","Δημόσια Wi-Fi, Ελλάδα",Unknown,Unknown,no,
+path,title_en,title_el,source,licence,package,notes
+data/addresses/house_numbers.geojson,House numbers,Αριθμοί οδών,Municipality of Corfu,Not clear (ELSTAT data),reference,Only the addresses that have a number
+data/bicycle/corfu_town_cycleways.geojson,Corfu town cycleways,Ποδηλατόδρομοι πόλης Κέρκυρας,Own work,ODbL 1.0,ready,
+data/bicycle/old_port_shared_paths.geojson,Old Port shared paths,Κοινόχρηστες διαδρομές Παλαιού Λιμανιού,Own work,ODbL 1.0,ready,
+data/boundaries/localities.geojson,Localities and suburbs,Συνοικίες και τοπωνύμια,Own work,ODbL 1.0,reference,
+data/boundaries/municipal_communities.geojson,Municipal communities (Kallikratis),Κοινότητες (Καλλικράτης),Municipality of Corfu,Not clear (ELSTAT data),reference,
+data/boundaries/postal_codes.geojson,Postal codes,Ταχυδρομικοί κώδικες,Municipality of Corfu,Not clear (ELSTAT data),reference,
+data/buildings/airport_buildings.geojson,Airport buildings,Κτίρια αεροδρομίου,Own work,ODbL 1.0,ready,
+data/buildings/aqualand_buildings.geojson,Aqualand buildings,Κτίρια Aqualand,Own work,ODbL 1.0,ready,
+data/buildings/corfu_port_buildings.geojson,Corfu port buildings,Κτίρια λιμανιού Κέρκυρας,Own work,ODbL 1.0,ready,
+data/buildings/corfu_town_buildings.geojson,Corfu town buildings,Κτίρια πόλης Κέρκυρας,Own work,ODbL 1.0,ready,
+data/buildings/hospital_buildings.geojson,General Hospital buildings,Κτίρια Γενικού Νοσοκομείου,Own work,ODbL 1.0,ready,
+data/buildings/landmark_buildings.geojson,Landmark buildings of Corfu town,Σημαντικά κτίρια πόλης Κέρκυρας,Own work,ODbL 1.0,ready,
+data/buildings/mon_repos_buildings.geojson,Mon Repos buildings,Κτίρια Μον Ρεπό,Own work,ODbL 1.0,ready,
+data/buildings/national_stadium_buildings.geojson,National Stadium buildings,Κτίρια Εθνικού Σταδίου,Own work,ODbL 1.0,ready,
+data/buildings/old_city_walls.geojson,Old city walls,Τείχη Παλαιάς Πόλης,Own work,ODbL 1.0,ready,
+data/buildings/old_fortress_buildings.geojson,Old Fortress buildings,Κτίρια Παλαιού Φρουρίου,Own work,ODbL 1.0,ready,
+data/buildings/spianada_buildings.geojson,Spianada buildings and monuments,Κτίρια και μνημεία Σπιανάδας,Own work,ODbL 1.0,ready,
+data/charging/public_chargers.geojson,Public charging stations,Δημόσιοι φορτιστές,Ministry of Infrastructure and Transport,CC BY 4.0,reference,"Public register of charging stations (Μ.Υ.Φ.Α.Η.), December 2026"
+data/closures/holy_week_2024.geojson,Holy Week road closures 2024,Κλειστοί δρόμοι Μεγάλης Εβδομάδας 2024,Own work,ODbL 1.0,reference,Past event; copy it and change the dates for the next one
+data/closures/palm_sunday_2024.geojson,Palm Sunday road closures 2024,Κλειστοί δρόμοι Κυριακής των Βαΐων 2024,Own work,ODbL 1.0,reference,Past event; copy it and change the dates for the next one
+data/municipal/air_emissions.geojson,Air emissions of human activities,Ατμοσφαιρικές εκπομπές,Municipality of Corfu,Unknown,reference,Seven activities; see TYPE
+data/municipal/city_blocks_2021.geojson,City blocks of the 2021 census,Οικοδομικά τετράγωνα 2021,Municipality of Corfu,Not clear (ELSTAT data),reference,
+data/municipal/fire_hydrants.geojson,Fire hydrants,Πυροσβεστικοί κρουνοί,Municipality of Corfu,"Free reuse, confirmed by the municipality",reference,
+data/municipal/forest_map_amendment_2022,Forest map amendment 2022,Τροποποίηση δασικού χάρτη 2022,Municipality of Corfu,CC BY 4.0,reference,Was open to objections; the ratified map is the valid one
+data/municipal/forest_map_ratified,Forest map (ratified),Κυρωμένος δασικός χάρτης,Municipality of Corfu,CC BY-NC (non-commercial use only),reference,
+data/municipal/geological_faults.geojson,Geological faults,Γεωλογικά ρήγματα,Municipality of Corfu,"Free reuse, confirmed by the municipality",reference,"Faults, thrusts, and tectonic contacts"
+data/municipal/geological_map.geojson,Geological map,Γεωλογικός χάρτης,Municipality of Corfu,"Free reuse, confirmed by the municipality",reference,
+data/municipal/monument_areas.geojson,Areas of monuments,Μνημεία (πολύγωνα),Municipality of Corfu,CC BY-NC (non-commercial use only),reference,
+data/municipal/optical_fibre_routes.geojson,Optical fibre routes,Όδευση οπτικών ινών,Municipality of Corfu,CC BY-SA,reference,
+data/municipal/population_2011.geojson,"Population by community, 2011",Πληθυσμός ανά κοινότητα 2011,Municipality of Corfu,Not clear (ELSTAT data),reference,
+data/municipal/protected_places.geojson,Protected places,Προστατευόμενοι τόποι,Municipality of Corfu,CC BY-NC (non-commercial use only),reference,"Archaeological sites, historic places, natural beauty, and a protection zone; see TYPE"
+data/municipal/slate_quarries.geojson,Slate quarries,Λατομεία σχιστολιθικών,Municipality of Corfu,CC BY 4.0,reference,
+data/other/antennas.geojson,Antennas,Κεραίες,Municipality of Corfu,Reuse with credit (ΕΕΤΤ terms),reference,
+data/other/archaeological_sites.geojson,Archaeological sites,Αρχαιολογικοί χώροι,Municipality of Corfu,Ministry of Culture terms (non-profit use only),reference,Ministry of Culture data: non-profit use only
+data/other/city_wall_lines.geojson,City wall lines,Γραμμές τειχών,Own work,ODbL 1.0,reference,
+data/other/contours_25m.geojson,Contour lines 25 m,Ισοϋψείς 25 μ.,Municipality of Corfu,CC BY 4.0,reference,"Lines simplified by up to 1 m, so that they open on GitHub"
+data/other/contours_5m,Contour lines 5 m,Ισοϋψείς 5 μ.,Municipality of Corfu,CC0 1.0,reference,"Lines simplified by up to 1 m, so that they open on GitHub"
+data/other/hillshade_link.kml,Hillshade (link to the municipal map server),Σκίαση αναγλύφου (σύνδεσμος),Municipality of Corfu,CC BY 4.0,none,Needs internet: the picture comes from the server
+data/other/hospital_indoor_rooms.geojson,General Hospital indoor rooms,Εσωτερικοί χώροι Γενικού Νοσοκομείου,Own work,ODbL 1.0,reference,
+data/other/orthophoto_tile_index.geojson,Orthophoto tile index 1:5000,Ευρετήριο ορθοφωτοχαρτών 1:5000,Municipality of Corfu,PDDL 1.0,reference,
+data/other/outdoor_advertising.geojson,Outdoor advertising spots,Υπαίθριες διαφημίσεις,Municipality of Corfu,CC BY 4.0,reference,
+data/other/place_names_elstat.geojson,Place names (ELSTAT),Τοπωνύμια ΕΛΣΤΑΤ,Municipality of Corfu,Not clear (ELSTAT data),reference,
+data/other/road_junctions.geojson,Junctions of the national roads,Κόμβοι εθνικών οδών,Own work,ODbL 1.0,reference,
+data/other/roof_and_column_details.geojson,Roof parts and columns of landmarks,Στέγες και κίονες μνημείων,Own work,ODbL 1.0,reference,"3D details, not building footprints"
+data/other/site_entrances.geojson,Entrances of fortresses and Achilleion,Είσοδοι φρουρίων και Αχιλλείου,Own work,CC0 1.0,reference,
+data/other/street_lights.geojson,Street lights,Φωτιστικά δρόμων,Municipality of Corfu,CC BY 4.0,reference,
+data/other/underground_bins.geojson,Underground bins,Υπόγειοι κάδοι,Municipality of Corfu,CC BY 4.0,reference,
+data/other/water_abstraction_points.geojson,Water abstraction points,Σημεία υδροληψίας,Municipality of Corfu,CC BY 4.0,reference,
+data/other/waymarked_trail_points.geojson,Start and end points of the waymarked trails,Σημεία αρχής και τέλους σηματοδοτημένων μονοπατιών,Unknown,Unknown,reference,
+data/parcels/land_parcels,Land parcels of the cadastre,Γεωτεμάχια Κτηματολογίου,Municipality of Corfu,CC BY-NC (non-commercial use only),reference,APN is the cadastre code (ΚΑΕΚ)
+data/parking/hospital_parking.geojson,General Hospital parking,Στάθμευση Γενικού Νοσοκομείου,Own work,ODbL 1.0,ready,
+data/parking/parking_areas.geojson,Parking areas,Χώροι στάθμευσης,Own work,ODbL 1.0,ready,
+data/parks/beaches.geojson,Beaches,Παραλίες,Own work,ODbL 1.0,ready,
+data/parks/cemeteries.geojson,Cemeteries,Κοιμητήρια,Own work,ODbL 1.0,ready,
+data/parks/fortresses.geojson,Fortresses,Φρούρια,Own work,ODbL 1.0,ready,
+data/parks/green_spaces.geojson,Grass and woodland,Χώροι πρασίνου και δάση,Own work,ODbL 1.0,reference,
+data/parks/natura_2000_sites.geojson,Natura 2000 sites,Περιοχές Natura 2000,Municipality of Corfu,CC BY 4.0,ready,Version 30; without the site of Paxoi (GR2230004)
+data/parks/nature_areas.geojson,Erimitis and Lefkimmi salt pans,Ερημίτης και Αλυκές Λευκίμμης,Own work,ODbL 1.0,ready,
+data/parks/parks_and_gardens.geojson,Parks and gardens,Πάρκα και κήποι,Own work,ODbL 1.0,ready,
+data/parks/playgrounds.geojson,Playgrounds,Παιδικές χαρές,Own work,ODbL 1.0,ready,
+data/parks/sports_pitches.geojson,Sports pitches,Γήπεδα,Own work,ODbL 1.0,ready,
+data/parks/town_squares.geojson,Town squares,Πλατείες,Own work,ODbL 1.0,ready,
+data/parks/wildlife_refuges.geojson,Wildlife refuges,Καταφύγια άγριας ζωής,Municipality of Corfu,CC BY 4.0,ready,
+data/poi/bay_names.geojson,Bay and gulf names,Ονόματα όρμων και κόλπων,Own work,CC0 1.0,ready,
+data/poi/capes.geojson,Capes,Ακρωτήρια,Own work,ODbL 1.0,ready,
+data/poi/churches.geojson,Churches,Ναοί,Own work,ODbL 1.0,ready,
+data/poi/citizen_service_centres.geojson,Citizen service centres (KEP),ΚΕΠ,Municipality of Corfu,CC BY 4.0,ready,
+data/poi/elderly_care_centres.geojson,Elderly care centres,Κέντρα φροντίδας ηλικιωμένων,Municipality of Corfu,CC BY 4.0,ready,
+data/poi/listed_monuments.geojson,Listed monuments,Κηρυγμένα μνημεία,Municipality of Corfu,Ministry of Culture terms (non-profit use only),reference,Ministry of Culture data: non-profit use only
+data/poi/nurseries.geojson,Nursery schools,Βρεφονηπιακοί σταθμοί,Municipality of Corfu,CC BY 4.0,ready,
+data/poi/schools.geojson,Schools and education offices,Σχολεία και γραφεία εκπαίδευσης,Municipality of Corfu,CC BY 4.0,ready,From kindergarten to post-secondary level; see TYPE
+data/poi/town_square_names.geojson,Town square names,Ονόματα πλατειών,Own work,CC0 1.0,ready,
+data/roads/agios_prokopios_roads.geojson,Agios Prokopios roads,Δρόμοι Αγίου Προκοπίου,Own work,ODbL 1.0,ready,
+data/roads/corfu_port_roads.geojson,Corfu port roads,Δρόμοι λιμανιού Κέρκυρας,Own work,ODbL 1.0,ready,
+data/roads/hospital_roads.geojson,General Hospital roads,Δρόμοι Γενικού Νοσοκομείου,Own work,ODbL 1.0,ready,
+data/roads/map_corrections_central_villages.geojson,Map corrections: central villages,Διορθώσεις χάρτη: χωριά Μέσης,Own work,CC0 1.0,ready,
+data/roads/map_corrections_corfu_town.geojson,Map corrections: Corfu town,Διορθώσεις χάρτη: πόλη Κέρκυρας,Own work,CC0 1.0,ready,
+data/roads/map_corrections_hospital.geojson,Map corrections: hospital,Διορθώσεις χάρτη: νοσοκομείο,Own work,CC0 1.0,ready,
+data/roads/map_corrections_port.geojson,Map corrections: port,Διορθώσεις χάρτη: λιμάνι,Own work,CC0 1.0,ready,
+data/roads/motocross_park_roads.geojson,Corfu Motocross Park roads,Δρόμοι πάρκου Motocross,Own work,ODbL 1.0,ready,
+data/roads/national_roads.geojson,"National roads EO24, EO25 and the road to Lefkimmi (EO23)","Εθνικές οδοί ΕΟ24, ΕΟ25 και ο δρόμος Λευκίμμης (ΕΟ23)",Own work,ODbL 1.0,ready,EO23 is a common but unofficial number; by law it is provincial road 4
+data/roads/national_stadium_roads.geojson,National Stadium roads,Δρόμοι Εθνικού Σταδίου,Own work,ODbL 1.0,ready,
+data/roads/provincial_roads.geojson,Provincial roads 2201-2232,Επαρχιακές οδοί 2201-2232,Own work,ODbL 1.0,ready,
+data/roads/solari_roads.geojson,Solari roads (EO24),Δρόμοι Σολάρι (ΕΟ24),Own work,ODbL 1.0,ready,
+data/roads/traffic_training_park_roads.geojson,Traffic Training Park roads,Δρόμοι Πάρκου Κυκλοφοριακής Αγωγής,Own work,ODbL 1.0,ready,
+data/trails/central_corfu_trails.geojson,Trails of central Corfu,Μονοπάτια κεντρικής Κέρκυρας,Own work,ODbL 1.0,ready,The PLACE field names the place
+data/trails/corfu_town_paths.geojson,Paths of Corfu town and Vido,Διαδρομές πόλης Κέρκυρας και Βίδο,Own work,ODbL 1.0,ready,The PLACE field names the place
+data/trails/corfu_town_walkways.geojson,Walkways of Corfu town and villages (March 2023),Πεζόδρομοι πόλης και χωριών (Μάρτιος 2023),Own work,ODbL 1.0,ready,
+data/trails/fortress_paths.geojson,Paths of the fortresses,Μονοπάτια φρουρίων,Own work,ODbL 1.0,ready,The PLACE field names the place
+data/trails/north_corfu_trails.geojson,Trails of north Corfu,Μονοπάτια βόρειας Κέρκυρας,Own work,ODbL 1.0,ready,The PLACE field names the place
+data/trails/south_corfu_trails.geojson,Trails of south Corfu,Μονοπάτια νότιας Κέρκυρας,Own work,ODbL 1.0,ready,The PLACE field names the place
+data/trails/waymarked_trails_central_corfu.geojson,Waymarked trails of central Corfu,Σηματοδοτημένα μονοπάτια Μέσης Κέρκυρας,Unknown,Unknown,reference,GPS tracks of 2015 from a public web map
+data/transit/city_bus_stops.csv,City bus stops (table),Στάσεις Αστικού ΚΤΕΛ (πίνακας),Own work,Not clear (data of the bus companies),none,"Edit this file, then run python scripts/buses.py"
+data/transit/city_bus_stops.geojson,City bus stops,Στάσεις Αστικού ΚΤΕΛ,Own work,Not clear (data of the bus companies),reference,Made from the CSV file
+data/transit/intercity_bus_lines.geojson,Intercity bus lines,Γραμμές Υπεραστικού ΚΤΕΛ,Own work,Not clear (data of the bus companies),reference,"Straight lines from stop to stop, not the route on the road"
+data/transit/intercity_bus_lines.json,Intercity bus lines (JSON),Γραμμές Υπεραστικού ΚΤΕΛ (JSON),Own work,Not clear (data of the bus companies),none,"Edit this file, then run python scripts/buses.py"
+data/transit/intercity_bus_platforms.geojson,Intercity bus station platforms,Αποβάθρες Υπεραστικού ΚΤΕΛ,Own work,ODbL 1.0,reference,
+data/transit/intercity_bus_station.geojson,Intercity bus station,Σταθμός Υπεραστικού ΚΤΕΛ,Own work,CC0 1.0,ready,
+data/transit/intercity_bus_stops.csv,Intercity bus stops (table),Στάσεις Υπεραστικού ΚΤΕΛ (πίνακας),Own work,Not clear (data of the bus companies),none,"Edit this file, then run python scripts/buses.py"
+data/transit/intercity_bus_stops.geojson,Intercity bus stops,Στάσεις Υπεραστικού ΚΤΕΛ,Own work,Not clear (data of the bus companies),reference,Made from the CSV file
+data/water/aqualand_pools.geojson,Aqualand pools and slides,Πισίνες και τσουλήθρες Aqualand,Own work,ODbL 1.0,ready,
+data/water/bays_and_straits.geojson,Bays and straits,Όρμοι και στενά,Own work,CC0 1.0,ready,
+data/water/lagoons.geojson,Lagoons,Λιμνοθάλασσες,Own work,ODbL 1.0,ready,
+data/water/ponds_and_fountains.geojson,Ponds and fountains,Λίμνες και συντριβάνια,Own work,ODbL 1.0,ready,
+data/water/ports_and_marinas.geojson,Ports and marinas,Λιμάνια και μαρίνες,Own work,ODbL 1.0,ready,
+data/water/rivers_and_canals.geojson,Rivers and canals,Ποτάμια και κανάλια,Own work,ODbL 1.0,ready,
+other_places/athens/other/lycabettus_funicular_line.geojson,"Lycabettus funicular line, Athens","Γραμμή τελεφερίκ Λυκαβηττού, Αθήνα",Own work,ODbL 1.0,reference,
+other_places/athens/transit/lycabettus_funicular_stations.geojson,"Lycabettus funicular stations, Athens","Σταθμοί τελεφερίκ Λυκαβηττού, Αθήνα",Own work,ODbL 1.0,ready,
+other_places/greece/other/municipal_district_borders_2009,"Municipal district borders 2009, Greece","Όρια δημοτικών διαμερισμάτων 2009, Ελλάδα",Municipality of Corfu,Unknown,reference,"Border lines without names, simplified by up to 2 m"
+other_places/greece/other/public_wifi.geojson,"Public Wi-Fi spots, Greece","Δημόσια Wi-Fi, Ελλάδα",Municipality of Corfu,Unknown,reference,
