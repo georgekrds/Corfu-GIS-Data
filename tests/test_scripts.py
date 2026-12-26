@@ -17,7 +17,7 @@ import geo
 import shapefile
 from catalog import Entry
 from check import check_feature
-from convert import convert, to_google
+from convert import convert, to_fields
 from export import kml_document, shapefile_zip, split_at_junctions
 from shapely import from_wkt
 from shapely.geometry import LineString, Point, Polygon
@@ -26,32 +26,32 @@ from shapely.geometry import LineString, Point, Polygon
 SQUARE = Polygon([(19.9, 39.6), (19.9, 39.61), (19.91, 39.61), (19.91, 39.6)])
 
 
-def entry(path: str, google: str = "check rights") -> Entry:
-    return Entry(path, "Title", "Τίτλος", "Own work", "CC0 1.0", google, "")
+def entry(path: str, export: str = "yes") -> Entry:
+    return Entry(path, "Title", "Τίτλος", "Own work", "CC0 1.0", export, "")
 
 
 # 2. ΜΕΤΑΤΡΟΠΗ
 class ConvertTest(unittest.TestCase):
-    # 2.1 OSM
-    def test_osm_steps_become_a_stair_path(self):
-        props = to_google("trails", {"@id": "way/1", "highway": "steps"})
+    # 2.1 ΕΤΙΚΕΤΕΣ
+    def test_tagged_steps_become_a_stair_path(self):
+        props = to_fields("trails", {"@id": "way/1", "highway": "steps"})
         self.assertEqual(props["ROAD_TYPE"], "Pedestrian path")
         self.assertEqual(props["USAGE"], "Stairs")
         self.assertEqual(props["CAR_RESTR"], "DISALLOWED")
-        self.assertEqual(props["osm"]["id"], "way/1")
+        self.assertEqual(props["tags"]["id"], "way/1")
 
-    def test_osm_road_attributes(self):
+    def test_tagged_road_attributes(self):
         tags = {"highway": "service", "oneway": "-1", "surface": "gravel"}
-        props = to_google("roads", tags | {"maxspeed": "30", "tunnel": "yes"})
+        props = to_fields("roads", tags | {"maxspeed": "30", "tunnel": "yes"})
         self.assertEqual(props["DIR"], "REVERSE")
         self.assertEqual(props["SURFACE"], "UNPAVED")
         self.assertEqual(props["SPEED_LM"], "30 km/h")
         self.assertEqual(props["ELEV"], "TUNNEL")
 
     # 2.2 ΣΤΗΛΕΣ
-    def test_own_columns_win_over_osm_tags(self):
+    def test_own_columns_win_over_tags(self):
         raw = {"TYPE": "trail", "NAME GREEK": "Γίδες", "NAME ENGLISH": "Gides"}
-        props = to_google("trails", raw | {"highway": "footway", "name": "other"})
+        props = to_fields("trails", raw | {"highway": "footway", "name": "other"})
         self.assertEqual(props["ROAD_TYPE"], "Trail")
         self.assertEqual(props["ST_NAME"], "Γίδες")
         self.assertEqual(props["ST_NAME_EN"], "Gides")
@@ -114,8 +114,8 @@ class ExportTest(unittest.TestCase):
 
 # 4. ΕΛΕΓΧΟΣ
 class CheckTest(unittest.TestCase):
-    def problems(self, path, geom, props, google="check rights"):
-        return " ".join(check_feature(entry(path, google), geom, {"ID": "X"} | props))
+    def problems(self, path, geom, props, export="yes"):
+        return " ".join(check_feature(entry(path, export), geom, {"ID": "X"} | props))
 
     def test_good_feature_passes(self):
         path = "data/parks/sample.geojson"
@@ -126,7 +126,7 @@ class CheckTest(unittest.TestCase):
         athens = LineString([(23.7, 37.9), (23.8, 37.9)])
         self.assertIn("outside Corfu", self.problems(trail, athens, {}))
         self.assertIn("not allowed", self.problems(trail, SQUARE, {}))
-        self.assertIn("Google needs", self.problems(park, SQUARE, {}))
+        self.assertIn("fill in", self.problems(park, SQUARE, {}))
         private = {"TYPE": "Park", "parathrhseis": "text"}
         self.assertIn("personal data", self.problems(park, SQUARE, private))
 

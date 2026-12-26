@@ -1,7 +1,7 @@
-"""Build the packages to upload to Google Maps Content Partners.
+"""Build a Shapefile ZIP and a KML file for each layer.
 
 Usage: python scripts/export.py
-Every dataset of data/catalog.csv becomes a Shapefile ZIP and a KML file.
+It takes the datasets with export = yes in data/catalog.csv.
 """
 
 import io
@@ -22,8 +22,7 @@ from shapely.geometry import LineString
 from shapely.geometry.base import BaseGeometry
 
 # 1. ΡΥΘΜΙΣΕΙΣ
-OUTPUT = ROOT / "google_ready"
-FOLDERS = {"yes": "upload", "check rights": "check_rights_first"}
+OUTPUT = ROOT / "packages"
 WGS84 = (
     'GEOGCS["GCS_WGS_1984",DATUM["D_WGS_1984",'
     'SPHEROID["WGS_1984",6378137.0,298.257223563]],'
@@ -193,7 +192,7 @@ def closures_json(data: list[tuple[BaseGeometry, Row]]) -> str:
 
 # 4. ΠΑΚΕΤΑ
 def package(entry: Entry) -> int:
-    folder = OUTPUT / FOLDERS[entry.google] / entry.kind
+    folder = OUTPUT / entry.kind
     folder.mkdir(parents=True, exist_ok=True)
     data = rows(entry, geo.read(entry.file))
     if entry.kind == "closures":
@@ -212,13 +211,10 @@ def package(entry: Entry) -> int:
 # 5. ΕΚΤΕΛΕΣΗ
 def main() -> None:
     shutil.rmtree(OUTPUT, ignore_errors=True)
-    total: Counter[str] = Counter()
-    for entry in load():
-        if entry.google in FOLDERS:
-            count = package(entry)
-            total[FOLDERS[entry.google]] += 1
-            print(f"{FOLDERS[entry.google]}/{entry.kind}/{entry.name}: {count}")
-    print(dict(total))
+    layers = [entry for entry in load() if entry.export == "yes"]
+    for entry in layers:
+        print(f"{entry.kind}/{entry.name}: {package(entry)}")
+    print(f"{len(layers)} layers")
 
 
 if __name__ == "__main__":

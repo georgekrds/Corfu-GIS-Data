@@ -1,8 +1,6 @@
 .git
 data
-raw
 models
 docs
-examples
 other_places
-google_ready
+packages

@@ -12,13 +12,12 @@ from pathlib import Path
 from xml.etree import ElementTree
 
 import geo
-from catalog import GOOGLE, README, ROOT, SOURCES, Entry, load, render
+from catalog import EXPORT, README, ROOT, SOURCES, Entry, load, render
 from schema import CORFU_BOX, KINDS, MAX_FILE_MB, PRIVATE_FIELDS, WARN_FILE_MB
 from shapely import get_coordinates
 
 # 1. ΡΥΘΜΙΣΕΙΣ
-FOLDERS = ("data", "docs", "examples", "models", "other_places", "raw", "scripts")
-LOCAL_ONLY = ROOT / "raw" / "large_originals"
+FOLDERS = ("data", "docs", "models", "other_places", "scripts")
 SNAKE = re.compile(r"[a-z0-9]+(?:[_.-][a-z0-9]+)*")
 FREE_NAMES = {"README.md"}
 SHAPEFILE = (".shp", ".shx", ".dbf", ".prj")
@@ -30,8 +29,7 @@ MB = 2**20
 def files() -> Iterator[Path]:
     for folder in FOLDERS:
         for path in sorted((ROOT / folder).rglob("*")):
-            hidden = "__pycache__" in path.parts or LOCAL_ONLY in (path, *path.parents)
-            if not hidden:
+            if "__pycache__" not in path.parts:
                 yield path
 
 
@@ -91,9 +89,9 @@ def check_feature(entry: Entry, geom: geo.BaseGeometry, props: dict) -> Iterator
         points = get_coordinates(geom)
         if not all(west < x < east and south < y < north for x, y in points):
             yield f"{name}: outside Corfu"
-    if entry.google != "no":
+    if entry.export == "yes":
         if missing := [key for key in kind.required if not props.get(key)]:
-            yield f"{name}: Google needs {missing}"
+            yield f"{name}: fill in {missing}"
         for key, allowed in kind.allowed.items():
             if key in props and props[key] not in allowed:
                 yield f"{name}: {key} cannot be {props[key]!r}"
@@ -132,8 +130,8 @@ def check_catalog(entries: list[Entry]) -> Iterator[str]:
             yield f"{entry.path}: listed in data/catalog.csv but missing"
         if entry.kind not in KINDS:
             yield f"{entry.path}: unknown folder {entry.kind}"
-        if entry.source not in SOURCES or entry.google not in GOOGLE:
-            yield f"{entry.path}: unknown source or google value"
+        if entry.source not in SOURCES or entry.export not in EXPORT:
+            yield f"{entry.path}: unknown source or export value"
     text = README.read_text(encoding="utf-8")
     if render(text) != text:
         yield "README.md: run python scripts/catalog.py to refresh the tables"

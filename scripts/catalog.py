@@ -20,13 +20,12 @@ START, END = "<!-- datasets:start -->", "<!-- datasets:end -->"
 
 # 2. ΤΙΜΕΣ
 SOURCES = (
-    "OpenStreetMap",
     "Municipality of Corfu",
     "Own work",
     "Bus operator",
     "Unknown",
 )
-GOOGLE = {"yes": "✅", "check rights": "⚠️", "no": "➖"}
+EXPORT = ("yes", "no")
 
 
 # 3. ΕΓΓΡΑΦΗ
@@ -37,7 +36,7 @@ class Entry:
     title_el: str
     source: str
     licence: str
-    google: str
+    export: str
     notes: str
 
     @property
@@ -70,13 +69,10 @@ def load() -> list[Entry]:
 # 5. README
 def table(heading: str, group: list[Entry]) -> Iterator[str]:
     yield f"<details>\n<summary>{heading} ({len(group)})</summary>\n"
-    yield "| Dataset | Τίτλος | Source | Google |"
-    yield "| :--- | :--- | :--- | :---: |"
+    yield "| Dataset | Τίτλος | Source |"
+    yield "| :--- | :--- | :--- |"
     for item in sorted(group, key=lambda entry: entry.path):
-        yield (
-            f"| [{item.title_en}]({item.path}) | {item.title_el} "
-            f"| {item.source} | {GOOGLE[item.google]} |"
-        )
+        yield (f"| [{item.title_en}]({item.path}) | {item.title_el} | {item.source} |")
     yield "\n</details>\n"
 
 

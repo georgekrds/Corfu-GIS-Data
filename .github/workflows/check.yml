@@ -35,11 +35,11 @@ jobs:
       - name: Check every file
         run: python scripts/check.py
 
-      - name: Build the Google packages
+      - name: Build the Shapefile and KML files
         run: python scripts/export.py
 
       - uses: actions/upload-artifact@v7
         with:
-          name: google-ready
-          path: google_ready/
+          name: layers
+          path: packages/
           retention-days: 30

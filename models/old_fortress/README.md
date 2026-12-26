@@ -12,7 +12,5 @@
 | :--- | :--- |
 | `corfu.obj.zip` | The model as OBJ, 100 MB when unpacked |
 | `corfu.mtl`, `corfu.jpg` | Material and texture of the OBJ file |
-| `corfu.u3d` | The model as U3D, for 3D PDF files |
-| `corfu.xml` | The model as XML of CAD Exchanger |
 
 To see the model with its texture, unpack `corfu.obj.zip` in this folder, next to `corfu.mtl` and `corfu.jpg`. Do not rename the files. They refer to each other by name.

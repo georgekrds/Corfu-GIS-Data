@@ -1,17 +1,14 @@
-"""Google Maps Content Partners data types, one per folder of data/."""
+"""Layer types, one per folder of data/."""
 
 from dataclasses import dataclass, field
 
-# 1. ΠΗΓΗ
-SPEC_URL = "https://support.google.com/mapcontentpartners/answer/144284"
-
-# 2. ΟΡΙΑ
+# 1. ΟΡΙΑ
 CORFU_BOX = (19.30, 39.10, 20.30, 39.95)
 MAX_FILE_MB = 100
 WARN_FILE_MB = 50
 
 
-# 3. ΜΟΝΤΕΛΟ
+# 2. ΜΟΝΤΕΛΟ
 @dataclass(frozen=True)
 class Kind:
     title: str
@@ -21,8 +18,8 @@ class Kind:
     allowed: dict[str, tuple[str, ...]] = field(default_factory=dict)
 
 
-# 4. ΠΕΔΙΑ
-# 4.1 ΔΙΕΥΘΥΝΣΗ
+# 3. ΠΕΔΙΑ
+# 3.1 ΔΙΕΥΘΥΝΣΗ
 ADDRESS = (
     "FULL_AD",
     "ST_NUM",
@@ -34,7 +31,7 @@ ADDRESS = (
     "CNTRY",
 )
 
-# 4.2 ΔΡΟΜΟΙ
+# 3.2 ΔΡΟΜΟΙ
 ROAD_FIELDS = (
     "ST_NAME",
     "ST_NAME_EN",
@@ -71,7 +68,7 @@ ROAD_ALLOWED = {
     "PRIVATE_RESTR": ("PRIVATE", "RESTRICTED ACCESS", "PUBLIC"),
 }
 
-# 5. ΤΥΠΟΙ
+# 4. ΤΥΠΟΙ
 KINDS = {
     "bicycle": Kind(
         title="Bicycle facilities",
@@ -198,12 +195,10 @@ KINDS = {
         fields=("TYPE", "NAME", "NAME_EN", "ID"),
         required=("TYPE",),
     ),
-    "other": Kind(
-        title="Not accepted by Google", shapes=("Point", "LineString", "Polygon")
-    ),
+    "other": Kind(title="Other layers", shapes=("Point", "LineString", "Polygon")),
 }
 
-# 6. DBF
+# 5. DBF
 DBF_NAMES = {
     "BIKE_FACILITY_CATEGORY": "BIKE_CATEG",
     "BIKE_FACILITY_TYPE": "BIKE_TYPE",
@@ -214,7 +209,7 @@ DBF_NAMES = {
     "UNDER_CONST": "UND_CONST",
 }
 
-# 7. ΑΠΟΡΡΗΤΟ
+# 6. ΑΠΟΡΡΗΤΟ
 PRIVATE_FIELDS = (
     "ypef_apografhs",
     "ar_paroxhs_deh",

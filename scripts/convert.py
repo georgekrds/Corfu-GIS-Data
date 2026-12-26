@@ -1,7 +1,7 @@
-"""Turn a map export into a dataset with the field names Google asks for.
+"""Turn a map export into a dataset with the field names of its folder.
 
 Usage: python scripts/convert.py export.kml data/trails/my_new_paths.geojson
-The folder (trails, water, parks, ...) decides the Google data type.
+The folder (trails, water, parks, ...) decides the layer type.
 """
 
 import sys
@@ -94,7 +94,7 @@ ROAD_TYPES = {
 }
 LEVELS = ("bridge", "stairs", "steps", "tunnel")
 
-# 2.2 OSM
+# 2.2 ΕΤΙΚΕΤΕΣ
 HIGHWAYS = {
     "footway": "walkway",
     "pedestrian": "walkway",
@@ -144,7 +144,7 @@ TYPE_TAGS = {
     "poi": ("tourism", "historic", "amenity", "leisure", "shop", "natural"),
     "boundaries": ("place", "boundary"),
 }
-OSM_KEYS = {"@id", "building", "highway", "landuse", "leisure", "natural", "waterway"}
+TAG_KEYS = {"@id", "building", "highway", "landuse", "leisure", "natural", "waterway"}
 PERSONAL_TAGS = ("phone", "email", "contact:phone", "contact:email")
 
 
@@ -153,9 +153,9 @@ PERSONAL_TAGS = ("phone", "email", "contact:phone", "contact:email")
 def split_columns(raw: Props) -> tuple[Props, Props]:
     mine: Props = {}
     tags: Props = {}
-    from_osm = not OSM_KEYS.isdisjoint(raw)
+    tagged = not TAG_KEYS.isdisjoint(raw)
     for key, value in raw.items():
-        if from_osm and key == key.lower():
+        if tagged and key == key.lower():
             tags[key.removeprefix("@")] = value
             continue
         upper = " ".join(key.upper().split())
@@ -165,7 +165,7 @@ def split_columns(raw: Props) -> tuple[Props, Props]:
         if name in mine and mine[name] != value:
             name = upper.replace(" ", "_")
         mine[name] = value
-    if not from_osm:
+    if not tagged:
         title = mine.pop("name", "")
         note = mine.pop("description", "")
         if title:
@@ -294,7 +294,7 @@ def plain_fields(kind: str, mine: Props, tags: Props) -> Props:
 
 # 5. ΜΕΤΑΤΡΟΠΗ
 # 5.1 ΠΕΔΙΑ
-def to_google(kind: str, raw: Props) -> Props:
+def to_fields(kind: str, raw: Props) -> Props:
     mine, tags = split_columns(raw)
     name = mine.pop("NAME", None) or tags.get("name:el") or tags.get("name")
     name_en = mine.pop("NAME_EN", None) or tags.get("name:en") or tags.get("int_name")
@@ -317,7 +317,7 @@ def to_google(kind: str, raw: Props) -> Props:
     ordered |= {key: value for key, value in mine.items() if key not in ordered}
     if tags:
         hidden = PERSONAL_TAGS if kind not in ("poi", "buildings") else ()
-        ordered["osm"] = {key: tags[key] for key in tags if key not in hidden}
+        ordered["tags"] = {key: tags[key] for key in tags if key not in hidden}
     return ordered
 
 
@@ -333,7 +333,7 @@ def convert(
         skipped.update(
             part.geom_type for part in geo.parts(geom) if part.geom_type not in shapes
         )
-        props = to_google(kind, raw)
+        props = to_fields(kind, raw)
         for piece in map(geo.settled, geo.by_shape(geom, shapes)):
             code = geo.stable_id(dataset, piece)
             while code in seen and seen[code] != props:
