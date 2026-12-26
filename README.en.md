@@ -14,7 +14,22 @@
 
 An open collection of map layers for the island of **Corfu (Kerkyra), Greece**: roads, trails, buildings, water, parks, buses, charging stations for electric vehicles, and the open data of the municipality.
 
-![Two maps drawn from the layers of this repository. The left map shows the whole island with roads, bus stops, and contour lines. The right map shows Corfu town with buildings, city walls, parks, and paths.](docs/images/corfu_overview.png)
+![Five maps that alternate: the island, the town, the bus stops, the geology, and the Easter road closures.](docs/images/en/slideshow.gif)
+
+<details>
+<summary>See the pictures one by one</summary>
+
+![The whole island with national and provincial roads, trails, and contour lines.](docs/images/en/island.png)
+
+![Corfu town with buildings, pedestrian streets, city walls, and parks.](docs/images/en/town.png)
+
+![The stops of the city and the intercity buses.](docs/images/en/buses.png)
+
+![The rocks and the faults of the island.](docs/images/en/geology.png)
+
+![The town streets that close at Easter, with the hours.](docs/images/en/easter.png)
+
+</details>
 
 > [!IMPORTANT]
 > The layers are for information, research, and education. Check the accuracy of a layer before you use it in an engineering or navigation project.
@@ -27,9 +42,9 @@ Almost every layer exists in two copies:
 
 | Copy | Format | Use it to |
 | :--- | :--- | :--- |
-| [data/](data/) | GeoJSON | See the map here. Open a `.geojson` file and GitHub draws it. |
-| [packages/ready/](packages/ready/) | Shapefile and KMZ | Upload or open the layer in another program. The fields are checked, and the licence also allows commercial use, under [its terms](#-licence). |
-| [packages/reference/](packages/reference/) | Shapefile, and GeoJSON for the road closures | Get the other layers. Their licence has limits or is not clear, they have no standard fields, or they change every day. |
+| [data/](data/) and [closures/](closures/) | GeoJSON | See the map here. Open a `.geojson` file and GitHub draws it. |
+| [packages/ready/](packages/ready/) | Shapefile and KMZ, and GeoJSON for the road closures | Upload or open the layer in another program. The fields are checked, and the licence also allows commercial use, under [its terms](#-licence). |
+| [packages/reference/](packages/reference/) | Shapefile, and GeoJSON for the road closures | Get the other layers. Their licence has limits or is not clear, they have no standard fields, they change every day, or they are for a past year. |
 
 GitHub does not draw maps over 10 MB. For this reason, a large layer is a folder with parts from north to south: `part_1.geojson`, `part_2.geojson`, and so on. In `packages/` the same layer is one file.
 
@@ -52,8 +67,9 @@ flowchart LR
 
 | Folder | What it holds |
 | :--- | :--- |
-| [data/](data/) | All the layers, one folder for each type. [catalog.csv](data/catalog.csv) gives the source and the licence of each one. |
+| [data/](data/) | The layers, one folder for each type. [catalog.csv](data/catalog.csv) gives the source and the licence of each one. |
 | [data/municipal/](data/municipal/) | Open data of the municipality: fire hydrants, geological and forest maps, monuments, emissions, and more |
+| [closures/](closures/) | [Easter road closures](#-easter-road-closures), one folder for 2024 and for each year from 2026 to 2037 |
 | [packages/](packages/) | The second copy, for other programs |
 | [other_places/](other_places/) | Layers outside Corfu |
 | [models/old_fortress/](models/old_fortress/) | 3D model of the Old Fortress from drone photos |
@@ -125,12 +141,37 @@ flowchart LR
 </details>
 
 <details>
-<summary><b>closures</b> · Road closures (2)</summary>
+<summary><b>closures</b> · Road closures (27)</summary>
 
 | Map | For other programs | Source |
 | :--- | :--- | :--- |
-| [Holy Week road closures 2024](data/closures/holy_week_2024.geojson) | [GeoJSON](packages/reference/closures/holy_week_2024.geojson) | Own work |
-| [Palm Sunday road closures 2024](data/closures/palm_sunday_2024.geojson) | [GeoJSON](packages/reference/closures/palm_sunday_2024.geojson) | Own work |
+| [Holy Week 2024, 1-4 May](closures/2024/holy_week_2024.geojson) | [GeoJSON](packages/reference/closures/2024/holy_week_2024.geojson) | Own work |
+| [Palm Sunday 2024, 28 April](closures/2024/palm_sunday_2024.geojson) | [GeoJSON](packages/reference/closures/2024/palm_sunday_2024.geojson) | Own work |
+| [Holy Week 2026, 9-11 April](closures/2026/holy_week_2026.geojson) | [GeoJSON](packages/reference/closures/2026/holy_week_2026.geojson) | Own work |
+| [Palm Sunday 2026, 5 April](closures/2026/palm_sunday_2026.geojson) | [GeoJSON](packages/reference/closures/2026/palm_sunday_2026.geojson) | Own work |
+| [Holy Week 2027, 29 April - 1 May](closures/2027/holy_week_2027.geojson) | [GeoJSON](packages/ready/closures/2027/holy_week_2027.geojson) | Own work |
+| [Palm Sunday 2027, 25 April](closures/2027/palm_sunday_2027.geojson) | [GeoJSON](packages/ready/closures/2027/palm_sunday_2027.geojson) | Own work |
+| [Holy Week 2028, 13-15 April](closures/2028/holy_week_2028.geojson) | [GeoJSON](packages/ready/closures/2028/holy_week_2028.geojson) | Own work |
+| [Palm Sunday 2028, 9 April](closures/2028/palm_sunday_2028.geojson) | [GeoJSON](packages/ready/closures/2028/palm_sunday_2028.geojson) | Own work |
+| [Holy Week 2029, 5-7 April](closures/2029/holy_week_2029.geojson) | [GeoJSON](packages/ready/closures/2029/holy_week_2029.geojson) | Own work |
+| [Palm Sunday 2029, 1 April](closures/2029/palm_sunday_2029.geojson) | [GeoJSON](packages/ready/closures/2029/palm_sunday_2029.geojson) | Own work |
+| [Holy Week 2030, 25-27 April](closures/2030/holy_week_2030.geojson) | [GeoJSON](packages/ready/closures/2030/holy_week_2030.geojson) | Own work |
+| [Palm Sunday 2030, 21 April](closures/2030/palm_sunday_2030.geojson) | [GeoJSON](packages/ready/closures/2030/palm_sunday_2030.geojson) | Own work |
+| [Holy Week 2031, 10-12 April](closures/2031/holy_week_2031.geojson) | [GeoJSON](packages/ready/closures/2031/holy_week_2031.geojson) | Own work |
+| [Palm Sunday 2031, 6 April](closures/2031/palm_sunday_2031.geojson) | [GeoJSON](packages/ready/closures/2031/palm_sunday_2031.geojson) | Own work |
+| [Holy Week 2032, 29 April - 1 May](closures/2032/holy_week_2032.geojson) | [GeoJSON](packages/ready/closures/2032/holy_week_2032.geojson) | Own work |
+| [Palm Sunday 2032, 25 April](closures/2032/palm_sunday_2032.geojson) | [GeoJSON](packages/ready/closures/2032/palm_sunday_2032.geojson) | Own work |
+| [Holy Week 2033, 21-23 April](closures/2033/holy_week_2033.geojson) | [GeoJSON](packages/ready/closures/2033/holy_week_2033.geojson) | Own work |
+| [Palm Sunday 2033, 17 April](closures/2033/palm_sunday_2033.geojson) | [GeoJSON](packages/ready/closures/2033/palm_sunday_2033.geojson) | Own work |
+| [Holy Week 2034, 6-8 April](closures/2034/holy_week_2034.geojson) | [GeoJSON](packages/ready/closures/2034/holy_week_2034.geojson) | Own work |
+| [Palm Sunday 2034, 2 April](closures/2034/palm_sunday_2034.geojson) | [GeoJSON](packages/ready/closures/2034/palm_sunday_2034.geojson) | Own work |
+| [Holy Week 2035, 26-28 April](closures/2035/holy_week_2035.geojson) | [GeoJSON](packages/ready/closures/2035/holy_week_2035.geojson) | Own work |
+| [Palm Sunday 2035, 22 April](closures/2035/palm_sunday_2035.geojson) | [GeoJSON](packages/ready/closures/2035/palm_sunday_2035.geojson) | Own work |
+| [Holy Week 2036, 17-19 April](closures/2036/holy_week_2036.geojson) | [GeoJSON](packages/ready/closures/2036/holy_week_2036.geojson) | Own work |
+| [Palm Sunday 2036, 13 April](closures/2036/palm_sunday_2036.geojson) | [GeoJSON](packages/ready/closures/2036/palm_sunday_2036.geojson) | Own work |
+| [Holy Week 2037, 2-4 April](closures/2037/holy_week_2037.geojson) | [GeoJSON](packages/ready/closures/2037/holy_week_2037.geojson) | Own work |
+| [Palm Sunday 2037, 29 March](closures/2037/palm_sunday_2037.geojson) | [GeoJSON](packages/ready/closures/2037/palm_sunday_2037.geojson) | Own work |
+| [Streets that close at Easter](closures/streets.geojson) |  | Own work |
 
 </details>
 
@@ -316,6 +357,21 @@ flowchart LR
 
 ---
 
+## 🚧 Easter road closures
+
+From 2026, the same town streets close every year, at the same hours. Only the dates change, because they follow Orthodox Easter.
+
+| Day | Closed |
+| :--- | :--- |
+| Palm Sunday | 06:00-15:00 |
+| Holy Thursday | 18:00-24:00 |
+| Good Friday | 14:00-24:00 |
+| Holy Saturday | 07:00-14:00 and 19:00-24:00 |
+
+Each folder, for example [closures/2027/](closures/2027/), has one file for Palm Sunday and one for Holy Week. The year 2024 was a little different: fewer streets closed on Palm Sunday, some of them from 08:00 or 10:00, and there was also a closure on Holy Wednesday, 18:00-24:00.
+
+---
+
 ## 🔧 What the scripts do
 
 You do not need them to see or download the data. They are only for changes.
@@ -325,9 +381,10 @@ You do not need them to see or download the data. They are only for changes.
 | [fetch.py](scripts/fetch.py) | Downloads [part of the municipal data](docs/data_sources.md#municipality-of-corfu) and the register of charging stations again | When you want newer data. It takes about 10 minutes. |
 | [convert.py](scripts/convert.py) | Turns your own CSV, KML, or GeoJSON file into the fields of its folder | When you add a layer |
 | [buses.py](scripts/buses.py) | Draws the bus maps from the CSV and JSON files | When you change a stop or a line |
+| [easter.py](scripts/easter.py) | Finds the date of Easter and writes the road closures of each year | When a street or an hour changes |
 | [catalog.py](scripts/catalog.py) | Writes the tables of both README files from `catalog.csv` | When you change the catalog |
 | [check.py](scripts/check.py) | Checks that every file opens and has correct fields | Before each commit |
-| [export.py](scripts/export.py) | Builds the `packages/` folder again | When something changes in `data/` |
+| [export.py](scripts/export.py) | Builds the `packages/` folder again | When something changes in `data/` or `closures/` |
 
 [geo.py](scripts/geo.py) and [schema.py](scripts/schema.py) do not run alone. The first one reads and writes shapes. The second one holds the fields of each type.
 
@@ -361,7 +418,7 @@ GitHub runs [check.yml](.github/workflows/check.yml) on every push to `main` and
 - a broken shape, a repeated `ID`, or a point outside Corfu
 - a layer without a row in the catalog, or a `packages/ready/` layer without a required field
 - a field with personal data
-- `packages/`, bus maps, or README files that do not match `data/`
+- `packages/`, bus maps, road closures, or README files that do not match their source files
 - an error in the scripts
 
 ---
@@ -373,6 +430,8 @@ To report a mistake, open an [issue](../../issues).
 To correct a layer that exists, change its file in `data/`, for example with QGIS. Keep the `ID` of each feature and continue from step 4. Do not run `convert.py`, because it writes the fields again.
 
 For bus stops and bus lines, change the CSV or JSON file in [data/transit/](data/transit/), run `python scripts/buses.py`, and continue from step 4.
+
+For the Easter road closures, change the streets in [closures/streets.geojson](closures/streets.geojson) or the hours in [easter.py](scripts/easter.py). Then run `python scripts/easter.py` and continue from step 4.
 
 To add a layer:
 

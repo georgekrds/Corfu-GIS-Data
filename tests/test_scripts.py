@@ -21,6 +21,7 @@ import shapefile
 from catalog import Entry
 from check import check_dataset, check_feature
 from convert import convert, to_fields
+from easter import closures, easter
 from export import content, kml_document, rows, shapefile_zip, split_at_junctions
 from fetch import attempt, municipal, value_of, with_ids
 from shapely import from_wkt
@@ -242,6 +243,34 @@ class WriteTest(unittest.TestCase):
             self.assertEqual(ids, [str(n) for n in reversed(range(9))])
             small = geo.write_layer(base, data[:1])
             self.assertEqual([small], list(Path(folder).iterdir()))
+
+
+# 7. ΠΑΣΧΑ
+class EasterTest(unittest.TestCase):
+    def test_dates_follow_orthodox_easter(self):
+        known = {
+            2024: date(2024, 5, 5),
+            2025: date(2025, 4, 20),
+            2026: date(2026, 4, 12),
+            2027: date(2027, 5, 2),
+        }
+        self.assertEqual({year: easter(year) for year in known}, known)
+        self.assertTrue(all(easter(year).weekday() == 6 for year in range(2024, 2100)))
+
+    def test_hours_match_the_closures_of_2026(self):
+        with mock.patch("geo.read", return_value=[(LineString([(0, 0), (1, 0)]), {})]):
+            holy_week = [props for _, props in closures(2026, "holy_week")]
+            palm_sunday = [props for _, props in closures(2026, "palm_sunday")]
+        times = [(item["START_TIME"], item["END_TIME"]) for item in holy_week]
+        expected = [
+            ("2026-04-09T18:00:00+03:00", "2026-04-10T00:00:00+03:00"),
+            ("2026-04-10T14:00:00+03:00", "2026-04-11T00:00:00+03:00"),
+            ("2026-04-11T07:00:00+03:00", "2026-04-11T14:00:00+03:00"),
+            ("2026-04-11T19:00:00+03:00", "2026-04-12T00:00:00+03:00"),
+        ]
+        self.assertEqual(times, expected)
+        self.assertEqual(palm_sunday[0]["START_TIME"], "2026-04-05T06:00:00+03:00")
+        self.assertEqual(palm_sunday[0]["END_TIME"], "2026-04-05T15:00:00+03:00")
 
 
 if __name__ == "__main__":

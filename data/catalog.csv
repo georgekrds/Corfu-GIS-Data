@@ -17,8 +17,6 @@ data/buildings/old_city_walls.geojson,Old city walls,Τείχη Παλαιάς �
 data/buildings/old_fortress_buildings.geojson,Old Fortress buildings,Κτίρια Παλαιού Φρουρίου,Own work,ODbL 1.0,ready,
 data/buildings/spianada_buildings.geojson,Spianada buildings and monuments,Κτίρια και μνημεία Σπιανάδας,Own work,ODbL 1.0,ready,
 data/charging/public_chargers.geojson,Public charging stations,Δημόσιοι φορτιστές,Ministry of Infrastructure and Transport,CC BY 4.0,reference,"Public register of charging stations (Μ.Υ.Φ.Α.Η.), December 2026"
-data/closures/holy_week_2024.geojson,Holy Week road closures 2024,Κλειστοί δρόμοι Μεγάλης Εβδομάδας 2024,Own work,ODbL 1.0,reference,Past event; copy it and change the dates for the next one
-data/closures/palm_sunday_2024.geojson,Palm Sunday road closures 2024,Κλειστοί δρόμοι Κυριακής των Βαΐων 2024,Own work,ODbL 1.0,reference,Past event; copy it and change the dates for the next one
 data/municipal/air_emissions.geojson,Air emissions of human activities,Ατμοσφαιρικές εκπομπές,Municipality of Corfu,Unknown,reference,Seven activities; see TYPE
 data/municipal/city_blocks_2021.geojson,City blocks of the 2021 census,Οικοδομικά τετράγωνα 2021,Municipality of Corfu,Not clear (ELSTAT data),reference,
 data/municipal/fire_hydrants.geojson,Fire hydrants,Πυροσβεστικοί κρουνοί,Municipality of Corfu,"Free reuse, confirmed by the municipality",reference,
@@ -105,6 +103,33 @@ data/water/lagoons.geojson,Lagoons,Λιμνοθάλασσες,Own work,ODbL 1.0,
 data/water/ponds_and_fountains.geojson,Ponds and fountains,Λίμνες και συντριβάνια,Own work,ODbL 1.0,ready,
 data/water/ports_and_marinas.geojson,Ports and marinas,Λιμάνια και μαρίνες,Own work,ODbL 1.0,ready,
 data/water/rivers_and_canals.geojson,Rivers and canals,Ποτάμια και κανάλια,Own work,ODbL 1.0,ready,
+closures/2024/holy_week_2024.geojson,"Holy Week 2024, 1-4 May","Μεγάλη Εβδομάδα 2024, 1-4 Μαΐου",Own work,ODbL 1.0,reference,Closures of 2024; the week also had a closure on Wednesday
+closures/2024/palm_sunday_2024.geojson,"Palm Sunday 2024, 28 April","Κυριακή των Βαΐων 2024, 28 Απριλίου",Own work,ODbL 1.0,reference,"Closures of 2024, with fewer streets"
+closures/2026/holy_week_2026.geojson,"Holy Week 2026, 9-11 April","Μεγάλη Εβδομάδα 2026, 9-11 Απριλίου",Own work,ODbL 1.0,reference,
+closures/2026/palm_sunday_2026.geojson,"Palm Sunday 2026, 5 April","Κυριακή των Βαΐων 2026, 5 Απριλίου",Own work,ODbL 1.0,reference,
+closures/2027/holy_week_2027.geojson,"Holy Week 2027, 29 April - 1 May","Μεγάλη Εβδομάδα 2027, 29 Απριλίου - 1 Μαΐου",Own work,ODbL 1.0,ready,
+closures/2027/palm_sunday_2027.geojson,"Palm Sunday 2027, 25 April","Κυριακή των Βαΐων 2027, 25 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2028/holy_week_2028.geojson,"Holy Week 2028, 13-15 April","Μεγάλη Εβδομάδα 2028, 13-15 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2028/palm_sunday_2028.geojson,"Palm Sunday 2028, 9 April","Κυριακή των Βαΐων 2028, 9 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2029/holy_week_2029.geojson,"Holy Week 2029, 5-7 April","Μεγάλη Εβδομάδα 2029, 5-7 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2029/palm_sunday_2029.geojson,"Palm Sunday 2029, 1 April","Κυριακή των Βαΐων 2029, 1 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2030/holy_week_2030.geojson,"Holy Week 2030, 25-27 April","Μεγάλη Εβδομάδα 2030, 25-27 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2030/palm_sunday_2030.geojson,"Palm Sunday 2030, 21 April","Κυριακή των Βαΐων 2030, 21 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2031/holy_week_2031.geojson,"Holy Week 2031, 10-12 April","Μεγάλη Εβδομάδα 2031, 10-12 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2031/palm_sunday_2031.geojson,"Palm Sunday 2031, 6 April","Κυριακή των Βαΐων 2031, 6 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2032/holy_week_2032.geojson,"Holy Week 2032, 29 April - 1 May","Μεγάλη Εβδομάδα 2032, 29 Απριλίου - 1 Μαΐου",Own work,ODbL 1.0,ready,
+closures/2032/palm_sunday_2032.geojson,"Palm Sunday 2032, 25 April","Κυριακή των Βαΐων 2032, 25 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2033/holy_week_2033.geojson,"Holy Week 2033, 21-23 April","Μεγάλη Εβδομάδα 2033, 21-23 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2033/palm_sunday_2033.geojson,"Palm Sunday 2033, 17 April","Κυριακή των Βαΐων 2033, 17 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2034/holy_week_2034.geojson,"Holy Week 2034, 6-8 April","Μεγάλη Εβδομάδα 2034, 6-8 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2034/palm_sunday_2034.geojson,"Palm Sunday 2034, 2 April","Κυριακή των Βαΐων 2034, 2 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2035/holy_week_2035.geojson,"Holy Week 2035, 26-28 April","Μεγάλη Εβδομάδα 2035, 26-28 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2035/palm_sunday_2035.geojson,"Palm Sunday 2035, 22 April","Κυριακή των Βαΐων 2035, 22 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2036/holy_week_2036.geojson,"Holy Week 2036, 17-19 April","Μεγάλη Εβδομάδα 2036, 17-19 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2036/palm_sunday_2036.geojson,"Palm Sunday 2036, 13 April","Κυριακή των Βαΐων 2036, 13 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2037/holy_week_2037.geojson,"Holy Week 2037, 2-4 April","Μεγάλη Εβδομάδα 2037, 2-4 Απριλίου",Own work,ODbL 1.0,ready,
+closures/2037/palm_sunday_2037.geojson,"Palm Sunday 2037, 29 March","Κυριακή των Βαΐων 2037, 29 Μαρτίου",Own work,ODbL 1.0,ready,
+closures/streets.geojson,Streets that close at Easter,Δρόμοι που κλείνουν το Πάσχα,Own work,ODbL 1.0,none,"Edit this file, then run python scripts/easter.py"
 other_places/athens/other/lycabettus_funicular_line.geojson,"Lycabettus funicular line, Athens","Γραμμή τελεφερίκ Λυκαβηττού, Αθήνα",Own work,ODbL 1.0,reference,
 other_places/athens/transit/lycabettus_funicular_stations.geojson,"Lycabettus funicular stations, Athens","Σταθμοί τελεφερίκ Λυκαβηττού, Αθήνα",Own work,ODbL 1.0,ready,
 other_places/greece/other/municipal_district_borders_2009,"Municipal district borders 2009, Greece","Όρια δημοτικών διαμερισμάτων 2009, Ελλάδα",Municipality of Corfu,Unknown,reference,"Border lines without names, simplified by up to 2 m"

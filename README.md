@@ -14,7 +14,22 @@
 
 Ανοικτή συλλογή με επίπεδα χάρτη για την **Κέρκυρα**: δρόμοι, μονοπάτια, κτίρια, νερά, πάρκα, λεωφορεία, φορτιστές ηλεκτρικών οχημάτων και τα ανοικτά δεδομένα του δήμου.
 
-![Δύο χάρτες από τα επίπεδα του repository. Αριστερά όλο το νησί με δρόμους, στάσεις και ισοϋψείς. Δεξιά η πόλη με κτίρια, τείχη, πάρκα και μονοπάτια.](docs/images/corfu_overview.png)
+![Πέντε χάρτες που εναλλάσσονται: το νησί, η πόλη, οι στάσεις λεωφορείων, η γεωλογία και οι κλειστοί δρόμοι του Πάσχα.](docs/images/el/slideshow.gif)
+
+<details>
+<summary>Δες τις εικόνες μία μία</summary>
+
+![Όλο το νησί με εθνικούς και επαρχιακούς δρόμους, μονοπάτια και ισοϋψείς.](docs/images/el/island.png)
+
+![Η πόλη με κτίρια, πεζόδρομους, τείχη και πάρκα.](docs/images/el/town.png)
+
+![Οι στάσεις του Αστικού και του Υπεραστικού ΚΤΕΛ.](docs/images/el/buses.png)
+
+![Τα πετρώματα και τα ρήγματα του νησιού.](docs/images/el/geology.png)
+
+![Οι δρόμοι της πόλης που κλείνουν το Πάσχα, με τις ώρες.](docs/images/el/easter.png)
+
+</details>
 
 > [!IMPORTANT]
 > Τα δεδομένα είναι για ενημέρωση, έρευνα και εκπαίδευση. Έλεγξε την ακρίβειά τους πριν τα χρησιμοποιήσεις σε τεχνικό έργο ή για πλοήγηση.
@@ -27,9 +42,9 @@
 
 | Αντίγραφο | Μορφή | Χρήση |
 | :--- | :--- | :--- |
-| [data/](data/) | GeoJSON | Για να δεις τον χάρτη εδώ. Άνοιξε ένα αρχείο `.geojson` και το GitHub τον σχεδιάζει. |
-| [packages/ready/](packages/ready/) | Shapefile και KMZ | Για να ανεβάσεις ή να ανοίξεις το επίπεδο σε άλλο πρόγραμμα. Τα πεδία είναι ελεγμένα και η άδεια επιτρέπει και εμπορική χρήση, με τους [όρους της](#-άδεια). |
-| [packages/reference/](packages/reference/) | Shapefile, και GeoJSON για τους κλειστούς δρόμους | Τα υπόλοιπα επίπεδα. Η άδειά τους έχει περιορισμούς ή δεν είναι σαφής, δεν έχουν τυποποιημένα πεδία, ή αλλάζουν κάθε μέρα. |
+| [data/](data/) και [closures/](closures/) | GeoJSON | Για να δεις τον χάρτη εδώ. Άνοιξε ένα αρχείο `.geojson` και το GitHub τον σχεδιάζει. |
+| [packages/ready/](packages/ready/) | Shapefile και KMZ, και GeoJSON για τους κλειστούς δρόμους | Για να ανεβάσεις ή να ανοίξεις το επίπεδο σε άλλο πρόγραμμα. Τα πεδία είναι ελεγμένα και η άδεια επιτρέπει και εμπορική χρήση, με τους [όρους της](#-άδεια). |
+| [packages/reference/](packages/reference/) | Shapefile, και GeoJSON για τους κλειστούς δρόμους | Τα υπόλοιπα επίπεδα. Η άδειά τους έχει περιορισμούς ή δεν είναι σαφής, δεν έχουν τυποποιημένα πεδία, αλλάζουν κάθε μέρα, ή αφορούν χρονιά που πέρασε. |
 
 Το GitHub δεν σχεδιάζει χάρτη πάνω από 10 MB. Γι' αυτό τα μεγάλα επίπεδα είναι φάκελοι με κομμάτια, από τον βορρά προς τον νότο: `part_1.geojson`, `part_2.geojson` και ούτω καθεξής. Στο `packages/` το ίδιο επίπεδο είναι ένα ενιαίο αρχείο.
 
@@ -52,8 +67,9 @@ flowchart LR
 
 | Φάκελος | Τι έχει |
 | :--- | :--- |
-| [data/](data/) | Όλα τα επίπεδα, ένας φάκελος για κάθε είδος. Το [catalog.csv](data/catalog.csv) γράφει πηγή και άδεια για το καθένα. |
+| [data/](data/) | Τα επίπεδα, ένας φάκελος για κάθε είδος. Το [catalog.csv](data/catalog.csv) γράφει πηγή και άδεια για το καθένα. |
 | [data/municipal/](data/municipal/) | Ανοικτά δεδομένα του δήμου: κρουνοί, γεωλογικός και δασικός χάρτης, μνημεία, εκπομπές και άλλα |
+| [closures/](closures/) | [Κλειστοί δρόμοι του Πάσχα](#-κλειστοί-δρόμοι-του-πάσχα), ένας φάκελος για το 2024 και για κάθε χρονιά από το 2026 ως το 2037 |
 | [packages/](packages/) | Το δεύτερο αντίγραφο, για άλλα προγράμματα |
 | [other_places/](other_places/) | Επίπεδα εκτός Κέρκυρας |
 | [models/old_fortress/](models/old_fortress/) | Τρισδιάστατο μοντέλο του Παλαιού Φρουρίου από φωτογραφίες drone |
@@ -125,12 +141,37 @@ flowchart LR
 </details>
 
 <details>
-<summary><b>closures</b> · Κλειστοί δρόμοι (2)</summary>
+<summary><b>closures</b> · Κλειστοί δρόμοι (27)</summary>
 
 | Χάρτης | Για άλλα προγράμματα | Πηγή |
 | :--- | :--- | :--- |
-| [Κλειστοί δρόμοι Μεγάλης Εβδομάδας 2024](data/closures/holy_week_2024.geojson) | [GeoJSON](packages/reference/closures/holy_week_2024.geojson) | Δική μου δουλειά |
-| [Κλειστοί δρόμοι Κυριακής των Βαΐων 2024](data/closures/palm_sunday_2024.geojson) | [GeoJSON](packages/reference/closures/palm_sunday_2024.geojson) | Δική μου δουλειά |
+| [Μεγάλη Εβδομάδα 2024, 1-4 Μαΐου](closures/2024/holy_week_2024.geojson) | [GeoJSON](packages/reference/closures/2024/holy_week_2024.geojson) | Δική μου δουλειά |
+| [Κυριακή των Βαΐων 2024, 28 Απριλίου](closures/2024/palm_sunday_2024.geojson) | [GeoJSON](packages/reference/closures/2024/palm_sunday_2024.geojson) | Δική μου δουλειά |
+| [Μεγάλη Εβδομάδα 2026, 9-11 Απριλίου](closures/2026/holy_week_2026.geojson) | [GeoJSON](packages/reference/closures/2026/holy_week_2026.geojson) | Δική μου δουλειά |
+| [Κυριακή των Βαΐων 2026, 5 Απριλίου](closures/2026/palm_sunday_2026.geojson) | [GeoJSON](packages/reference/closures/2026/palm_sunday_2026.geojson) | Δική μου δουλειά |
+| [Μεγάλη Εβδομάδα 2027, 29 Απριλίου - 1 Μαΐου](closures/2027/holy_week_2027.geojson) | [GeoJSON](packages/ready/closures/2027/holy_week_2027.geojson) | Δική μου δουλειά |
+| [Κυριακή των Βαΐων 2027, 25 Απριλίου](closures/2027/palm_sunday_2027.geojson) | [GeoJSON](packages/ready/closures/2027/palm_sunday_2027.geojson) | Δική μου δουλειά |
+| [Μεγάλη Εβδομάδα 2028, 13-15 Απριλίου](closures/2028/holy_week_2028.geojson) | [GeoJSON](packages/ready/closures/2028/holy_week_2028.geojson) | Δική μου δουλειά |
+| [Κυριακή των Βαΐων 2028, 9 Απριλίου](closures/2028/palm_sunday_2028.geojson) | [GeoJSON](packages/ready/closures/2028/palm_sunday_2028.geojson) | Δική μου δουλειά |
+| [Μεγάλη Εβδομάδα 2029, 5-7 Απριλίου](closures/2029/holy_week_2029.geojson) | [GeoJSON](packages/ready/closures/2029/holy_week_2029.geojson) | Δική μου δουλειά |
+| [Κυριακή των Βαΐων 2029, 1 Απριλίου](closures/2029/palm_sunday_2029.geojson) | [GeoJSON](packages/ready/closures/2029/palm_sunday_2029.geojson) | Δική μου δουλειά |
+| [Μεγάλη Εβδομάδα 2030, 25-27 Απριλίου](closures/2030/holy_week_2030.geojson) | [GeoJSON](packages/ready/closures/2030/holy_week_2030.geojson) | Δική μου δουλειά |
+| [Κυριακή των Βαΐων 2030, 21 Απριλίου](closures/2030/palm_sunday_2030.geojson) | [GeoJSON](packages/ready/closures/2030/palm_sunday_2030.geojson) | Δική μου δουλειά |
+| [Μεγάλη Εβδομάδα 2031, 10-12 Απριλίου](closures/2031/holy_week_2031.geojson) | [GeoJSON](packages/ready/closures/2031/holy_week_2031.geojson) | Δική μου δουλειά |
+| [Κυριακή των Βαΐων 2031, 6 Απριλίου](closures/2031/palm_sunday_2031.geojson) | [GeoJSON](packages/ready/closures/2031/palm_sunday_2031.geojson) | Δική μου δουλειά |
+| [Μεγάλη Εβδομάδα 2032, 29 Απριλίου - 1 Μαΐου](closures/2032/holy_week_2032.geojson) | [GeoJSON](packages/ready/closures/2032/holy_week_2032.geojson) | Δική μου δουλειά |
+| [Κυριακή των Βαΐων 2032, 25 Απριλίου](closures/2032/palm_sunday_2032.geojson) | [GeoJSON](packages/ready/closures/2032/palm_sunday_2032.geojson) | Δική μου δουλειά |
+| [Μεγάλη Εβδομάδα 2033, 21-23 Απριλίου](closures/2033/holy_week_2033.geojson) | [GeoJSON](packages/ready/closures/2033/holy_week_2033.geojson) | Δική μου δουλειά |
+| [Κυριακή των Βαΐων 2033, 17 Απριλίου](closures/2033/palm_sunday_2033.geojson) | [GeoJSON](packages/ready/closures/2033/palm_sunday_2033.geojson) | Δική μου δουλειά |
+| [Μεγάλη Εβδομάδα 2034, 6-8 Απριλίου](closures/2034/holy_week_2034.geojson) | [GeoJSON](packages/ready/closures/2034/holy_week_2034.geojson) | Δική μου δουλειά |
+| [Κυριακή των Βαΐων 2034, 2 Απριλίου](closures/2034/palm_sunday_2034.geojson) | [GeoJSON](packages/ready/closures/2034/palm_sunday_2034.geojson) | Δική μου δουλειά |
+| [Μεγάλη Εβδομάδα 2035, 26-28 Απριλίου](closures/2035/holy_week_2035.geojson) | [GeoJSON](packages/ready/closures/2035/holy_week_2035.geojson) | Δική μου δουλειά |
+| [Κυριακή των Βαΐων 2035, 22 Απριλίου](closures/2035/palm_sunday_2035.geojson) | [GeoJSON](packages/ready/closures/2035/palm_sunday_2035.geojson) | Δική μου δουλειά |
+| [Μεγάλη Εβδομάδα 2036, 17-19 Απριλίου](closures/2036/holy_week_2036.geojson) | [GeoJSON](packages/ready/closures/2036/holy_week_2036.geojson) | Δική μου δουλειά |
+| [Κυριακή των Βαΐων 2036, 13 Απριλίου](closures/2036/palm_sunday_2036.geojson) | [GeoJSON](packages/ready/closures/2036/palm_sunday_2036.geojson) | Δική μου δουλειά |
+| [Μεγάλη Εβδομάδα 2037, 2-4 Απριλίου](closures/2037/holy_week_2037.geojson) | [GeoJSON](packages/ready/closures/2037/holy_week_2037.geojson) | Δική μου δουλειά |
+| [Κυριακή των Βαΐων 2037, 29 Μαρτίου](closures/2037/palm_sunday_2037.geojson) | [GeoJSON](packages/ready/closures/2037/palm_sunday_2037.geojson) | Δική μου δουλειά |
+| [Δρόμοι που κλείνουν το Πάσχα](closures/streets.geojson) |  | Δική μου δουλειά |
 
 </details>
 
@@ -316,6 +357,21 @@ flowchart LR
 
 ---
 
+## 🚧 Κλειστοί δρόμοι του Πάσχα
+
+Από το 2026 κλείνουν κάθε χρόνο οι ίδιοι δρόμοι της πόλης, τις ίδιες ώρες. Αλλάζουν μόνο οι ημερομηνίες, που ακολουθούν το ορθόδοξο Πάσχα.
+
+| Ημέρα | Κλειστοί |
+| :--- | :--- |
+| Κυριακή των Βαΐων | 06:00-15:00 |
+| Μεγάλη Πέμπτη | 18:00-24:00 |
+| Μεγάλη Παρασκευή | 14:00-24:00 |
+| Μεγάλο Σάββατο | 07:00-14:00 και 19:00-24:00 |
+
+Κάθε φάκελος, για παράδειγμα ο [closures/2027/](closures/2027/), έχει ένα αρχείο για την Κυριακή των Βαΐων και ένα για τη Μεγάλη Εβδομάδα. Το 2024 διέφερε λίγο: την Κυριακή των Βαΐων έκλεισαν λιγότεροι δρόμοι, κάποιοι από τις 08:00 ή τις 10:00, και υπήρχε κλείσιμο και τη Μεγάλη Τετάρτη, 18:00-24:00.
+
+---
+
 ## 🔧 Τι κάνουν τα scripts
 
 Δεν τα χρειάζεσαι για να δεις ή να κατεβάσεις τα δεδομένα. Χρησιμεύουν μόνο όταν αλλάζει κάτι.
@@ -325,9 +381,10 @@ flowchart LR
 | [fetch.py](scripts/fetch.py) | Κατεβάζει ξανά [μέρος των δεδομένων του δήμου](docs/data_sources.md#municipality-of-corfu) και το μητρώο φορτιστών | Όταν θέλεις νεότερα δεδομένα. Κρατάει περίπου 10 λεπτά. |
 | [convert.py](scripts/convert.py) | Μετατρέπει ένα δικό σου αρχείο CSV, KML ή GeoJSON στα πεδία του φακέλου του | Όταν προσθέτεις επίπεδο |
 | [buses.py](scripts/buses.py) | Σχεδιάζει τους χάρτες των λεωφορείων από τα αρχεία CSV και JSON | Όταν αλλάζεις στάση ή γραμμή |
+| [easter.py](scripts/easter.py) | Υπολογίζει το Πάσχα και γράφει τους κλειστούς δρόμους κάθε χρονιάς | Όταν αλλάζει δρόμος ή ώρα |
 | [catalog.py](scripts/catalog.py) | Γράφει τους πίνακες των δύο README από το `catalog.csv` | Όταν αλλάζεις τον κατάλογο |
 | [check.py](scripts/check.py) | Ελέγχει ότι όλα τα αρχεία ανοίγουν και έχουν σωστά πεδία | Πριν από κάθε commit |
-| [export.py](scripts/export.py) | Φτιάχνει ξανά τον φάκελο `packages/` | Όταν αλλάζει κάτι στο `data/` |
+| [export.py](scripts/export.py) | Φτιάχνει ξανά τον φάκελο `packages/` | Όταν αλλάζει κάτι στο `data/` ή στο `closures/` |
 
 Τα [geo.py](scripts/geo.py) και [schema.py](scripts/schema.py) δεν τρέχουν μόνα τους. Το πρώτο διαβάζει και γράφει γεωμετρίες, το δεύτερο έχει τα πεδία κάθε είδους.
 
@@ -361,7 +418,7 @@ python scripts/check.py
 - χαλασμένο σχήμα, διπλό `ID` ή σημείο εκτός Κέρκυρας
 - επίπεδο χωρίς γραμμή στον κατάλογο, ή επίπεδο του `packages/ready/` χωρίς υποχρεωτικό πεδίο
 - πεδίο με προσωπικά δεδομένα
-- `packages/`, χάρτες λεωφορείων ή README που δεν συμφωνούν με το `data/`
+- `packages/`, χάρτες λεωφορείων, κλειστούς δρόμους ή README που δεν συμφωνούν με τα αρχικά αρχεία
 - λάθος στα ίδια τα scripts
 
 ---
@@ -373,6 +430,8 @@ python scripts/check.py
 Για να διορθώσεις ένα επίπεδο που υπάρχει, άλλαξε το αρχείο του στο `data/`, για παράδειγμα με το QGIS. Κράτησε το `ID` κάθε στοιχείου και συνέχισε από το βήμα 4. Μην τρέξεις το `convert.py`, γιατί ξαναγράφει τα πεδία.
 
 Για στάσεις και γραμμές λεωφορείων, άλλαξε το αρχείο CSV ή JSON στο [data/transit/](data/transit/), τρέξε `python scripts/buses.py` και συνέχισε από το βήμα 4.
+
+Για τους κλειστούς δρόμους του Πάσχα, άλλαξε τους δρόμους στο [closures/streets.geojson](closures/streets.geojson) ή τις ώρες στο [easter.py](scripts/easter.py). Μετά τρέξε `python scripts/easter.py` και συνέχισε από το βήμα 4.
 
 Για νέο επίπεδο:
 

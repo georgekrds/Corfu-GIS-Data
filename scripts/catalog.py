@@ -61,6 +61,8 @@ class Entry:
 
     @property
     def kind(self) -> str:
+        if self.path.startswith("closures/"):
+            return "closures"
         return self.file.parent.name
 
     @property
@@ -74,7 +76,7 @@ class Entry:
 
     @property
     def in_corfu(self) -> bool:
-        return self.path.startswith("data/")
+        return not self.path.startswith("other_places/")
 
 
 # 4. ΑΝΑΓΝΩΣΗ

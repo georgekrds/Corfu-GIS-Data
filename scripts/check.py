@@ -11,8 +11,9 @@ from collections.abc import Iterator
 from pathlib import Path
 from xml.etree import ElementTree
 
+import buses
+import easter
 import geo
-from buses import outdated
 from catalog import PACKAGES, READMES, ROOT, SOURCES, Entry, load, render
 from schema import (
     CORFU_BOX,
@@ -25,7 +26,15 @@ from schema import (
 from shapely import get_coordinates
 
 # 1. ΡΥΘΜΙΣΕΙΣ
-FOLDERS = ("data", "docs", "models", "other_places", "packages", "scripts")
+FOLDERS = (
+    "closures",
+    "data",
+    "docs",
+    "models",
+    "other_places",
+    "packages",
+    "scripts",
+)
 SNAKE = re.compile(r"[a-z0-9]+(?:[_.-][a-z0-9]+)*")
 FREE_NAMES = {"README.md"}
 SHAPEFILE = (".shp", ".shx", ".dbf", ".prj")
@@ -137,7 +146,7 @@ def check_stops(path: Path) -> Iterator[str]:
 def check_catalog(entries: list[Entry]) -> Iterator[str]:
     listed = {entry.path for entry in entries}
     suffixes = {".geojson", ".csv", ".json", ".kmz", ".kml"}
-    for folder in ("data", "other_places"):
+    for folder in ("closures", "data", "other_places"):
         for path in (ROOT / folder).rglob("*"):
             name = path.relative_to(ROOT).as_posix()
             parent = name.rpartition("/")[0]
@@ -154,11 +163,13 @@ def check_catalog(entries: list[Entry]) -> Iterator[str]:
     for readme in READMES:
         if render(readme) != readme.read_text(encoding="utf-8"):
             yield f"{readme.name}: run python scripts/catalog.py to refresh the tables"
-    try:
-        for name in outdated():
-            yield f"data/transit/{name}: run python scripts/buses.py"
-    except (KeyError, ValueError) as error:
-        yield f"data/transit: buses.py cannot read the tables, {error!r}"
+    for script in (buses, easter):
+        source, command = script.FOLDER.relative_to(ROOT).as_posix(), script.__name__
+        try:
+            for name in script.outdated():
+                yield f"{source}/{name}: run python scripts/{command}.py"
+        except (KeyError, ValueError) as error:
+            yield f"{source}: {command}.py cannot read the files, {error!r}"
 
 
 # 5. ΕΚΤΕΛΕΣΗ

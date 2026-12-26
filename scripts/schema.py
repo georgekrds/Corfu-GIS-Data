@@ -1,4 +1,4 @@
-"""Layer types, one per folder of data/."""
+"""Layer types, one per folder of data/, and the road closures."""
 
 import re
 from dataclasses import dataclass, field

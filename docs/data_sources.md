@@ -51,6 +51,10 @@ The layers marked "Own work" in the catalog are the work of the repository owner
 
 The repository owner compiled the bus stops and lines from the public websites of [Astiko KTEL](https://astikoktelkerkyras.gr/en) and [Yperastiko KTEL](https://ktelkerkyras.gr/en). Neither website states a licence for the data.
 
+## Easter road closures
+
+The repository owner drew the streets of [closures/](../closures/). The streets and the Holy Week hours come from the [announcements of the Hellenic Police](https://www.astynomia.gr/typos-kai-m-m-e/anakoinoseis-g-e-d-ionion-nison/anakoinoseis-grafeiou-enimerosis-dimosiografon-ionion-nison-2026/) for 2026. The files of 2027 to 2037 use the same streets and hours, and [easter.py](../scripts/easter.py) calculates the dates.
+
 ## Reference map
 
 [orientation_map_2016.pdf](maps/orientation_map_2016.pdf) shows the whole island with place names. It is here only for reference, and the licences of this repository do not cover it. ENVECO made it in July 2016 for the Hellenic Republic Asset Development Fund, on a base map of the Hellenic Military Geographical Service.
