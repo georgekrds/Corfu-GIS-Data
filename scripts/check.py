@@ -12,7 +12,6 @@ from pathlib import Path
 from xml.etree import ElementTree
 
 import buses
-import easter
 import geo
 from catalog import PACKAGES, READMES, ROOT, SOURCES, Entry, load, render
 from schema import (
@@ -163,13 +162,11 @@ def check_catalog(entries: list[Entry]) -> Iterator[str]:
     for readme in READMES:
         if render(readme) != readme.read_text(encoding="utf-8"):
             yield f"{readme.name}: run python scripts/catalog.py to refresh the tables"
-    for script in (buses, easter):
-        source, command = script.FOLDER.relative_to(ROOT).as_posix(), script.__name__
-        try:
-            for name in script.outdated():
-                yield f"{source}/{name}: run python scripts/{command}.py"
-        except (KeyError, ValueError) as error:
-            yield f"{source}: {command}.py cannot read the files, {error!r}"
+    try:
+        for name in buses.outdated():
+            yield f"data/transit/{name}: run python scripts/buses.py"
+    except (KeyError, ValueError) as error:
+        yield f"data/transit: buses.py cannot read the tables, {error!r}"
 
 
 # 5. ΕΚΤΕΛΕΣΗ

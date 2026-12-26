@@ -53,11 +53,13 @@ The repository owner compiled the bus stops and lines from the public websites o
 
 ## Easter road closures
 
-The repository owner drew the streets of [closures/](../closures/). The streets and the Holy Week hours come from the [announcements of the Hellenic Police](https://www.astynomia.gr/typos-kai-m-m-e/anakoinoseis-g-e-d-ionion-nison/anakoinoseis-grafeiou-enimerosis-dimosiografon-ionion-nison-2026/) for 2026. The files of 2027 to 2037 use the same streets and hours, and [easter.py](../scripts/easter.py) calculates the dates.
+The repository owner drew the streets of [closures/](../closures/). The streets and the hours come from the [announcements of the Hellenic Police](https://www.astynomia.gr/typos-kai-m-m-e/anakoinoseis-g-e-d-ionion-nison/anakoinoseis-grafeiou-enimerosis-dimosiografon-ionion-nison-2026/).
 
-## Reference map
+## Reference maps
 
-[orientation_map_2016.pdf](maps/orientation_map_2016.pdf) shows the whole island with place names. It is here only for reference, and the licences of this repository do not cover it. ENVECO made it in July 2016 for the Hellenic Republic Asset Development Fund, on a base map of the Hellenic Military Geographical Service.
+[orienteering_map_corfu_1-50000_gys_2016.pdf](maps/orienteering_map_corfu_1-50000_gys_2016.pdf) shows the whole island with place names. It is here only for reference, and the licences of this repository do not cover it. ENVECO made it in July 2016 for the Hellenic Republic Asset Development Fund, on a base map of the Hellenic Military Geographical Service.
+
+[corfu_municipal_tourist_board_map_hq.pdf](maps/corfu_municipal_tourist_board_map_hq.pdf) is a map of the Corfu Municipal Tourist Board. It is here only for reference too, and the licences of this repository do not cover it.
 
 ## Picture
 

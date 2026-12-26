@@ -31,10 +31,8 @@ An open collection of map layers for the island of **Corfu (Kerkyra), Greece**: 
 
 </details>
 
-> [!IMPORTANT]
-> The layers are for information, research, and education. Check the accuracy of a layer before you use it in an engineering or navigation project.
-
 ---
+
 
 ## 👀 Look at the data
 
@@ -47,6 +45,8 @@ Almost every layer exists in two copies:
 | [packages/reference/](packages/reference/) | Shapefile, and GeoJSON for the road closures | Get the other layers. Their licence has limits or is not clear, they have no standard fields, they change every day, or they are for a past year. |
 
 GitHub does not draw maps over 10 MB. For this reason, a large layer is a folder with parts from north to south: `part_1.geojson`, `part_2.geojson`, and so on. In `packages/` the same layer is one file.
+
+
 
 ---
 
@@ -69,11 +69,11 @@ flowchart LR
 | :--- | :--- |
 | [data/](data/) | The layers, one folder for each type. [catalog.csv](data/catalog.csv) gives the source and the licence of each one. |
 | [data/municipal/](data/municipal/) | Open data of the municipality: fire hydrants, geological and forest maps, monuments, emissions, and more |
-| [closures/](closures/) | [Easter road closures](#-easter-road-closures), one folder for 2024 and for each year from 2026 to 2037 |
+| [closures/](closures/) | [Easter road closures](#-easter-road-closures), one folder for each year |
 | [packages/](packages/) | The second copy, for other programs |
 | [other_places/](other_places/) | Layers outside Corfu |
 | [models/old_fortress/](models/old_fortress/) | 3D model of the Old Fortress from drone photos |
-| [docs/](docs/) | [Sources and licences](docs/data_sources.md), a [reference map of the island](docs/maps/orientation_map_2016.pdf), and [road signs](docs/road_signs/) |
+| [docs/](docs/) | [Sources and licences](docs/data_sources.md), a [reference map of the island](docs/maps/orienteering_map_corfu_1-50000_gys_2016.pdf), a [tourist map](docs/maps/corfu_municipal_tourist_board_map_hq.pdf), and [road signs](docs/road_signs/) |
 | [scripts/](scripts/) | The programs described below |
 
 ---
@@ -141,7 +141,7 @@ flowchart LR
 </details>
 
 <details>
-<summary><b>closures</b> · Road closures (27)</summary>
+<summary><b>closures</b> · Road closures (26)</summary>
 
 | Map | For other programs | Source |
 | :--- | :--- | :--- |
@@ -171,7 +171,6 @@ flowchart LR
 | [Palm Sunday 2036, 13 April](closures/2036/palm_sunday_2036.geojson) | [GeoJSON](packages/ready/closures/2036/palm_sunday_2036.geojson) | Own work |
 | [Holy Week 2037, 2-4 April](closures/2037/holy_week_2037.geojson) | [GeoJSON](packages/ready/closures/2037/holy_week_2037.geojson) | Own work |
 | [Palm Sunday 2037, 29 March](closures/2037/palm_sunday_2037.geojson) | [GeoJSON](packages/ready/closures/2037/palm_sunday_2037.geojson) | Own work |
-| [Streets that close at Easter](closures/streets.geojson) |  | Own work |
 
 </details>
 
@@ -359,16 +358,7 @@ flowchart LR
 
 ## 🚧 Easter road closures
 
-From 2026, the same town streets close every year, at the same hours. Only the dates change, because they follow Orthodox Easter.
-
-| Day | Closed |
-| :--- | :--- |
-| Palm Sunday | 06:00-15:00 |
-| Holy Thursday | 18:00-24:00 |
-| Good Friday | 14:00-24:00 |
-| Holy Saturday | 07:00-14:00 and 19:00-24:00 |
-
-Each folder, for example [closures/2027/](closures/2027/), has one file for Palm Sunday and one for Holy Week. The year 2024 was a little different: fewer streets closed on Palm Sunday, some of them from 08:00 or 10:00, and there was also a closure on Holy Wednesday, 18:00-24:00.
+At Easter, streets in the town centre close for the events. The [closures/](closures/) folder has the streets and the hours for each year.
 
 ---
 
@@ -381,7 +371,6 @@ You do not need them to see or download the data. They are only for changes.
 | [fetch.py](scripts/fetch.py) | Downloads [part of the municipal data](docs/data_sources.md#municipality-of-corfu) and the register of charging stations again | When you want newer data. It takes about 10 minutes. |
 | [convert.py](scripts/convert.py) | Turns your own CSV, KML, or GeoJSON file into the fields of its folder | When you add a layer |
 | [buses.py](scripts/buses.py) | Draws the bus maps from the CSV and JSON files | When you change a stop or a line |
-| [easter.py](scripts/easter.py) | Finds the date of Easter and writes the road closures of each year | When a street or an hour changes |
 | [catalog.py](scripts/catalog.py) | Writes the tables of both README files from `catalog.csv` | When you change the catalog |
 | [check.py](scripts/check.py) | Checks that every file opens and has correct fields | Before each commit |
 | [export.py](scripts/export.py) | Builds the `packages/` folder again | When something changes in `data/` or `closures/` |
@@ -418,7 +407,7 @@ GitHub runs [check.yml](.github/workflows/check.yml) on every push to `main` and
 - a broken shape, a repeated `ID`, or a point outside Corfu
 - a layer without a row in the catalog, or a `packages/ready/` layer without a required field
 - a field with personal data
-- `packages/`, bus maps, road closures, or README files that do not match their source files
+- `packages/`, bus maps, or README files that do not match their source files
 - an error in the scripts
 
 ---
@@ -430,8 +419,6 @@ To report a mistake, open an [issue](../../issues).
 To correct a layer that exists, change its file in `data/`, for example with QGIS. Keep the `ID` of each feature and continue from step 4. Do not run `convert.py`, because it writes the fields again.
 
 For bus stops and bus lines, change the CSV or JSON file in [data/transit/](data/transit/), run `python scripts/buses.py`, and continue from step 4.
-
-For the Easter road closures, change the streets in [closures/streets.geojson](closures/streets.geojson) or the hours in [easter.py](scripts/easter.py). Then run `python scripts/easter.py` and continue from step 4.
 
 To add a layer:
 
